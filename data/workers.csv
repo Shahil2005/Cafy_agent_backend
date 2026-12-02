@@ -116,6 +116,7 @@ Organisation Name,Town/City,County,Type & Rating,Route
 `Brunswick Stores Limited, Leamington Spa ,Warwickshire,Worker (A rating),Skilled Worker
 003 Ltd,Hounslow,,Worker (A rating),Skilled Worker
 007 Taxi Limited ,Oxford,Oxfordshire,Worker (A rating),Skilled Worker
+0086 LIMITED,London ,,Worker (A rating),Skilled Worker
 0086 Ltd,London,,Worker (A rating),Skilled Worker
 00Nation Limited,London,London,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 00Nation Limited,London,London,Worker (A rating),Skilled Worker
@@ -273,7 +274,6 @@ Organisation Name,Town/City,County,Type & Rating,Route
 1905 Group Limited T/A 1905,London,,Worker (A rating),Skilled Worker
 1910 GROUP LIMITED,Kingston Upon Thames,,Worker (A rating),Skilled Worker
 "1947 Restaurant & Bar Ltd T/A 1947 Restaurant, Bar & Pizza Kitchen",London,,Worker (A rating),Skilled Worker
-1953 Bar And Restaurant,Galashiels,Scottish Borders,Worker (A rating),Skilled Worker
 197 Stoney Limited,London,,Worker (A rating),Skilled Worker
 1986 The Kebab Kafe (just halal Kebabs),Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
 199 Clinic Limited t/a London Longevity Clinic,London,,Worker (A rating),Skilled Worker
@@ -498,6 +498,7 @@ Organisation Name,Town/City,County,Type & Rating,Route
 3 HA Limited ,Colchester,,Worker (A rating),Skilled Worker
 3 Heads Agency,Bedford,Choose County,Worker (A rating),Skilled Worker
 3 Henrietta Street Limited,London,,Worker (A rating),Skilled Worker
+3 K's Engineering Company Limited,Llanelli,,Worker (A rating),Skilled Worker
 3 KAURS LIMITED,Coventry,,Worker (A rating),Skilled Worker
 3 KILNS Pub,Leicester,,Worker (A rating),Skilled Worker
 3 MATES LIMITED,Hounslow,,Worker (A rating),Skilled Worker
@@ -750,7 +751,6 @@ Organisation Name,Town/City,County,Type & Rating,Route
 44 ENERGY LTD,London,,Worker (A rating),Skilled Worker
 444 Rentals Ltd,Manor Park,London,Worker (A rating),Skilled Worker
 44Pixels Limited,London,,Worker (A rating),Skilled Worker
-"45 Gleneagles Close , South Oxhey",Watford,,Worker (A rating),Skilled Worker
 47 KITCHEN & CATERING LTD,Bury,,Worker (A rating),Skilled Worker
 474 Management Limited T/a Duke Of Design,Greenford,,Worker (A rating),Skilled Worker
 4986 MILES LTD T/A GOAT,Upminster,,Worker (A rating),Skilled Worker
@@ -2207,6 +2207,7 @@ ABBEY 24X7 LIMITED,Torquay,DEVON,Worker (A rating),Skilled Worker
 Abbey Accountants London Limited,London,,Worker (A rating),Skilled Worker
 ABBEY AMBITIONS,BLACKWOOD,GWENT,Worker (A rating),Skilled Worker
 ABBEY ASIA LIMITED T/A SHUHAG,Essex,,Worker (A rating),Skilled Worker
+Abbey Attachments Ltd,Bury,Lanncashire,Worker (A rating),Skilled Worker
 Abbey Care and Nursing @Home LTD,Sheffield,,Worker (A rating),Skilled Worker
 ABBEY CARE CENTRE LIMITED T/A Bhakti Shyama care Centre ,London,,Worker (A rating),Skilled Worker
 Abbey Care Complex Limited T/A Abbey Care Complex ,Ilford,,Worker (A rating),Skilled Worker
@@ -2357,7 +2358,7 @@ Abdul Guljar t/a Curry Royal,Loughborough ,,Worker (A rating),Skilled Worker
 Abdul Hakeem Mohamed Rasheeth T/A A&S Service,STOURBRIDGE,WEST MIDLANDS,Worker (A rating),Skilled Worker
 Abdul Halal Market Ltd,Edinburgh,,Worker (A rating),Skilled Worker
 Abdul Halal Meat Marsh Farm Ltd,Luton,,Worker (A rating),Skilled Worker
-ABDUL HOME RENOVATE LIMITED,Wigan,,Worker (A rating),Skilled Worker
+ABDUL HOME RENOVATE LIMITED,Manchester,,Worker (A rating),Skilled Worker
 ABDUL KADIR T/A AUTO MASTER,London,,Worker (A rating),Skilled Worker
 Abdul Khaliq T/A MH Autos,Stoke-On-Trent,,Worker (A rating),Skilled Worker
 Abdul Majid & Son Ltd,Hamilton,,Worker (A rating),Skilled Worker
@@ -2494,7 +2495,6 @@ ABIB PLUMBING AND BUILDING MANAGEMENT LIMITED,Barking,Greater London,Worker (A r
 Abicare Services Limited,Salisbury,,Worker (A rating),Skilled Worker
 Abida Khan T/A Lee Street Post Office,Oldham,,Worker (A rating),Skilled Worker
 Abide Consulting Ltd TA Driver Hire Romford,Romford,Essex,Worker (A rating),Skilled Worker
-Abide Home Care Limited,Brixham,,Worker (A rating),Skilled Worker
 ABIEL HOLDINGS LTD T/A LINDENS REST HOME,MANCHESTER,,Worker (A rating),Skilled Worker
 ABIHA FOODS LIMITED T/A EXOTICA ASIAN CUISINE,Rugby,,Worker (A rating),Skilled Worker
 ABIJAN LTD T/A Selekt Chicken,Bedfont, Feltham,Worker (A rating),Skilled Worker
@@ -2548,7 +2548,7 @@ ABLE BUSINESS SERVICES LTD,Dagenham,Essex,Worker (A rating),Skilled Worker
 Able Care ( Menwinnion) Ltd t/a Menwinnion Country House Care Home,Penzance,Cornwall,Worker (A rating),Skilled Worker
 Able Care Huddersfield Ltd,Huddersfield,West Yorkshire,Worker (A rating),Skilled Worker
 Able Carers Ltd,York,,Worker (A rating),Skilled Worker
-ABLE HANDS HEALTHCARE LTD,"Units 64 A, B & C",Chatham,Worker (A rating),Skilled Worker
+ABLE HANDS HEALTHCARE LTD,Rochester ,,Worker (A rating),Skilled Worker
 ABLE SERVICES SUPPLIES LTD,London,,Worker (A rating),Skilled Worker
 Able Stainless Steel Fabrications Ltd,Swadlincote,Derbyshire,Worker (A rating),Skilled Worker
 Able Systems Limited ,Northwich,Cheshire,Worker (A rating),Skilled Worker
@@ -2600,7 +2600,6 @@ ABP Doncaster,Doncaster,,Worker (A rating),Skilled Worker
 ABP Eatwell,Knowsley,Merseyside,Worker (A rating),Skilled Worker
 ABP Kingswinford,Kingswinford,,Worker (A rating),Skilled Worker
 ABP Langport,Langport,Somerset,Worker (A rating),Skilled Worker
-ABP Penston,Glasgow,Scotland,Worker (A rating),Skilled Worker
 ABP UK,Birmingham,,Worker (A rating),Skilled Worker
 ABP Wellcare (Northolt) Ltd,London,Middlesex,Worker (A rating),Skilled Worker
 ABP WELLCARE (NORTHOLT) LTD,NORTHOLT,MIDDLESEX,Worker (A rating),Skilled Worker
@@ -2902,6 +2901,7 @@ Accma Ltd,London,,Worker (A rating),Skilled Worker
 ACCO UK LTD,AYLESBURY,BUCKINGHAMSHIRE,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ACCO UK LTD,AYLESBURY,BUCKINGHAMSHIRE,Worker (A rating),Skilled Worker
 Accolade (UK) Limited,London,,Worker (A rating),Skilled Worker
+Accolade Measurement Ltd,Welwyn Garden City,Herts,Worker (A rating),Skilled Worker
 Accolade Support and Care Ltd,Cheltenham,Gloucestershire ,Worker (A rating),Skilled Worker
 Accolite Labs Europe Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Accolite Labs Europe Limited,London,,Worker (A rating),Skilled Worker
@@ -3055,7 +3055,6 @@ Ace Technologies Limited,"Newbury Park, Illford",,Worker (A rating),Skilled Work
 Ace Test Limited,Birmingham,,Worker (A rating),Skilled Worker
 ACE THINKER LIMITED,Welling,,Worker (A rating),Skilled Worker
 ACE UK ENGINEERING CONSULTANTS LTD, Reading,England,Worker (A rating),Skilled Worker
-Ace24 Healthcare Ltd,Colchester,,Worker (A rating),Skilled Worker
 ACEBRIDGE EDUCATION LTD,London,,Worker (A rating),Skilled Worker
 ACEDALE LIMITED,London,,Worker (A rating),Skilled Worker
 Acello Ltd,London,,Worker (A rating),Skilled Worker
@@ -3137,6 +3136,7 @@ ACL Homes Plus Ltd,Folkestone,Kent,Worker (A rating),Skilled Worker
 ACL01 LIMITED,HEADCORN,KENT,Worker (A rating),Skilled Worker
 ACLAS Technics Ltd,Livingston,West Lothian,Worker (A rating),Skilled Worker
 ACLI (CHRISTIAN ASSOCIATION OF ITALIAN WORKERS),LONDON,,Temporary Worker (A rating),Charity Worker 
+Aclin Limited,London,,Worker (A rating),Skilled Worker
 ACME CREDIT CONSULTANTS LIMITED,West Drayton,,Worker (A rating),Skilled Worker
 Acme People Limited,London,,Worker (A rating),Skilled Worker
 Acme Pharma Limited,Welwyn Garden City,,Worker (A rating),Skilled Worker
@@ -3174,7 +3174,6 @@ Acorn Diagnostics Ltd,Penarth,,Worker (A rating),Skilled Worker
 Acorn Fertility,Colliers wood,Merton,Worker (A rating),Skilled Worker
 Acorn Fostering Services Limited,Leicester,,Worker (A rating),Skilled Worker
 Acorn Health Care Limited ,East Grinstead ,West Sussex ,Worker (A rating),Skilled Worker
-Acorn Health Care Limited,East Grinstead,West Sussex ,Worker (A rating),Skilled Worker
 Acorn House Veterinary Hospital,Bedford,Bedfordshire,Worker (A rating),Skilled Worker
 Acorn Industrial Services Limited,Rotherham,,Worker (A rating),Skilled Worker
 Acorn Insurance and Financial Services Limited,Liverpool,Merseyside,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -3375,7 +3374,6 @@ Active Training Team Ltd,London,London,Worker (A rating),Skilled Worker
 ACTIVE TUNNELLING LIMITED,"Coventry, West Midlands",,Worker (A rating),Skilled Worker
 Active Wear Ltd,Maidstone,Kent,Worker (A rating),Skilled Worker
 Active Webdezign Ltd,London,,Worker (A rating),Skilled Worker
-ACTIVECORE LIMITED,ALTRINCHAM,CHESHIRE,Worker (A rating),Skilled Worker
 Activecore Limited t/a WellTech,Altrincham,Cheshire,Worker (A rating),Skilled Worker
 ActiveDocs UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ActiveDocs UK Limited,London,,Worker (A rating),Skilled Worker
@@ -3785,6 +3783,7 @@ Adient Seating UK Ltd,Birmingham,,Worker (A rating),Global Business Mobility: Se
 Adigo Limited,Whitburn,West Lothian,Worker (A rating),Skilled Worker
 Adil Abbasi T/A Mobilicious,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 ADIL AHYAN LTD.T/A-Dhabagrillz,Kenley,,Worker (A rating),Skilled Worker
+Adil Distribution Limited,BOLTON,,Worker (A rating),Skilled Worker
 Adil Electronics Ltd,Bolton,,Worker (A rating),Skilled Worker
 Adil's Convenience Store,Dundee,,Worker (A rating),Skilled Worker
 Adilias Station Road Bakery Ltd,Cambridge,,Worker (A rating),Skilled Worker
@@ -3947,9 +3946,9 @@ ADUT Limited T/A Chaiiwala,Slough,,Worker (A rating),Skilled Worker
 ADV Brightware Manufacturing Ltd,Coventry,,Worker (A rating),Skilled Worker
 Advaita Limited T/a Chilham Castle,Canterbury,,Worker (A rating),Skilled Worker
 Advan Properties Limited,Morden,,Worker (A rating),Skilled Worker
-ADVANCE AGILITY LTD,Croydon,,Worker (A rating),Skilled Worker
-ADVANCE AI LTD,Abbotsley,Cambridgeshire,Worker (A rating),Skilled Worker
+ADVANCE AGILITY LTD,South Ruislip,,Worker (A rating),Skilled Worker
 ADVANCE AI LTD,Abbotsley,Cambridgeshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+ADVANCE AI LTD,Abbotsley,Cambridgeshire,Worker (A rating),Skilled Worker
 Advance Automated Systems Limited,Newton Aycliffe,Durham,Worker (A rating),Skilled Worker
 ADVANCE BAR SECURITY LTD,Harlow,,Worker (A rating),Skilled Worker
 ADVANCE CARE PROVIDER LIMITED,Essex,,Worker (A rating),Skilled Worker
@@ -4046,6 +4045,7 @@ Advanced Secure Technologies Ltd,Cardiff,South Glamorgan,Worker (A rating),Skill
 Advanced Sensors Limited,Carrickfergus,Co Antrim,Worker (A rating),Skilled Worker
 Advanced Shopfront & Shutters Limited,West Drayton,England,Worker (A rating),Skilled Worker
 Advanced Solutions International (Europe) Ltd,Shoreham by Sea,West Sussex,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+ADVANCED STUDY LTD,Manchester,,Worker (A rating),Skilled Worker
 ADVANCED STUDY LTD,Manchester,,Worker (A rating),Skilled Worker
 Advanced Supply Chain Group Limited,Telford,Shropshire,Worker (A rating),Skilled Worker
 ADVANCED TECHNOLOGY FOR INFORMATION SYSTEMS SOLUTIONS UK LIMITED (15373821),ENGLAND ,,Worker (A rating),Global Business Mobility: UK Expansion Worker
@@ -5736,7 +5736,6 @@ AL RAZAQ COVENTRY LTD T/A CHAIIWALA FOLESHILL,COVENTRY ,,Worker (A rating),Skill
 AL RAZI TRADING LTD,London,,Worker (A rating),Skilled Worker
 Al Rehab Al Arabi Bldg. Contracting UK Ltd,England,,Worker (A rating),Global Business Mobility: UK Expansion Worker
 AL REHMAN BUTCHERS LTD,GLASGOW,,Worker (A rating),Skilled Worker
-AL Restaurant Ltd,Glasgow,,Worker (A rating),Skilled Worker
 Al Rowad International Schools Limited c/o The Pioneers Academy,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 AL SAAD TRADERS LTD,Luton,,Worker (A rating),Skilled Worker
 AL SABOOR TRAVELS UK LTD,Ilford,,Worker (A rating),Skilled Worker
@@ -6515,6 +6514,7 @@ All Global Media Limited,London,,Worker (A rating),Skilled Worker
 ALL GRACE AFRICAN MARKET AND FOODS LTD,CLACTON - ON - SEA,ESSEX,Worker (A rating),Skilled Worker
 All Gravy Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 All Gravy Limited,London,,Worker (A rating),Skilled Worker
+ALL GREENS WHOLESALE LIMITED,London,,Worker (A rating),Skilled Worker
 All Greens Wholesale Limited,London,,Worker (A rating),Skilled Worker
 All Grow Ltd,Cheriton,,Worker (A rating),Skilled Worker
 All Hallows Bow ,London ,,Temporary Worker (A rating),Religious Worker
@@ -8331,7 +8331,6 @@ Andover Service Station (ESSO),Andover ,,Worker (A rating),Skilled Worker
 ANDOVER TRAILERS LIMITED,Hampshire,,Worker (A rating),Skilled Worker
 ANDOVER VARIETY STORE LTD,Andover ,,Worker (A rating),Skilled Worker
 Andra Health Ltd,Derby,Derbyshire,Worker (A rating),Skilled Worker
-Andras House Limited,Belfast,Northern Ireland,Worker (A rating),Skilled Worker
 Andrea &Adrian Food & Wine,Beckenham,,Worker (A rating),Skilled Worker
 Andrea Healthcare,Ipswich,,Worker (A rating),Skilled Worker
 ANDREAS KOUNNIS LIMITED,WALTHAMSTOW,LONDON,Worker (A rating),Skilled Worker
@@ -8646,6 +8645,7 @@ ANISAS GROUP LTD,Romford ,,Worker (A rating),Skilled Worker
 ANISEED BAR & INDIAN RESTAURANT,London,England,Worker (A rating),Skilled Worker
 ANISH FOOD AND WINE T/A COSTCUTTER,LONDON,,Worker (A rating),Skilled Worker
 ANISHASPICE LTD T/A Joy spice,Welling,,Worker (A rating),Skilled Worker
+ANITA AGARWAL T/A MILLHARBOUR DENTISTRY,ILFORD,,Worker (A rating),Skilled Worker
 ANITA GELATO LONDON LTD,LONDON,,Worker (A rating),Skilled Worker
 Anita Larkin T/A White Hill House ,Chesham,Buckinghamshire,Worker (A rating),Skilled Worker
 Anitha Bangaru T/A Springs Dental Studio,Darlington,County Durham,Worker (A rating),Skilled Worker
@@ -8920,7 +8920,7 @@ Antobot Ltd.,Cambridge,,Worker (A rating),Skilled Worker
 Antofagasta plc,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ANTOFY LTD,Stoke-on-Trent,,Worker (A rating),Skilled Worker
 Anton Corp Limited,London,,Worker (A rating),Skilled Worker
-Anton Paar (UK) Ltd.,St Albans,,Worker (A rating),Skilled Worker
+Anton Paar (UK) Ltd.,Luton,Bedfordshire,Worker (A rating),Skilled Worker
 ANTON'S FISH & CHIP LTD,Kilmarnock,,Worker (A rating),Skilled Worker
 Antonacci Hair & Beauty Ltd,Manchester,County (Optional),Worker (A rating),Skilled Worker
 ANTONI & RIENZIE LIMITED,London,,Worker (A rating),Skilled Worker
@@ -9166,6 +9166,7 @@ Apex Systems Global Limited,Cannock,Staffordshire,Worker (A rating),Skilled Work
 Apex UK Consulting Ltd,London,,Worker (A rating),Skilled Worker
 Apex Ultra Racing Limited,Woking,Surrey,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Apex Ultra Racing Limited,Woking,Surrey,Worker (A rating),Skilled Worker
+APEX WELLNESS SOLUTIONS LTD,London,United Kingdom,Worker (A rating),Skilled Worker
 Apex Windows Ltd ,Bolton,,Worker (A rating),Skilled Worker
 APEXCO LIMITED t/a Furthergate Service Station - Shell,Blackburn,,Worker (A rating),Skilled Worker
 Apexcrest Limited,London,,Worker (A rating),Skilled Worker
@@ -9980,7 +9981,6 @@ Arcturis Data (UK) Limited,OXFORD,,Worker (A rating),Skilled Worker
 Arcturus Capital Advisors Ltd,Brighton,,Worker (A rating),Skilled Worker
 ARCTURUS PUBLISHING LIMITED,Canterbury,Kent,Worker (A rating),Skilled Worker
 ARCTURUS TECHNOLOGY LTD,Blackburn,,Worker (A rating),Skilled Worker
-Arcus Capital Ltd,Norwich,Norfolk,Worker (A rating),Skilled Worker
 Arcus Consulting LLP,Newcastle Upon Tyne,Tyne and wear,Worker (A rating),Skilled Worker
 Arcus FM Limited,Brentwood,,Worker (A rating),Skilled Worker
 Arcus Foundation,Cambridge,,Worker (A rating),Skilled Worker
@@ -11091,6 +11091,7 @@ Ashburton House Care Home Ltd,Ashburton,Devon,Worker (A rating),Skilled Worker
 Ashbury Labelling Limited,London,,Worker (A rating),Skilled Worker
 Ashby Capital LLP,London,,Worker (A rating),Skilled Worker
 ASHBY CARS LTD,Scunthorpe,England,Worker (A rating),Skilled Worker
+ASHBY CARS LTD,Scunthorpe,England,Worker (A rating),Skilled Worker
 Ashby Energy Assessors Limited,Grantham,Lincolnshire,Worker (A rating),Skilled Worker
 Ashby Falcon Ltd t/a The Falcon Hotel,Northampton,,Worker (A rating),Skilled Worker
 Ashby Hastings Cricket Club ,Ashby De La Zouch,Leicestershire,Worker (A rating),International Sportsperson
@@ -12052,7 +12053,6 @@ Atherton Brooks LLP  ,Epsom,,Worker (A rating),Skilled Worker
 Atherton Cricket Club,Atherton,Manchester,Worker (A rating),International Sportsperson
 ATHERTON HOUSE NURSERY LIMITED,Liverpool,,Worker (A rating),Skilled Worker
 Athina Chope Ltd,Gloucestershire,,Worker (A rating),Skilled Worker
-Athina Limited,Staines-upon-Thames,,Worker (A rating),Skilled Worker
 Athiran Uk Limited,Dereham,,Worker (A rating),Skilled Worker
 Athium Limited,Warwick,Warwickshire,Worker (A rating),Skilled Worker
 Athla Capital Management Ltd,Bath,Somerset,Worker (A rating),Skilled Worker
@@ -12153,6 +12153,7 @@ ATLAR TECHNOLOGY LTD,London,,Worker (A rating),Global Business Mobility: Senior 
 "Atlas Air, Inc",Farnborough,Hampshire,Worker (A rating),Skilled Worker
 ATLAS AUTOMATION SYSTEMS LTD,Cheltenham,Gloucestershire,Worker (A rating),Skilled Worker
 Atlas Automobiles Uk Ltd,Windsor,Berkshire,Worker (A rating),Skilled Worker
+Atlas Building Consultants Limited ,London,,Worker (A rating),Skilled Worker
 Atlas Care Homes Ltd,Newcastle Upon tyne,,Worker (A rating),Skilled Worker
 Atlas Care Services Limited t/a Atlas Care,Peterborough,Cambs,Worker (A rating),Skilled Worker
 Atlas Cars Limited,London,,Worker (A rating),Skilled Worker
@@ -12316,9 +12317,7 @@ Attleborough Surgeries,Attleborough,Norfolk,Worker (A rating),Skilled Worker
 ATTM UK Limited TA Nisa Extra,Chigwell,,Worker (A rating),Skilled Worker
 Attock Community Sports and Cricket Club,Birmingham,,Worker (A rating),International Sportsperson
 AttoLife Ltd,Norwich,,Worker (A rating),Skilled Worker
-ATTR Group Limited T/A Mayura,London,,Worker (A rating),Skilled Worker
 Attraction Tickets Direct T/A Attraction Tickets Ltd,London,,Worker (A rating),Skilled Worker
-Attraction Tickets Ltd,London,,Worker (A rating),Skilled Worker
 Attraction World Limited ,Birmingham,,Worker (A rating),Skilled Worker
 Attune Acoustics Limited,Southampton,Hampshire,Worker (A rating),Skilled Worker
 attune UK Limited,London,Greater London,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -12600,7 +12599,6 @@ Auto Bodycraft ,Dewsbury ,West Yorkshire,Worker (A rating),Skilled Worker
 Auto Claims Assist Ltd,Manchester,,Worker (A rating),Skilled Worker
 AUTO CLINIC (HIGH WYCOMBE) LIMITED,High Wycombe,Buckinghamshire,Worker (A rating),Skilled Worker
 Auto Ease ltd,Chesterfield,,Worker (A rating),Skilled Worker
-Auto Easy Network Limited,Rugby,,Worker (A rating),Skilled Worker
 Auto Expert Servicing Limited,Southall,,Worker (A rating),Skilled Worker
 AUTO FIX (LONDON) LIMITED ,LONDON,,Worker (A rating),Skilled Worker
 AUTO GARAGE NETWORK LTD,Melton Mowbray,,Worker (A rating),Skilled Worker
@@ -12826,7 +12824,6 @@ Avanti Fostering,Stanmore,,Worker (A rating),Skilled Worker
 Avanti Foundation Limited,Lincoln,,Worker (A rating),Skilled Worker
 AVANTI GAS LIMITED,CHESTERFIELD,,Worker (A rating),Skilled Worker
 AVANTI GAS LIMITED,CHESTERFIELD,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Avanti Global Limited,London,,Worker (A rating),Skilled Worker
 Avanti Homecare Limited,West Bridgford,Nottingham,Worker (A rating),Skilled Worker
 AVANTI HYLAS 2 LIMITED,London,,Worker (A rating),Skilled Worker
 Avanti Schools Trust,Stanmore,Middlesex,Worker (A rating),Skilled Worker
@@ -13556,8 +13553,9 @@ Azumi Ltd T/A Zuma,London,,Worker (A rating),Skilled Worker
 Azur Limited t/a LPM,London,,Worker (A rating),Skilled Worker
 Azura Advisors UK Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Azura Advisors UK Ltd,London,,Worker (A rating),Skilled Worker
-AZURA PARTNERS LTD,LONDON ,,Worker (A rating),Skilled Worker
+Azura Global Risks Limited,Chesterfield,,Worker (A rating),Skilled Worker
 AZURA PARTNERS LTD,LONDON ,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+AZURA PARTNERS LTD,LONDON ,,Worker (A rating),Skilled Worker
 Azure Care Ltd,Chatham,Kent,Worker (A rating),Skilled Worker
 AZURE LABS UK LIMITED,London,,Worker (A rating),Skilled Worker
 AZURE PICTURE LIMITED,London,England,Worker (A rating),Skilled Worker
@@ -14642,6 +14640,7 @@ Barefoot OXford Ltd ,Oxford ,,Worker (A rating),Skilled Worker
 BARENBRUG U.K. LIMITED,Bury St Edmunds,Suffolk,Worker (A rating),Skilled Worker
 Baresquare LTD,London,,Worker (A rating),Skilled Worker
 BARFI HOUSE LTD,Coventry,,Worker (A rating),Skilled Worker
+BARFIA ONLINE LTD,Wolverhampton ,,Worker (A rating),Skilled Worker
 Barfoot Farms Ltd,Bognor Regis,West Sussex,Worker (A rating),International Sportsperson
 BARGAIN AUTO SPARES LIMITED,Glasgow,,Worker (A rating),Skilled Worker
 Bargain Beer,Blackpool ,,Worker (A rating),Skilled Worker
@@ -14822,6 +14821,7 @@ BARRON FURNITURE LTD,Cleckheaton,,Worker (A rating),Skilled Worker
 Barron Furniture Ltd,Cleckheaton,,Worker (A rating),Skilled Worker
 Barron Kirk Quality Care ltd,Hastings,E.Sussex,Worker (A rating),Skilled Worker
 Barron McCann Limited ,Derby,,Worker (A rating),Skilled Worker
+Barrow Bluebirds Limited,Barrow-in-Furness,Cumbria,Worker (A rating),Skilled Worker
 barrow cricket club,barrow in furness,cumbria,Worker (A rating),International Sportsperson
 Barrow Eats Limited,Barrow-in-Furness,,Worker (A rating),Skilled Worker
 BARROW LOCAL LIMITED,Barrow-In-Furness,,Worker (A rating),Skilled Worker
@@ -14917,6 +14917,7 @@ BaseKit Platform Ltd.,Bristol,Bristol,Worker (A rating),Skilled Worker
 BASELINE AIRCONDITIONING UK LTD,Redhill,Surrey,Worker (A rating),Skilled Worker
 BASELINE INTEGRATED SERVICES LIMITED,GLOUCESTER,,Worker (A rating),Skilled Worker
 Basemap Limited,Guildford,Surrey,Worker (A rating),Skilled Worker
+Basement Force,Isleworth,,Worker (A rating),Skilled Worker
 Baserri Ltd,Leamington Spa,,Worker (A rating),Skilled Worker
 BASF Metals ltd,London,,Worker (A rating),Skilled Worker
 BASF Metals ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -15550,8 +15551,8 @@ Beautiful Tracking Limited,London,,Worker (A rating),Global Business Mobility: S
 Beautiful Tracking Limited,London,,Worker (A rating),Skilled Worker
 Beautiful Voice Limited,Oxford,,Worker (A rating),Skilled Worker
 BEAUTIFUL WORLD TRAINING ACADEMY LTD,Hounslow,,Worker (A rating),Skilled Worker
-BEAUTIZONE LTD,WOLVERHAMPTON,WEST MIDLANDS,Worker (A rating),Skilled Worker
-Beautology Laser & IPL Services Ltd,St. Neots,Cambs,Worker (A rating),Skilled Worker
+BEAUTIZONE LTD,MITCHAM,SURREY,Worker (A rating),Skilled Worker
+Beautology Laser & IPL Services Ltd,Bedford,Bedfordshire,Worker (A rating),Skilled Worker
 Beautology UK Ltd,Bristol,,Worker (A rating),Skilled Worker
 Beauty and Focus(UK) Ltd,London,,Worker (A rating),Skilled Worker
 Beauty and Nailbar,Portslade,Bershire,Worker (A rating),Skilled Worker
@@ -15918,7 +15919,6 @@ Belgusto Limited ,Southport,Merseyside,Worker (A rating),Skilled Worker
 BELHATI CONSULTING SERVICES LIMITED,Milton Keynes,,Worker (A rating),Skilled Worker
 Belhaven Hill School Trust,Dunbar,East Lothian,Temporary Worker (A rating),Charity Worker 
 Belhus Cricket Club,Grays,Essex,Worker (A rating),International Sportsperson
-BELIEVE & SONS LTD,Wolverhampton,,Worker (A rating),Skilled Worker
 BELIEVE AND ACHIEVE SUPPORT LTD,CRUMPSTALL,MANCHESTER,Worker (A rating),Skilled Worker
 Believe Direct Limited,London,,Worker (A rating),Skilled Worker
 Believe Direct Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -16238,7 +16238,6 @@ Bentley Road Veterinary Practice Ltd.,Doncaster,South Yorkshire,Worker (A rating
 Bentley Rowe Ltd,DAVENTRY,Northamptonshire,Worker (A rating),Skilled Worker
 Bentley Systems (UK) Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Bentley Systems (UK) Ltd,London,,Worker (A rating),Skilled Worker
-BENTLEY'S SEAFOOD RESTAURANTS LIMITED,London,,Worker (A rating),Skilled Worker
 Bentleys Restaurants Limited,Ipswich,Suffolk,Worker (A rating),Skilled Worker
 Bento Express UK Ltd ,Edinburgh,,Worker (A rating),Skilled Worker
 Bento House Limited,Bristol,,Worker (A rating),Skilled Worker
@@ -16430,7 +16429,6 @@ Bespoke Inns 2020 Limited,Derby,Derbyshire,Worker (A rating),Skilled Worker
 Bespoke J Limited,Kingston Upon Thames,,Worker (A rating),Skilled Worker
 BESPOKE JOINERY MANUFACTURES LTD,Bradford,West Yorkshire,Worker (A rating),Skilled Worker
 Bespoke Kitchens Solutions Limited ,London,,Worker (A rating),Skilled Worker
-BESPOKE LOG CABIN COMPANY LTD,Witnesham,Suffolk,Worker (A rating),Skilled Worker
 BESPOKE MARQUEE LDN LIMITED,London,,Worker (A rating),Skilled Worker
 BESPOKE PROFESSIONALS LIMITED,LONDON,,Worker (A rating),Skilled Worker
 Bespoke Specialist Care,"Coppull,",Lancashire,Worker (A rating),Skilled Worker
@@ -17399,6 +17397,7 @@ Birchlands (Haxby) Limited,Haxby,Yorkshire,Worker (A rating),Skilled Worker
 BIRCHLEY SUPPLIES LTD,Coventry,West Midlands,Worker (A rating),Skilled Worker
 Birchtree care Limited,london,,Worker (A rating),Skilled Worker
 Birchtree Sullivan Limited,London,,Worker (A rating),Skilled Worker
+Birchwood & Co Case Management Ltd,Sheffield,,Worker (A rating),Skilled Worker
 BIRCHWOOD CHILDRENS SERVICES LIMITED,WARRINGTON,,Worker (A rating),Skilled Worker
 Birchwood Dental Practice,Warrington,Cheshire,Worker (A rating),Skilled Worker
 Birchwood High School,Bishops Stortford,Hertfordshire,Worker (A rating),Skilled Worker
@@ -18006,8 +18005,8 @@ Blantyre Capital Limited,London,,Worker (A rating),Skilled Worker
 BLANTYRE NEWS LTD,Hamilton,,Worker (A rating),Skilled Worker
 Blash Limited,London,,Worker (A rating),Skilled Worker
 Blast Esports Limited,London,,Temporary Worker (A rating),Creative Worker
-Blast Esports Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Blast Esports Limited,London,,Worker (A rating),Skilled Worker
+Blast Esports Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 BLAST GLOBAL MEDIA UK LIMITED,London,,Worker (A rating),Skilled Worker
 Blast Loudspeakers Ltd,Brighton,,Worker (A rating),Skilled Worker
 Blast Theory,Brighton,East Sussex,Worker (A rating),Skilled Worker
@@ -18179,7 +18178,6 @@ BloomReach UK Ltd,London,,Worker (A rating),Skilled Worker
 BLOOMS HEALTHCARE LIMITED,MANCHESTER,,Worker (A rating),Skilled Worker
 Blooms Nurseries Limited,Diss,Norfolk,Worker (A rating),Skilled Worker
 Bloomsbury Football Foundation,London,,Worker (A rating),Skilled Worker
-Bloomsbury Glass Ltd,West Bromwich,,Worker (A rating),Skilled Worker
 BLOOMSBURY INSTITUTE LIMITED,London,,Worker (A rating),Skilled Worker
 Bloomsbury Publishing Plc,London,,Worker (A rating),Skilled Worker
 BLOOMSBURY REALTY MANAGEMENT LTD,Wembley,,Worker (A rating),Skilled Worker
@@ -18414,10 +18412,10 @@ Blue Whale Spa Ltd,Nottingham,,Worker (A rating),Skilled Worker
 BLUE WHALE SUPERMARKET LIMITED,Manchester ,,Worker (A rating),Skilled Worker
 BLUE WIRE CAPITAL LTD,London,,Worker (A rating),Skilled Worker
 Blue Wire Capital VC LLP,London,,Worker (A rating),Skilled Worker
-Blue Yonder Technology Solutions (UK) Limited,Bracknell,Berkshire,Worker (A rating),Skilled Worker
-Blue Yonder Technology Solutions (UK) Limited,Bracknell,Berkshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Blue Yonder Technology Solutions UK Limited,Bracknell,Berskshire,Worker (A rating),Skilled Worker
+Blue Yonder Technology Solutions (UK) Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Blue Yonder Technology Solutions (UK) Limited,London,,Worker (A rating),Skilled Worker
 Blue Yonder Technology Solutions UK Limited,Bracknell,Berskshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Blue Yonder Technology Solutions UK Limited,Bracknell,Berskshire,Worker (A rating),Skilled Worker
 Blue Zoo Productions Ltd,London,,Worker (A rating),Skilled Worker
 Blueangle UK Limited,London,,Worker (A rating),Skilled Worker
 Bluebell Care at Home Ltd ,Mold ,Flintshire ,Worker (A rating),Skilled Worker
@@ -18764,7 +18762,6 @@ BOC Limited,Woking,,Worker (A rating),Global Business Mobility: Senior or Specia
 BOC Limited,Woking,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
 BOC Limited,Woking,,Worker (A rating),Skilled Worker
 Boca Bar Group Ltd T/A The Tipsy Cow,Poulton Le Fylde,Lancashire,Worker (A rating),Skilled Worker
-Boca Restaurants Ltd ,Poulton Le Fylde,Lancashire,Worker (A rating),Skilled Worker
 BOCAN INTERNATIONAL LTD,LONDON,,Worker (A rating),Skilled Worker
 Boccard UK Limited,Sale,Cheshire,Worker (A rating),Skilled Worker
 Boccard UK Limited,Sale,Cheshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -18866,7 +18863,6 @@ Bold Investment Limited,London,,Worker (A rating),Skilled Worker
 Bold Rose Accountants,Slough,Berkshire,Worker (A rating),Skilled Worker
 Bold Rose Limited ,Slough,Berkshire,Worker (A rating),Skilled Worker
 BOLD SECURITY GROUP (UK) LTD,GRAYS,ESSEX,Worker (A rating),Skilled Worker
-BOLD SECURITY SOLUTIONS LTD,Glasgow,,Worker (A rating),Skilled Worker
 Bolden Group Limited,Liverpool,,Worker (A rating),Skilled Worker
 Bolder Academy Trust,Isleworth,,Worker (A rating),Skilled Worker
 Bolder TV Limited t/a Bolder Creative,Littlehampton,,Worker (A rating),Skilled Worker
@@ -18942,7 +18938,6 @@ BOLZE & MOOGY UK LIMITED,London,,Worker (A rating),Global Business Mobility: UK 
 BOLZE & MOOGY UK LIMITED,London,,Worker (A rating),Skilled Worker
 Bombardier Services (UK) Limited,Biggin Hill Airport,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Bombardier Services (UK) Limited,Biggin Hill Airport,,Worker (A rating),Skilled Worker
-Bombay & Co Ltd,Cheltenham,,Worker (A rating),Skilled Worker
 BOMBAY BICYCLE BATTERSEA LTD,London,,Worker (A rating),Skilled Worker
 BOMBAY BISTRO RESTAURENT LTD,LEICESTERSHIRE,,Worker (A rating),Skilled Worker
 Bombay Brothers Ltd,Reading ,,Worker (A rating),Skilled Worker
@@ -20104,7 +20099,6 @@ BRIDGEBIO UK LIMITED,London,,Worker (A rating),Global Business Mobility: Senior 
 BRIDGEBIO UK LIMITED,London,,Worker (A rating),Skilled Worker
 BRIDGECARE SOLUTIONS LTD,STEVENAGE,,Worker (A rating),Skilled Worker
 Bridgedale House (Fulwood),Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
-Bridgedale PCN,Preston,North west,Worker (A rating),Skilled Worker
 Bridgefellows Consultancy Limited,London,,Worker (A rating),Skilled Worker
 Bridgehaven Services UK Ltd,London,,Worker (A rating),Skilled Worker
 BridgeHead Software Limited,Leatherhead,Surrey,Worker (A rating),Skilled Worker
@@ -20409,7 +20403,7 @@ Bristal Investments Limited,Maidenhead,Berkshire,Worker (A rating),Skilled Worke
 Bristol 1 Domiciliary Specsavers Limited,Quedgeley,Glos,Worker (A rating),Skilled Worker
 Bristol Airport Limited,Bristol,,Worker (A rating),Skilled Worker
 Bristol Batteries Ltd,Bristol,,Worker (A rating),Skilled Worker
-Bristol Bawarchi Limited t/a King of Biryani,Bristol,,Worker (A rating),Skilled Worker
+Bristol Bawarchi Limited t/a King of Biryani,Cardiff,,Worker (A rating),Skilled Worker
 Bristol Bay Capital ,Staines ,,Worker (A rating),Skilled Worker
 Bristol Best Halal Butcher Ltd,Bristol,,Worker (A rating),Skilled Worker
 Bristol Cafe Ltd,Bristol,,Worker (A rating),Skilled Worker
@@ -20701,7 +20695,6 @@ BROADFIELD STORES LIMITED,CRAWLEY,,Worker (A rating),Skilled Worker
 Broadfields Primary School,Edgware,,Worker (A rating),Skilled Worker
 Broadgate Chiropractic Clinic,Leeds,West Yorkshire,Worker (A rating),Skilled Worker
 Broadheath Day Nursery,Worcester,Worcestershire,Worker (A rating),Skilled Worker
-Broadlands Hall Ltd,Nr Haverhill,Suffolk,Worker (A rating),Skilled Worker
 Broadlands Residential Care Home Ltd t/a Broadlands Care Home ,Nottingham,,Worker (A rating),Skilled Worker
 Broadleaf Partnership Trust,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 Broadleys Veterinary Hospital,Stirling,,Worker (A rating),Skilled Worker
@@ -21289,6 +21282,7 @@ BUCKINGHAM HOME CARE LTD T/A BUCKINGHAM HOME CARE,BUCKINGHAM,,Worker (A rating),
 BUCKINGHAM HOTELS GROUP LIMITED,High Wycombe,,Worker (A rating),Skilled Worker
 Buckingham Legal Associates,High Wycombe,Buckinghamshire,Worker (A rating),Skilled Worker
 Buckingham News,Buckinghamshire,,Worker (A rating),Skilled Worker
+Buckingham Parish Church,Buckingham,,Worker (A rating),Skilled Worker
 BUCKINGHAM STORES,Buckingham,,Worker (A rating),Skilled Worker
 Buckingham Town Cricket Club,Buckingham,Buckinghamshire,Worker (A rating),International Sportsperson
 Buckinghamshire County Council Schools,Aylesbury,Buckinghamshire,Worker (A rating),Skilled Worker
@@ -21335,6 +21329,7 @@ Buddhist Community Centre UK (BCCUK),Aldershot,,Temporary Worker (A rating),Char
 BUDDHIST GUMBA READING UK,WOKINGHAM,BERKSHIRE,Temporary Worker (A rating),Charity Worker 
 Buddi Limited,Rickmansworth,Hertfordshire,Worker (A rating),Skilled Worker
 Budding Learners Ltd,London,,Worker (A rating),Skilled Worker
+Buddy & Barney Ltd,Bath,,Worker (A rating),Skilled Worker
 BUDDY BEAR TRUST CONDUCTIVE EDUCATION SCHOOL,Dungannon,County Tyrone,Worker (A rating),Skilled Worker
 BUDENBERG GAUGE COMPANY LIMITED,ALTRINCHAM,GREATER MANCHESTER,Worker (A rating),Skilled Worker
 Budget Buddy Ltd,Wigan,,Worker (A rating),Skilled Worker
@@ -21698,7 +21693,6 @@ Buschelli Ltd,Manchester,,Worker (A rating),Skilled Worker
 BuschGVT,Crewe,Cheshire,Worker (A rating),Skilled Worker
 Buscon Limited,Watford,,Worker (A rating),Skilled Worker
 BUSE GASES LTD,West Bromwich,,Worker (A rating),Skilled Worker
-Bush House Pembroke Holding Limited t/a Glanenig Carehome,Talgarth,GB-POW,Worker (A rating),Skilled Worker
 Bush House Pembroke Limited ,Pembrokeshire,Wales,Worker (A rating),Skilled Worker
 Bush House Veterinary Group,Llandeilo,Carmarthenshire,Worker (A rating),Skilled Worker
 Bush Pharmacy ,London ,,Worker (A rating),Skilled Worker
@@ -21753,6 +21747,7 @@ Business Moves Ltd,Reading,,Worker (A rating),Skilled Worker
 Business Rates Hub Limited,Bury,Greater Manchester,Worker (A rating),Skilled Worker
 BUSINESS RATES RELIEF LIMITED,Essex,,Worker (A rating),Skilled Worker
 "BUSINESS RISKS INTERNATIONAL LIMITED,",Uxbridge,,Worker (A rating),Skilled Worker
+Business Savings Team Ltd t/a RVA Surveyors,Denton,,Worker (A rating),Skilled Worker
 Business School England Limited,London,,Worker (A rating),Skilled Worker
 Business Science Corporation Ltd,Staines,,Worker (A rating),Skilled Worker
 Business Services International (UK) Limited,London,,Worker (A rating),Skilled Worker
@@ -22467,6 +22462,7 @@ Cakes & Dreams Limited,Haydock,St Helens,Worker (A rating),Skilled Worker
 CAKES & FLAKES LTD,Wembley,,Worker (A rating),Skilled Worker
 Cakes & Shakes Ltd,Stockton on Tees,,Worker (A rating),Skilled Worker
 Cakes & Sweets Ltd T/A Cake Talk,London,,Worker (A rating),Skilled Worker
+CAKES AND BAKES GOODMAYES LIMITED,ILFORD,,Worker (A rating),Skilled Worker
 CAKES AND BAKES LUTON LIMITED,Luton,,Worker (A rating),Skilled Worker
 Cakes Incorporated Ltd TA Cake Box,Hull,,Worker (A rating),Skilled Worker
 Cakes N Shakes Desserts Ltd,Glasgow,Glasgow,Worker (A rating),Skilled Worker
@@ -22831,7 +22827,6 @@ Cameron Flow Control Technology (UK) Limited,Crawley,West Sussex,Worker (A ratin
 Cameron Landscapes and Garden Centre,Belfast,,Worker (A rating),Skilled Worker
 Cameron Mackintosh Ltd,London,,Temporary Worker (A rating),Creative Worker
 Cameron Mackintosh Ltd,London,,Worker (A rating),Skilled Worker
-Camertown Timber Merchants Limited,Hillingdon,,Worker (A rating),Skilled Worker
 Camfaud Concrete Pumps Ltd,Epping,essex,Worker (A rating),Skilled Worker
 Camfil Ltd,Haslingden,Lancashire ,Worker (A rating),Skilled Worker
 Camforyou Limited T/A Dawat Bar & Kitchen,London,,Worker (A rating),Skilled Worker
@@ -23210,7 +23205,6 @@ Capital Tax Accountants,Borehamwood,Hertfordshire,Worker (A rating),Skilled Work
 Capital Tech Limited,Fleet,Hampshire,Worker (A rating),Skilled Worker
 Capital Theatres,Edinburgh,,Temporary Worker (A rating),Creative Worker
 CAPITAL TRAINING AND DEVELOPMENT NETWORK,London,,Temporary Worker (A rating),Charity Worker 
-CAPITAL UK GROUP SERVICES LTD,Brighton,,Worker (A rating),Skilled Worker
 Capital Union Holding Limited,London,,Worker (A rating),Skilled Worker
 CAPITAL VEHICLE MAINTENANCE LIMITED,Isleworth,,Worker (A rating),Skilled Worker
 Capital Ventures Europe Limited,Ilford,,Worker (A rating),Skilled Worker
@@ -23844,7 +23838,6 @@ Caring Care Limited,Walsall,West Midlands,Worker (A rating),Skilled Worker
 Caring Comes 1st Ltd ,Bristol,,Worker (A rating),Skilled Worker
 CARING CONNECTIONS LIMITED,"Kirkby, Knowsley",North West,Worker (A rating),Skilled Worker
 Caring Consultancy Ltd,Southall,Middlesex,Worker (A rating),Skilled Worker
-Caring Crew Limited,Peterborough,,Worker (A rating),Skilled Worker
 CARING FEATHERS LTD ,London,,Worker (A rating),Skilled Worker
 Caring Focus Limited,Newcastle,Staffordshire,Worker (A rating),Skilled Worker
 CARING FOR CARE LIMITED,STOKE ON TRENT,,Worker (A rating),Skilled Worker
@@ -24046,7 +24039,7 @@ Carter Jonas Service Company ,Peterborough,,Worker (A rating),Skilled Worker
 Carter Manufacturing Limited,Abingdon,Oxfordshire,Worker (A rating),Skilled Worker
 CARTER TECH LTD,NEWQUAY,,Worker (A rating),Skilled Worker
 Carter Thermal Industries,Birmingham,UK (+44),Worker (A rating),Skilled Worker
-Carter-Ruck,London,,Worker (A rating),Skilled Worker
+Carter-Ruck LLP,London,,Worker (A rating),Skilled Worker
 Cartercom Ltd,Middlesbrough,,Worker (A rating),Skilled Worker
 Carterhatch Homes LTD,London,,Worker (A rating),Skilled Worker
 Carters Green Clinic & Business Centre Ltd,West Bromwich,,Worker (A rating),Skilled Worker
@@ -24136,6 +24129,7 @@ Cascade Aerospace Engineering Ltd,Camberley,Surrey,Worker (A rating),Skilled Wor
 Cascade Communications Limited,London,,Worker (A rating),Skilled Worker
 Cascade Parent Limited,London,,Worker (A rating),Skilled Worker
 Cascade Parent Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Cascader Ltd,London,,Worker (A rating),Skilled Worker
 Casco Food & Wine Ltd,Slough,Berkshire,Worker (A rating),Skilled Worker
 Cascoda Limited,Southampton,Hampshire,Worker (A rating),Skilled Worker
 CASE COLLECTION LTD,HOUNSLOW,,Worker (A rating),Skilled Worker
@@ -24217,7 +24211,7 @@ Castle  Cuisine Ltd,Nottinghamshire,,Worker (A rating),Skilled Worker
 Castle Air Limited,Liskeard,Cornwall,Worker (A rating),Skilled Worker
 Castle Care Scotland Ltd,Inverness,Highland,Worker (A rating),Skilled Worker
 Castle Cars Dudley Ltd,Dudley,,Worker (A rating),Skilled Worker
-castle central limited,Wes Bromwich,West Midlands,Worker (A rating),Skilled Worker
+castle central limited,solihull,West Midlands,Worker (A rating),Skilled Worker
 Castle Consulting Group Limited,Bromley,,Worker (A rating),Skilled Worker
 Castle Convenience,Northwich,,Worker (A rating),Skilled Worker
 Castle convenience ltd,Bournemouth,Dorset,Worker (A rating),Skilled Worker
@@ -24589,6 +24583,7 @@ CCR Equestrian Ltd t/a CCR Equestrian ,Gloucester,,Worker (A rating),Skilled Wor
 CCR Fastfoods Ltd,Rochdale,,Worker (A rating),Skilled Worker
 CCR Motor Co. Ltd.,Pontypridd,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 CCR Motor Co. Ltd.,Pontypridd,,Worker (A rating),Skilled Worker
+CCS Care Ltd,Lincoln,Lincolnshire,Worker (A rating),Skilled Worker
 CCS Consulting Limited,manchester,England - North West,Worker (A rating),Skilled Worker
 CCS Facades Ltd,High Wycombe ,Buckinghamshire,Worker (A rating),Skilled Worker
 CCS Homecare Services,Slough,,Worker (A rating),Skilled Worker
@@ -24874,7 +24869,6 @@ Cenkos Global Investment Limited,Wolverhampton,West Midlands,Worker (A rating),S
 Cenna Care Limited,Hatfield,,Worker (A rating),Skilled Worker
 Cennox Group Limited,Camberley,Surrey,Worker (A rating),Skilled Worker
 Cenobiologics Ltd,Milton Keynes,Bucks,Worker (A rating),Skilled Worker
-CENOVO LTD,Birmingham,,Worker (A rating),Skilled Worker
 Censo Biotechnologies Ltd trading as Axol Bioscience Ltd,Midlothian,Scotland,Worker (A rating),Skilled Worker
 CENSURA LTD,NORTH HARROW,MIDDLESEX,Worker (A rating),Skilled Worker
 CENTA-CO LTD,Chatham,England,Worker (A rating),Skilled Worker
@@ -25347,6 +25341,7 @@ Chaks ,Newcastle upon Tyne ,Tyne and Wear,Worker (A rating),Skilled Worker
 Chakwala Limited TA Akbar's Newcastle,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 CHALCRAFT HALL LTD t/as Chalcraft Hall Care Home,Bognor Regis,West Sussex,Worker (A rating),Skilled Worker
 Chalegrove Properties Limited,London,,Worker (A rating),Skilled Worker
+Chalemere Limited t/a Ashfield Court Care Home,Harrogate ,,Worker (A rating),Skilled Worker
 Chalfen of London,London,,Worker (A rating),Skilled Worker
 Chalfont Construction Limited,Gerrards Cross,Buckinghamshire,Worker (A rating),Skilled Worker
 CHALFONT TAXIS LIMITED,Amersham,Buckinghamshire,Worker (A rating),Skilled Worker
@@ -25486,6 +25481,7 @@ Channoil Consulting Ltd,London,,Worker (A rating),Skilled Worker
 Chantastic Ltd,Liverpool,Lancashire,Worker (A rating),Skilled Worker
 Chantecaille (UK)Ltd,London,,Worker (A rating),Skilled Worker
 Chantry Retirement Homes Ltd,Drybrook,Gloucestershire,Worker (A rating),Skilled Worker
+Chantry Tax & Advisory Ltd,London,,Worker (A rating),Skilled Worker
 CHANTUQUE (UK) LIMITED (Registered Address),London,,Worker (A rating),Skilled Worker
 Chaotic Works Limited,Plymouth,Devon,Worker (A rating),Skilled Worker
 CHAOXIAO LTD,London,,Worker (A rating),Skilled Worker
@@ -27590,6 +27586,7 @@ Claremont Care Home,Manchester,,Worker (A rating),Skilled Worker
 Claremont Communications Ltd,London,,Worker (A rating),Skilled Worker
 Claremont Court Care Home,Pontypridd,,Worker (A rating),Skilled Worker
 Claremont dental Practice,Seaford,East Sussex,Worker (A rating),Skilled Worker
+Claremont Dental Studio,Basingstoke,Hampshire,Worker (A rating),Skilled Worker
 Claremont High School,Harrow,Middlesex,Worker (A rating),Skilled Worker
 CLAREMONT LIVING LIMITED,Birmingham,Birmingham,Worker (A rating),Skilled Worker
 Claremont Park Limited,Edinburgh,,Worker (A rating),Skilled Worker
@@ -27870,6 +27867,7 @@ CLEARSKIN SKIN CARE LIMITED,Luton,,Worker (A rating),Skilled Worker
 ClearSpace Today Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ClearSpace Today Ltd,London,,Worker (A rating),Skilled Worker
 CLEARSPRING LIMITED,London ,,Worker (A rating),Skilled Worker
+Clearstream London Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Clearstream London Limited,London,,Worker (A rating),Skilled Worker
 Clearsulting Ltd,London,,Worker (A rating),Skilled Worker
 Clearsulting Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -27924,6 +27922,7 @@ Clementine Communications,Parsons Green,,Worker (A rating),Skilled Worker
 Clemessy UK Ltd,Bristol,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
 Clemessy UK Ltd,Bristol,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Clemessy UK Ltd,Bristol,,Worker (A rating),Skilled Worker
+Clenergy International (UK) Ltd,Birmingham,,Worker (A rating),Skilled Worker
 Cleo AI Ltd,London,,Worker (A rating),Skilled Worker
 CLEO Systems 24 Ltd,Ashford,Kent,Worker (A rating),Skilled Worker
 Cleobury Dental Practice,Cleobury Mortimer,,Worker (A rating),Skilled Worker
@@ -29209,7 +29208,7 @@ Community Health and Eyecare Limited,Preston,,Worker (A rating),Skilled Worker
 Community Health Partnerships,Manchester,,Worker (A rating),Skilled Worker
 Community Hosting and Support CIC,Gravesend,,Worker (A rating),Skilled Worker
 Community Housing ,Kidderminster,Worcestershire,Worker (A rating),Skilled Worker
-Community Housing and Therapy,London,Surrey,Worker (A rating),Skilled Worker
+Community Housing and Therapy,London,,Worker (A rating),Skilled Worker
 COMMUNITY INDEPENDENT LIVING LTD,Liverpool,Merseyside,Worker (A rating),Skilled Worker
 Community Interest Care CIC,Aberdaugleddau,Pembrokeshire,Worker (A rating),Skilled Worker
 COMMUNITY INTEREST LUTON CIC,LUTON,BEDFORDSHIRE,Worker (A rating),Skilled Worker
@@ -30155,6 +30154,7 @@ Copious Limited,Rochdale,,Worker (A rating),Skilled Worker
 Copius NI Ltd,Newtownabbey,Armagh,Worker (A rating),Skilled Worker
 Copland Property Limited,Glasgow,,Worker (A rating),Skilled Worker
 Copley Dental Centre,Halifax,,Worker (A rating),Skilled Worker
+Copley Point Capital Limited,London,,Worker (A rating),Skilled Worker
 Copner Mini Market,Portsmouth,,Worker (A rating),Skilled Worker
 Coppa Collective PLC,London,,Worker (A rating),Skilled Worker
 CoppaFeel!,London,,Worker (A rating),Skilled Worker
@@ -30519,7 +30519,6 @@ Cory,London,,Temporary Worker (A rating),International Agreement
 Cory Brothers Ltd,Ipswich,Suffolk,Worker (A rating),Skilled Worker
 Cos Freight Ltd,Luton,,Worker (A rating),Skilled Worker
 Cos Lane Medical Practice,Glenrothes,Fife,Worker (A rating),Skilled Worker
-COS Subs Limited T/A Subway,Wolverhampton,,Worker (A rating),Skilled Worker
 COS Subs Ltd T/A Subway,Wolverhampton,,Worker (A rating),Skilled Worker
 Cosa Vostra UK Limited,London,,Worker (A rating),Skilled Worker
 Cosart Limited,Cardiff,,Worker (A rating),Skilled Worker
@@ -30724,6 +30723,7 @@ COUNTY BUSINESS SERVICES LIMITED,London,London,Worker (A rating),Skilled Worker
 County Cabs Limited,Woking,Surrey,Worker (A rating),Skilled Worker
 County Care Berkshire Ltd,Windsor,Berkshire,Worker (A rating),Skilled Worker
 County Care Homes Limited T/A Norwood House,Ilford,Essex,Worker (A rating),Skilled Worker
+County Carers Ltd,Crowthorne,,Worker (A rating),Skilled Worker
 County Cars (2003) Limited ,Tipton,,Worker (A rating),Skilled Worker
 County Durham and Darlington NHS Foundation Trust,Darlington,County Durham,Worker (A rating),Skilled Worker
 COUNTY FOOD INGREDIENTS LTD, Wilmslow,Cheshire,Worker (A rating),Skilled Worker
@@ -31157,7 +31157,6 @@ CREATE ADVERTISING LIMITED,London,,Worker (A rating),Skilled Worker
 CREATE ADVERTISING LIMITED,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Create Cap Studios Ltd,London,,Worker (A rating),Skilled Worker
 Create Change London Ltd,London,,Worker (A rating),Skilled Worker
-Create Consulting Engineers Ltd,Norwich,United Kingdom,Worker (A rating),Skilled Worker
 Create Consulting Engineers Ltd,Norwich,United Kingdom,Worker (A rating),Skilled Worker
 Create Digital Solutions Ltd,Harrow,Middlesex,Worker (A rating),Skilled Worker
 Create Health Ltd,London,,Worker (A rating),Skilled Worker
@@ -31710,7 +31709,7 @@ CROWNEDASTAR RECRUTIMENT LTD,LONDON,,Worker (A rating),Skilled Worker
 Crownhill Supermarket,Crownhill,Milton Keynes,Worker (A rating),Skilled Worker
 Crowning Developments Limited,Manchester,,Worker (A rating),Skilled Worker
 Crowns Venues Ltd,Henfield,West Sussex,Worker (A rating),Skilled Worker
-Crownwise Consult Ltd ,Erith,,Worker (A rating),Skilled Worker
+Crownwise Consult Ltd,Erith,,Worker (A rating),Skilled Worker
 Crownwise Ltd,"Surrey,",London,Worker (A rating),Skilled Worker
 Crownwood Healthcare (Temple Ewell) Limited,Torquay,Devon,Worker (A rating),Skilled Worker
 Crowstone Dental Centre Ltd,Westcliff-on-sea,Essex,Worker (A rating),Skilled Worker
@@ -32041,7 +32040,7 @@ CULTURE HAUS LTD,London,,Worker (A rating),Skilled Worker
 CULTURE RESTAURANT AND BAR LTD,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 Culture15 Limited ,London ,,Worker (A rating),Skilled Worker
 CULTURETRIPART LIMITED,Swanscombe,KENT,Worker (A rating),Skilled Worker
-Culuru Consulting Limited,Borehamwood,,Worker (A rating),Skilled Worker
+Culuru Consulting Limited,London,,Worker (A rating),Skilled Worker
 Culverhay Surgery,Wotton under Edge,Gloucestershire,Worker (A rating),Skilled Worker
 Culwood House Residential Care Home ,Chesham,Bucks,Worker (A rating),Skilled Worker
 Culworth Grounds Farm Partnership,Thorpe Mandeville,Oxfordshire,Worker (A rating),Skilled Worker
@@ -33364,8 +33363,8 @@ Datamine International Ltd,Bristol,,Worker (A rating),Skilled Worker
 Dataminr UK Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Dataminr UK Ltd,London,,Worker (A rating),Skilled Worker
 DataObrii Ltd,London,England,Worker (A rating),Skilled Worker
-DATAPAO LIMITED,Nottingham,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-DATAPAO LIMITED,Nottingham,,Worker (A rating),Skilled Worker
+DATAPAO LIMITED,London,,Worker (A rating),Skilled Worker
+DATAPAO LIMITED,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 DATAPARE LTD,London,,Worker (A rating),Skilled Worker
 Datapharm Ltd,Leatherhead,Surrey,Worker (A rating),Skilled Worker
 DataProv Limited,London,,Worker (A rating),Skilled Worker
@@ -33470,9 +33469,9 @@ Daves James Limited ,Edgware,Please select...,Worker (A rating),Skilled Worker
 DAVETHAN TECHNOLOGIES LIMITED,London,,Worker (A rating),Skilled Worker
 Davey's Chemist,Huyton,Liverpool,Worker (A rating),Skilled Worker
 David  Smith Associates,Northampton,Northants,Worker (A rating),Skilled Worker
-DAVID & HANNAH DOWNEY T/A THE BANK,NEWRY,NORTHERN IRELAND,Worker (A rating),Skilled Worker
 DAVID ADKIN LIMITED,BANBURY,OXFORDSHIRE,Temporary Worker (A rating),Creative Worker
 David Andrew Estates Ltd,London,,Worker (A rating),Skilled Worker
+David Barbanel Limited,London,,Worker (A rating),Skilled Worker
 David Barrett Partners,London,,Worker (A rating),Skilled Worker
 David Benson Solicitors Ltd,London,,Worker (A rating),Skilled Worker
 DAVID BRENTMEAD LIMITED TRADING AS BRENTMEAD PHARMACY,LONDON,,Worker (A rating),Skilled Worker
@@ -33728,7 +33727,7 @@ DCM Projects Ltd.,Leyland,,Worker (A rating),Skilled Worker
 DCM Technologies Limited,London,,Worker (A rating),Skilled Worker
 DCN Diving UK Limited,Aberdeen,,Worker (A rating),Skilled Worker
 Dcodeit Ltd,London,,Worker (A rating),Skilled Worker
-DCR Systems Limited,Waterlooville,Hampshire,Worker (A rating),Skilled Worker
+DCR Systems Limited,Fareham,Hampshire,Worker (A rating),Skilled Worker
 DCS Apparel Ltd,Brentford,,Worker (A rating),Skilled Worker
 DCS TRAINING SERVICES LTD,MAIDSTONE,,Worker (A rating),Skilled Worker
 DCS&D Limited,Darlington,County Durham,Worker (A rating),Skilled Worker
@@ -34271,7 +34270,6 @@ Deltapro Tech Ltd,London,,Worker (A rating),Global Business Mobility: Senior or 
 Deltapro Tech Ltd,London,,Worker (A rating),Skilled Worker
 Deltashor Limited,Purfleet,Essex,Worker (A rating),Skilled Worker
 DeltaTicker Ltd,Watford,,Worker (A rating),Skilled Worker
-DELTATRACK LIMITED,London,,Worker (A rating),Skilled Worker
 Deltatre Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Deltatre Limited,London,,Worker (A rating),Skilled Worker
 DELTAUK SERVICES LTD,ilford,,Worker (A rating),Skilled Worker
@@ -35034,7 +35032,6 @@ DH PATEL & SD PATEL TA VICTORIA FILLING STATION,LEEDS,,Worker (A rating),Skilled
 DH RETAIL GROUP LTD,Hertfordshire,,Worker (A rating),Skilled Worker
 DH Spice uk ltd,welshpool ,powys,Worker (A rating),Skilled Worker
 DH TELECOM FIBER OPTIC LTD ,LONDON,,Worker (A rating),Skilled Worker
-DH TELECOM FIBER OPTIC LTD,LONDON,,Worker (A rating),Skilled Worker
 DH UK GROUP LTD,Harrow,,Worker (A rating),Skilled Worker
 DH-PR LIMITED,London,,Worker (A rating),Skilled Worker
 DHA AUTO SOLUTIONS LTD,Glasgow,,Worker (A rating),Skilled Worker
@@ -35131,7 +35128,7 @@ DHIYAN LIMITED,CROYDON,,Worker (A rating),Skilled Worker
 DHL Air (UK) Ltd,Derby,,Worker (A rating),Skilled Worker
 DHL Aviation (UK) Ltd,Derby,,Worker (A rating),Skilled Worker
 DHL Aviation (UK) Ltd,Derby,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-DHL eCommerce UK Limited,Coventry,,Worker (A rating),Skilled Worker
+DHL eCommerce UK Limited,Leeds,,Worker (A rating),Skilled Worker
 DHL Express UK LTD,Colnbrook,,Worker (A rating),Skilled Worker
 DHL GBS (UK) Limited,Milton Keynes,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 DHL GBS (UK) Limited,Milton Keynes,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
@@ -35515,7 +35512,7 @@ DIGNIFIED SERVICES LIMITED,Nottingham,,Worker (A rating),Skilled Worker
 Dignify Care Limited,Salisbury,Wiltshire,Worker (A rating),Skilled Worker
 Dignity Access Ltd,East Grinstead,WEST SUSSEX,Worker (A rating),Skilled Worker
 Dignity and Choice in Dying ,London,,Worker (A rating),Skilled Worker
-Dignity Complex Care Ltd,Salford,,Worker (B rating),Skilled Worker
+Dignity Complex Care Ltd,Salford,,Worker (A rating),Skilled Worker
 Dignity Direct Homecare Ltd,London,,Worker (A rating),Skilled Worker
 DIGNITY EXPRESS HEALTH CARE LTD,COVENTRY,,Worker (A rating),Skilled Worker
 Dignity Funerals Limited,Sutton Coldfield,West Midlands,Worker (A rating),Skilled Worker
@@ -35878,7 +35875,6 @@ Diverse Children Homes Ltd,London,,Worker (A rating),Skilled Worker
 Diverse City Care Ltd,Birmingham ,West Midlands,Worker (A rating),Skilled Worker
 DIVERSE DINING LTD,London,Greater London,Worker (A rating),Skilled Worker
 Diverse Home Care LTD,Nottingham,,Worker (A rating),Skilled Worker
-Diverse Services Limited,London,,Worker (A rating),Skilled Worker
 Diverse Services Ltd ,London,,Worker (A rating),Skilled Worker
 DIVERSE SOLUTION LTD,London,,Worker (A rating),Skilled Worker
 Diverse Youth NI,Belfast,Antrim,Worker (A rating),Skilled Worker
@@ -36736,6 +36732,7 @@ DOZZANG LTD,London,,Worker (A rating),Skilled Worker
 DP & K Rhodes Limited T/A Hordle Pharmacy,Lymington,Hampshire,Worker (A rating),Skilled Worker
 DP Capital Ltd,London,,Worker (A rating),Skilled Worker
 DP Care Group Ltd,High Wycombe,,Worker (A rating),Skilled Worker
+DP Cleantech UK Limited,Wolverhampton,West Midlands,Worker (A rating),Skilled Worker
 DP Dumfries Limited TA Domino's Pizza,Dumfries,Dumfries and Galloway,Worker (A rating),Skilled Worker
 DP INTERNATIONAL (UK) LTD,London,United Kingdom,Worker (A rating),Skilled Worker
 DP Morgan,Driffield,Yorkshire,Worker (A rating),Skilled Worker
@@ -38023,6 +38020,7 @@ E.L.F Zhou London Limited,London,,Worker (A rating),Skilled Worker
 e.l.f. Beauty UK Limited,Reading,Berkshire,Worker (A rating),Skilled Worker
 e.l.f. Beauty UK Limited,Reading,Berkshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 E.M Vehicle Solutions LTD,Manchester,,Worker (A rating),Skilled Worker
+E.N.E. Limited,Banbridge,County Down,Worker (A rating),Skilled Worker
 E.ON Control Solutions Ltd,Bury,Greater Manchester,Worker (A rating),Skilled Worker
 E.ON UK plc,Nottingham,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
 E.ON UK plc,Nottingham,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -38669,6 +38667,7 @@ EC English Cambridge Limited,Cambridge,,Worker (A rating),Skilled Worker
 EC Horsham Limited TA Esquires Coffee,Horsham,,Worker (A rating),Skilled Worker
 EC Learning Solutions Limited,Bathgate,,Worker (A rating),Skilled Worker
 Ec Markets Group Limited,London,,Worker (A rating),Skilled Worker
+EC MK (GLEBE FARM) LTD,Milton Keynes,,Worker (A rating),Skilled Worker
 EC SHIRLEY SOLIHULL LIMITED,SOLIHULL,,Worker (A rating),Skilled Worker
 EC Sports Physiotherapy Limited,Welwyn,Hertfordshire,Worker (A rating),Skilled Worker
 EC-Council Global Limited,London,,Worker (A rating),Skilled Worker
@@ -38813,7 +38812,6 @@ ECO RESTAURANTS & INVESTMENT GROUP LIMITED,London,,Worker (A rating),Skilled Wor
 ECO RETROFIT SOLUTIONS LTD,BIRMINGHAM,,Worker (A rating),Skilled Worker
 ECO Simplified Limited,Richmond,North Yorkshire,Worker (A rating),Skilled Worker
 Eco Sourcing Hub LTD,Sale,,Worker (A rating),Skilled Worker
-Eco Sports Limited,London,,Worker (A rating),Skilled Worker
 ECO SUBS LIMITED,Luton,,Worker (A rating),Skilled Worker
 Eco Systems Group Ltd,Kent,,Worker (A rating),Skilled Worker
 ECO TARGET LTD,Essex,,Worker (A rating),Skilled Worker
@@ -39539,11 +39537,11 @@ Eidosmedia Limited,London,,Worker (A rating),Skilled Worker
 Eidyn Care Limited,Edinburgh,,Worker (A rating),Skilled Worker
 Eidyn Medical Ltd,Edinburgh,,Worker (A rating),Skilled Worker
 EIFA International School,London,,Worker (A rating),Skilled Worker
-Eiffage Genie Civil UK,Milton Keynes,Chiswick,Worker (A rating),Skilled Worker
-Eiffage Genie Civil UK,Milton Keynes,Chiswick,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
-Eiffage Genie Civil UK,Milton Keynes,Chiswick,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-EIG Global Energy (Europe) Limited,London,,Worker (A rating),Skilled Worker
+Eiffage Genie Civil UK,London,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
+Eiffage Genie Civil UK,London,,Worker (A rating),Skilled Worker
+Eiffage Genie Civil UK,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 EIG Global Energy (Europe) Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+EIG Global Energy (Europe) Limited,London,,Worker (A rating),Skilled Worker
 Eigen Software Limited,Birmingham,,Worker (A rating),Skilled Worker
 Eigen Technologies Ltd,London,,Worker (A rating),Skilled Worker
 EIGENT UK LTD,London,,Worker (A rating),Skilled Worker
@@ -40029,10 +40027,11 @@ Eligarf Technologies (UK) Limited,Harrow,Middlesex,Worker (A rating),Skilled Wor
 Eligarf Technologies (UK) Limited,Harrow,Middlesex,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Eligasht UK Ltd,London,,Worker (A rating),Skilled Worker
 Eligible Limited,London,,Worker (A rating),Skilled Worker
+Eliko Food Distributors Limited Ltd T/A Eliko Food Distributors,Enfield,,Worker (A rating),Skilled Worker
 Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Worker (A rating),Tier 2 Ministers of Religion
-Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Temporary Worker (A rating),Religious Worker
-Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Worker (A rating),Skilled Worker
 Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Temporary Worker (A rating),Charity Worker 
+Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Worker (A rating),Skilled Worker
+Elim Foursquare Gospel Alliance,West Malvern,Worcestershire,Temporary Worker (A rating),Religious Worker
 Elim Foursquare Gospel Alliance (Nursing Homes Group) ,Armagh,Armagh,Worker (A rating),Skilled Worker
 ELIM TAMIL MINISTRIES,Harlow,Essex,Temporary Worker (A rating),Charity Worker 
 ELIM TAMIL MINISTRIES,Harlow,Essex,Worker (A rating),Tier 2 Ministers of Religion
@@ -40535,6 +40534,7 @@ EMERALD GREEN ENERGY LTD,Solihull,UK,Worker (A rating),Skilled Worker
 EMERALD GREEN LONDON LTD,LONDON,LONDON,Worker (A rating),Skilled Worker
 EMERALD HOUSE LETTINGS LTD,London,,Worker (A rating),Skilled Worker
 Emerald Investment Partners Ltd,London,,Worker (A rating),Skilled Worker
+Emerald Labs Ltd,London,,Worker (A rating),Skilled Worker
 Emerald Operating Partners Ltd,London,,Worker (A rating),Skilled Worker
 Emerald Operating Partners Ltd,London ,,Worker (A rating),Skilled Worker
 Emerald Power,Cheshire East,,Worker (A rating),Skilled Worker
@@ -41251,6 +41251,7 @@ ENRICH CONSTRUCTION LTD,Middlesex,,Worker (A rating),Skilled Worker
 ENRICH LEARNING TRUST,Norwich,Norfolk,Worker (A rating),Skilled Worker
 Enriching Healthcare Ltd t/a Heritage Healthcare Bristol,Bradley Stoke,Bristol,Worker (A rating),Skilled Worker
 Enrigin (Europe) Limited,London,,Worker (A rating),Skilled Worker
+Enrigin (Europe) Limited,London,,Worker (A rating),Skilled Worker
 Enrish Fernando Ltd ,Deven ,,Worker (A rating),Skilled Worker
 Enrish Ltd,Devon,,Worker (A rating),Skilled Worker
 Enrisk Consulting Ltd,London,,Worker (A rating),Skilled Worker
@@ -41325,8 +41326,8 @@ Entertainment Partners UK Limited,Wokingham,,Worker (A rating),Skilled Worker
 ENTERTAINMENT TRADE MANAGEMENT (AGENCIES) LTD,MANCHESTER,,Temporary Worker (A rating),Creative Worker
 Entex Projects Limited ,Rickmansworth,,Worker (A rating),Skilled Worker
 ENTHOS LTD (T/A Prodigy Lounge),London,,Worker (A rating),Skilled Worker
-Enthought Limited,Cambridge,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Enthought Limited,Cambridge,,Worker (A rating),Skilled Worker
+Enthought Limited,Cambridge,Cambs,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Enthought Limited,Cambridge,Cambs,Worker (A rating),Skilled Worker
 ENTIA LTD,LONDON,,Worker (A rating),Skilled Worker
 ENTICE FACILITY MANAGEMENT LTD.,Bracknell,Berkshire,Worker (A rating),Skilled Worker
 Enticing Foods Ltd T/A Subway,Coventry,,Worker (A rating),Skilled Worker
@@ -41514,9 +41515,7 @@ Epic Caterers ,Cardiff,,Worker (A rating),Skilled Worker
 Epic Elite Ltd,London,,Worker (A rating),Skilled Worker
 Epic Equip Ltd,Luton,,Worker (A rating),Skilled Worker
 EPIC FOOS LIMITED ,LUTON,,Worker (A rating),Skilled Worker
-Epic Games UK ltd,Guildford,Surrey,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Epic Games UK Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Epic Games UK ltd,Guildford,Surrey,Worker (A rating),Skilled Worker
 Epic Games UK Ltd,London,,Worker (A rating),Skilled Worker
 Epic IT Limited,Potters Bar,Hertfordshire,Worker (A rating),Skilled Worker
 Epic Management Limited ,London,,Worker (A rating),Skilled Worker
@@ -41757,7 +41756,6 @@ ERDAL LEGAL SOLUTIONS LTD,London,,Worker (A rating),Skilled Worker
 Erdem Moralioglu Ltd dba ERDEM,London,,Worker (A rating),Skilled Worker
 ERDENE LTD,LONDON,,Worker (A rating),Skilled Worker
 Erdington Accident Repair Centre Ltd,Birmingham,,Worker (A rating),Skilled Worker
-Erdington Medical Ltd,Watford,,Worker (A rating),Skilled Worker
 Erdis Nigeria UK Limited,London,,Worker (A rating),Skilled Worker
 ERE LTD,Dorchester,,Worker (A rating),Skilled Worker
 ERE OKO FOODS UK LTD,Romford,Essex,Worker (A rating),Skilled Worker
@@ -42146,7 +42144,7 @@ ESTS GB Ltd,Daventry,Northants,Worker (A rating),Skilled Worker
 ESTU Global Ltd,London,,Worker (A rating),Skilled Worker
 eSubstance Limited t/a INK,London,,Worker (A rating),Skilled Worker
 eSubstance Limited t/a INK,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-esure Services Limited,Reigate,Surrey,Worker (A rating),Skilled Worker
+esure Services Limited,Eastleigh,Hampshire,Worker (A rating),Skilled Worker
 ESV Brands Ltd,London,,Worker (A rating),Skilled Worker
 ESV International Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ESV International Ltd,London,,Worker (A rating),Skilled Worker
@@ -42164,6 +42162,7 @@ ET London,London,UK,Worker (A rating),Skilled Worker
 ET Planning Ltd,Crowthorne,,Worker (A rating),Skilled Worker
 ET2C International (UK) Ltd,London ,Hertfordshire,Worker (A rating),Skilled Worker
 ETA COURIERS LTD,WALSALL,,Worker (A rating),Skilled Worker
+Eta Delta Ltd,Glasgow,,Worker (A rating),Skilled Worker
 ETA GREEN POWER LTD,HETHEL,NORFOLK,Worker (A rating),Skilled Worker
 ETA Logistics (UK) Limited,Camberley,,Worker (A rating),Skilled Worker
 ETA Sports LLP,Lancashire,,Worker (A rating),Skilled Worker
@@ -42250,6 +42249,7 @@ Ethypharm UK Ltd,Wooburn Green,Buckinghamshire,Worker (A rating),Global Business
 Ethypharm UK Ltd,Wooburn Green,Buckinghamshire,Worker (A rating),Skilled Worker
 ETI HITIT UK LTD,London,,Worker (A rating),Skilled Worker
 ETI HITIT UK LTD,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+etiCloud Limited,Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
 Etihad Airways,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Etihad Construction LTD.,Manchester,,Worker (A rating),Skilled Worker
 ETIHAD MOBILE & ELECTRONICS LTD,Luton,,Worker (A rating),Skilled Worker
@@ -42834,7 +42834,7 @@ Every Nation Ministries Belfast,BELFAST,,Worker (A rating),Tier 2 Ministers of R
 EVERY SENSATION CARE LTD,NOTTINGHAM,,Worker (A rating),Skilled Worker
 Every Space Ltd,Wembley,,Worker (A rating),Skilled Worker
 Every Tuesday Limited,Buckfastleigh,Devon,Worker (A rating),Skilled Worker
-Everybody Agency Limited,London,London,Worker (A rating),Skilled Worker
+Everybody Agency Limited,London,,Worker (A rating),Skilled Worker
 Everybody Eats Ltd,London,,Worker (A rating),Skilled Worker
 Everybody Go Ltd.,Manchester,,Worker (A rating),Skilled Worker
 Everybody Talks Ltd,Tooting,London,Worker (A rating),Skilled Worker
@@ -44927,7 +44927,6 @@ Fidera Management Limited,London,,Worker (A rating),Skilled Worker
 Fideres U.K. Ltd,London,,Worker (A rating),Skilled Worker
 FIDES BOX AND PACK LIMITED,CANTERBURY,,Worker (A rating),Global Business Mobility: UK Expansion Worker
 Fidler & Pepper Limited,Sutton-In-Ashfield,Nottinghamshire,Worker (A rating),Skilled Worker
-Fidler & Pepper Limited,Sutton-In-Ashfield,Nottinghamshire,Worker (A rating),Skilled Worker
 Fido Tech,Bicester,Oxfordshire,Worker (A rating),Skilled Worker
 FIDUCIA CAPITAL LLP,LONDON,,Worker (A rating),Skilled Worker
 Fiducia DLT Ltd,London,,Worker (A rating),Skilled Worker
@@ -45224,7 +45223,6 @@ Finman Group  UK Ltd,Birmingham,,Worker (A rating),Skilled Worker
 Finmechanics UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Finmechanics UK Limited,London,,Worker (A rating),Skilled Worker
 Finmile AI Limited,London,,Worker (A rating),Skilled Worker
-Finmo Limited,London,,Worker (A rating),Skilled Worker
 FiNN Home Care Ltd,Wantage,,Worker (A rating),Skilled Worker
 Finn Lough,Enniskillen,Fermanagh,Worker (A rating),Skilled Worker
 FINN Partners Limited ,London ,,Worker (A rating),Skilled Worker
@@ -45642,6 +45640,7 @@ Fitness Regime Ltd T/A Sparta Warrior ,Oldham,,Worker (A rating),Skilled Worker
 FitnessGenes Ltd ,Bicester ,Oxfordshire ,Worker (A rating),Skilled Worker
 FITnFIX Ltd,Beckenham,Surrey,Worker (A rating),Skilled Worker
 Fitou Limited,London,,Worker (A rating),Skilled Worker
+FitPharm Limited t/a Chobham Pharmacy,Woking,Surrey,Worker (A rating),Skilled Worker
 FITPRO-X LIMITED,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 FITRADE PARTNERS LTD (GB) (12493307),London,,Worker (A rating),Skilled Worker
 Fitted Home Alarms Ltd,High Wycombe,,Worker (A rating),Skilled Worker
@@ -46340,7 +46339,6 @@ FOLLIS HEALTHCARE LIMITED,GLOUCESTER,,Worker (A rating),Skilled Worker
 Follow Your Fire LTD,Cambridge,Cambridgeshire,Worker (A rating),Skilled Worker
 FollowApp Care Limited,London ,,Worker (A rating),Skilled Worker
 Folly Bridge Brasserie Ltd,Oxford,,Worker (A rating),Skilled Worker
-Follylak Limited,South Ockendon,,Worker (A rating),Skilled Worker
 FOMO Models & Creative Ltd,London,,Temporary Worker (A rating),Creative Worker
 Fomtech Ltd (Floww),London,,Worker (A rating),Scale-up
 Fomtech Ltd (Floww),London,,Worker (A rating),Skilled Worker
@@ -46672,7 +46670,6 @@ Forfar Chelsea Ltd,London,London,Worker (A rating),Skilled Worker
 Forfar Education Ltd,London,,Worker (A rating),Skilled Worker
 Forfar Hardware Ltd (Trading as David Irons - DIY Homeware & Department Store),Forfar,,Worker (A rating),Skilled Worker
 Forfar Hot Food Limited,ESSEX,England,Worker (A rating),Skilled Worker
-Forfar Supermarkets Ltd,Forfar,,Worker (A rating),Skilled Worker
 Forfar Visionplus Limited ,Forfar,Angus,Worker (A rating),Skilled Worker
 ForFarmers UK Limited,Rougham,Bury St Edmunds,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 ForFarmers UK Limited,Rougham,Bury St Edmunds,Worker (A rating),Skilled Worker
@@ -47075,6 +47072,7 @@ Fox Head Britain ,Quedgeley,Gloucester,Worker (A rating),Global Business Mobilit
 Fox Head Britain ,Quedgeley,Gloucester,Worker (A rating),Skilled Worker
 Fox Lodge Cricket Club,Strabane,Co Tyrone,Worker (A rating),International Sportsperson
 Fox Marble Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Fox Morris Group Ltd,Preston,,Worker (A rating),Skilled Worker
 Fox Prime Couriers Limited,Leicester,,Worker (A rating),Skilled Worker
 Fox Studios Limited,Plymouth,,Worker (A rating),Skilled Worker
 Fox Williams LLP,London,,Worker (A rating),Skilled Worker
@@ -47320,7 +47318,6 @@ Free Presbyterian Church of Scotland,Glasgow,,Worker (A rating),Tier 2 Ministers
 Free Presbyterian Church of Scotland,Glasgow,,Temporary Worker (A rating),Charity Worker 
 Free Presbyterian Church of Scotland,Glasgow,,Temporary Worker (A rating),Religious Worker
 FREE SPIRIT HOSPITALITY LIMITED,London,,Worker (A rating),Skilled Worker
-Free Trade Agency,London,,Temporary Worker (A rating),Creative Worker
 Free Trade Beers and Minerals Limited,Romford,Essex,Worker (A rating),Skilled Worker
 Free Trade Organisation,London,,Temporary Worker (A rating),Creative Worker
 FREE WORLD ENTERPRISES LTD,Saffron Walden,Essex,Temporary Worker (A rating),Creative Worker
@@ -47500,6 +47497,7 @@ FRESHCO LOCAL,Hereford,,Worker (A rating),Skilled Worker
 Freshco Stores,Grays,,Worker (A rating),Skilled Worker
 Freshcuts FC Coventry Ltd,Coventry,,Worker (A rating),Skilled Worker
 Freshdale Supplies Ltd,Southall,Middx,Worker (A rating),Skilled Worker
+Freshdental London Limited,London,,Worker (A rating),Skilled Worker
 FRESHERS DELIVERY LTD,Bournemouth,,Worker (A rating),Skilled Worker
 FRESHERY UK LIMITED,Degenham,,Worker (A rating),Skilled Worker
 Freshfields Service Company,London,,Worker (A rating),Skilled Worker
@@ -47933,6 +47931,7 @@ Fumb Games Limited,Esher,Surrey,Worker (A rating),Skilled Worker
 Fun Fiesta Limited ,London ,,Worker (A rating),Skilled Worker
 Funcell Games UK Ltd,London,,Worker (A rating),Skilled Worker
 Funcell Games UK Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Functional Movement Physiotherapy Limited,Liverpool,,Worker (A rating),Skilled Worker
 Fund for Global Human Rights UK,London,,Worker (A rating),Skilled Worker
 Fundamental Media Limited,London,,Worker (A rating),Skilled Worker
 Fundamental Textiles Ltd,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
@@ -49188,8 +49187,8 @@ GEEKPHONE LTD,London,,Worker (A rating),Skilled Worker
 Geekplus UK Limited,Daresbury,,Worker (A rating),Skilled Worker
 Geeks and Beats Ltd,Ilford,,Worker (A rating),Skilled Worker
 Geeks Ltd,Sutton,London,Worker (A rating),Skilled Worker
-Geely Auto UK Limited,Milton Keynes,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Geely Auto UK Limited,Milton Keynes,,Worker (A rating),Skilled Worker
+Geely Auto UK Limited,Coventry,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Geely Auto UK Limited,Coventry,,Worker (A rating),Skilled Worker
 Geely Design UK Ltd ,Coventry ,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Geely Design UK Ltd ,Coventry ,,Worker (A rating),Skilled Worker
 Geewick Limited ,London,,Worker (A rating),Skilled Worker
@@ -50199,6 +50198,7 @@ Glance-Global Audience & Content Evolution Ltd,London,,Worker (A rating),Skilled
 Glancestyle Care Homes Limited,Cockpole Green,Berkshire,Worker (A rating),Skilled Worker
 Glancy Nicholls Architects Ltd,Birmingham,,Worker (A rating),Skilled Worker
 Glandy Cross filling station and Post Office,Clynderwen,Carmarthenshire,Worker (A rating),Skilled Worker
+Glanenig Ltd t/a Glanenig Carehome,Talgarth,GB-POW,Worker (A rating),Skilled Worker
 GLANENIG RESIDENTIAL HOME,TALGARTH,,Worker (A rating),Skilled Worker
 GLANUA UK LTD,Bishops Stortford ,Herfordshire ,Worker (A rating),Skilled Worker
 GLAS Business Solutions Ltd,Pontypridd,RCT,Worker (A rating),Skilled Worker
@@ -51131,10 +51131,11 @@ Goddard Consulting LLP,London,,Worker (A rating),Skilled Worker
 Goddard Littlefair Limited,London,,Temporary Worker (A rating),Creative Worker
 Goddard Littlefair Limited,London,,Worker (A rating),Skilled Worker
 Goddard Veterinary Group Limited,Greater London,Essex,Worker (A rating),Skilled Worker
-Godel Technologies Europe Ltd,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
+Goddiva Limited,Romford,Essex,Worker (A rating),Skilled Worker
 Godel Technologies Europe Ltd,Manchester,Greater Manchester,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Godesic Limited T/A Cutover,London,,Worker (A rating),Skilled Worker
+Godel Technologies Europe Ltd,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
 Godesic Limited T/A Cutover,London,,Worker (A rating),Scale-up
+Godesic Limited T/A Cutover,London,,Worker (A rating),Skilled Worker
 Godesic Limited T/A Cutover,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Godfather Pizza,Burton On Trent,Staffordshire,Worker (A rating),Skilled Worker
 Godfirst Church Cheltenham,Cheltenham,Gloucestershire,Temporary Worker (A rating),Charity Worker 
@@ -51811,7 +51812,6 @@ Grab Express Ltd,Silsoe Bedfordshire,United Kingdom,Worker (A rating),Skilled Wo
 GRAB ME SUSHI LIMITED,London,,Worker (A rating),Skilled Worker
 GRAB SOME FURNITURE LTD,Mitcham,,Worker (A rating),Skilled Worker
 GRABEN PARTS UK LTD,Twickenham,,Worker (A rating),Skilled Worker
-GRABIFY LTD,Glasgow,,Worker (A rating),Skilled Worker
 Grabyo Limited,London,,Worker (A rating),Skilled Worker
 Grace & Co (Retail) Ltd,Ashby de la Zouch,Leicestershire,Worker (A rating),Skilled Worker
 GRACE & GLORY NEWS LIMITED,Brighton,,Worker (A rating),Skilled Worker
@@ -52429,7 +52429,7 @@ Green Grass Management Ltd,London,,Worker (A rating),Skilled Worker
 GREEN HALL HOUSING LIMITED,Birmingham,,Worker (A rating),Skilled Worker
 Green Harvest Capital Consulting Limited,Exeter,Devon,Worker (A rating),Skilled Worker
 GREEN HEALTH UTILITIES SERVICES LTD,LONDON,,Worker (A rating),Skilled Worker
-Green Hill Band Ltd,Kingsclere,Hampshire,Worker (A rating),Skilled Worker
+Green Hill Band Ltd,Heckfield,Hampshire,Worker (A rating),Skilled Worker
 Green Hollow Veterinary Surgery ,Shrewsbury ,Shropshire,Worker (A rating),Skilled Worker
 Green Home Plans Limited,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 GREEN HYBRID GLOBAL LTD,Leicester,,Worker (A rating),Skilled Worker
@@ -53043,6 +53043,7 @@ GRUB24UK LIMITED,London ,,Worker (A rating),Skilled Worker
 Gruber Logistics (UK) Limited,London,,Worker (A rating),Skilled Worker
 GRUBS UP LIMITED,Taunton,Somerset,Worker (A rating),Skilled Worker
 GRUBUSTERS LTD t/a Grubusters,Dundee,,Worker (A rating),Skilled Worker
+Gruff Limited,London,,Worker (A rating),Skilled Worker
 Grunberg and Co Ltd. Ta Grunberg and Co,London,,Worker (A rating),Skilled Worker
 Grundfos Pumps Limited,Bedfordshire,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Grundfos Pumps Limited,Bedfordshire,,Worker (A rating),Skilled Worker
@@ -57004,6 +57005,7 @@ Hijaz Travel Limited,Birmingham,,Worker (A rating),Skilled Worker
 HIK Limited,London,,Worker (A rating),Skilled Worker
 Hikapee Ltd.,Epsom,Surrey,Temporary Worker (A rating),Creative Worker
 Hikapee Ltd.,Epsom,Surrey,Worker (A rating),Skilled Worker
+Hikari (JP) Limited ,Leeds,,Worker (A rating),Skilled Worker
 Hikma Pharmaceuticals PLC,London,,Worker (A rating),Skilled Worker
 Hikma Pharmaceuticals PLC,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Hikvision UK Limited,Uxbridge,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -57608,7 +57610,7 @@ HOBSONS FISH & CHIPS CHARING CROSS LTD,London,,Worker (A rating),Skilled Worker
 HOBSONS SOHO LTD,London,,Worker (A rating),Skilled Worker
 Hoburne Group,Christchurch,Dorset,Worker (A rating),Skilled Worker
 Hobz Bakery Ltd,Edinburgh,,Worker (A rating),Skilled Worker
-Hoc Age Limited,London,,Worker (A rating),Skilled Worker
+Hoc Age Limited,Leicster,,Worker (A rating),Skilled Worker
 HOC: MK LTD,MILTON KEYNES,,Worker (A rating),Skilled Worker
 Hochiki Europe UK Ltd,Gillingham,Kent,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Hochiki Europe UK Ltd,Gillingham,Kent,Worker (A rating),Skilled Worker
@@ -58749,7 +58751,6 @@ HS LOTHIAN LTD,Livingston,,Worker (A rating),Skilled Worker
 HS Printing & Computing Ltd T/A Broadway Printers & Computers,Wallington,Surrey,Worker (A rating),Skilled Worker
 HS STAFFORD LTD T/A  Nishads,Stafford,England,Worker (A rating),Skilled Worker
 HS Subs1 Ltd,Redditch,Worchestershire,Worker (A rating),Skilled Worker
-HS Traders Ltd ,Halifax,,Worker (A rating),Skilled Worker
 HS UK Enterprise Ltd,"Newbridge,",,Worker (A rating),Skilled Worker
 HS&A LIMITED,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 HS&M LTD,London,,Worker (A rating),Skilled Worker
@@ -58948,8 +58949,6 @@ Hugo Harrison Limited ,London ,,Worker (A rating),Skilled Worker
 Hugo Technologies Limited,Bromley,Kent,Worker (A rating),Skilled Worker
 HUGUENOT SERVICES LIMITED,LONDON,,Worker (A rating),Skilled Worker
 Huhtamaki (Lurgan) Ltd,Craigavon,Armagh,Worker (A rating),Skilled Worker
-Huhtamaki BCP Limited,Blackburn,,Worker (A rating),Skilled Worker
-Huhtamaki BCP Limited,Blackburn,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Huientz UK Ltd,London,,Worker (A rating),Skilled Worker
 HUIKANG HEALTHCARE LTD,Buckinghamshire,,Worker (A rating),Skilled Worker
 Hujjat-ul-Islam Hitchin Mosque,Hitchin,Hertfordshire,Worker (A rating),Tier 2 Ministers of Religion
@@ -59900,6 +59899,7 @@ ICS.AI Limited,Basingstoke,,Worker (A rating),Skilled Worker
 ICSS LTD,Aberdeen,,Worker (A rating),Skilled Worker
 ICT Revolutions Ltd,Oswestry,Shropshire,Worker (A rating),Skilled Worker
 ICTI Care (Europe) Limited,London,,Worker (A rating),Skilled Worker
+ICTN Limited,Stoke On Trent,Staffordshire,Worker (A rating),Skilled Worker
 ICTS Europe Systems Limited,London,,Worker (A rating),Skilled Worker
 ICTS UK Ltd,London,,Worker (A rating),Skilled Worker
 ICU Medical International Limited,Ashford,Kent,Worker (A rating),Skilled Worker
@@ -60734,6 +60734,7 @@ Improbable Worlds Ltd,London,,Worker (A rating),Skilled Worker
 Improvability AI,London,,Worker (A rating),Skilled Worker
 Improved Corporate Finance UK Ltd.,London,Marylebone,Worker (A rating),Skilled Worker
 Improvenergy Solutions Ltd ,Oldham,,Worker (A rating),Skilled Worker
+IMPULSE DEALS LTD,Blackpool,,Worker (A rating),Skilled Worker
 Impulse Innovations Limited,London,London,Worker (A rating),Skilled Worker
 IMPULSE STORES LTD,Bury,,Worker (A rating),Skilled Worker
 Impulsebuy UK-SL Limited,Ramsgate,,Worker (A rating),Skilled Worker
@@ -60921,7 +60922,6 @@ Independent Design House Ltd,Maidstone,Kent,Worker (A rating),Skilled Worker
 Independent Digital News and Media Limited,London  ,,Worker (A rating),Skilled Worker
 Independent Educational Association Ltd,London,,Temporary Worker (A rating),Charity Worker 
 Independent Educational Association Ltd,London,,Worker (A rating),Skilled Worker
-Independent European Certification Limited,Spalding,Lincolnshire,Worker (A rating),Skilled Worker
 INDEPENDENT FLEET CARE LTD,BARKING,Essex,Worker (A rating),Skilled Worker
 Independent Food Market Ltd,London,,Worker (A rating),Skilled Worker
 Independent Forgings and Alloys LTD,Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
@@ -60978,7 +60978,6 @@ INDIA ZONES,"Gloucester, Gloucestershire",,Worker (A rating),Skilled Worker
 IndiaCast UK Ltd,Harrow,Middlesex,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 IndiaCast UK Ltd,Harrow,Middlesex,Temporary Worker (A rating),Creative Worker
 IndiaCast UK Ltd,Harrow,Middlesex,Worker (A rating),Skilled Worker
-Indian Affair Limited,Birmingham,,Worker (A rating),Skilled Worker
 INDIAN ARK KENILWORTH LTD TA Indian Ark  ,Kenilworth,,Worker (A rating),Skilled Worker
 Indian Basmati Lmited,Edinburgh,,Worker (A rating),Skilled Worker
 Indian Brasserie NE Ltd,Seahouses,,Worker (A rating),Skilled Worker
@@ -61830,7 +61829,6 @@ Inspired Life Care Ltd,Crewe,Cheshire,Worker (A rating),Skilled Worker
 Inspired Lighting Ltd,Heywood,,Worker (A rating),Skilled Worker
 Inspired Limited,Kirkham,Lancashire,Worker (A rating),Skilled Worker
 Inspired Pet Nutrition Ltd,Topcliffe,North Yorskhire,Worker (A rating),Skilled Worker
-Inspired PLC,Preston,,Worker (A rating),Skilled Worker
 Inspired Project Developments Limited,Manchester,,Worker (A rating),Skilled Worker
 INSPIRED SECURITY SOLUTIONS (MANCHESTER) LTD,Crewe,,Worker (A rating),Skilled Worker
 Inspired Testing Limited,London,,Worker (A rating),Skilled Worker
@@ -61851,7 +61849,6 @@ INSPIZER LTD,London,,Worker (A rating),Skilled Worker
 INSTA MEDI CARE SOLUTIONS LIMITED,Luton,,Worker (A rating),Skilled Worker
 Insta Rice Ltd,London,,Worker (A rating),Skilled Worker
 Instabase UK Ltd,London,,Worker (A rating),Skilled Worker
-Instabook Ltd,London,,Worker (A rating),Skilled Worker
 INSTADEEP LTD,London,,Worker (A rating),Skilled Worker
 INSTAGRID UK LTD,CRAWLEY,,Worker (A rating),Skilled Worker
 Installation Maintenance And Controls Ltd,Coventry,,Worker (A rating),Skilled Worker
@@ -62025,6 +62022,7 @@ Integrated Dentalcare Ltd.,Edinburgh,,Worker (A rating),Skilled Worker
 Integrated Designs and Associate's,Birmingham,,Worker (A rating),Skilled Worker
 Integrated Digital Solutions Limited,Buckinghamshire,,Worker (A rating),Skilled Worker
 Integrated Doorset Solutions Limited,Mansfield,Nottinghamshire,Worker (A rating),Skilled Worker
+Integrated Ecological Solutions Ltd,Bristol,North Somerset,Worker (A rating),Skilled Worker
 Integrated Environmental Solutions Limited,Glasgow,,Worker (A rating),Skilled Worker
 INTEGRATED FAMILY SUPPORT LIMITED,FOREST HILL,,Worker (A rating),Skilled Worker
 Integrated Family Support Limited,Enfield,,Worker (A rating),Skilled Worker
@@ -62035,6 +62033,7 @@ Integrated Graphene Ltd T/A iGii,Stirling,,Worker (A rating),Skilled Worker
 Integrated IT Solutions Ltd,Southall,Middlesex,Worker (A rating),Skilled Worker
 Integrated Marketing Solutions Ltd,london,,Worker (A rating),Skilled Worker
 Integrated Media Solutions LTD,Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
+Integrated Nursing Home Ltd,Leighton Buzzard,,Worker (A rating),Skilled Worker
 Integrated Pathology Partnerships,London,,Worker (A rating),Skilled Worker
 Integrated Payment Solutions Ltd,London,,Worker (A rating),Skilled Worker
 INTEGRATED RESEARCH UK LTD,Marlow,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -63136,7 +63135,6 @@ ISHA FOUNDATION,Slough,Berkshire,Temporary Worker (A rating),Charity Worker
 ISHA GROUP UK PVT LTD T/a The Souvlaki,London ,,Worker (A rating),Skilled Worker
 ISHA RETAILERS LIMITED,Gloucester,,Worker (A rating),Skilled Worker
 Ishaaq and Tahseen Ltd,London,,Worker (A rating),Skilled Worker
-Ishaaq and Tahseen Ltd T/A German Doner Kebab,London,,Worker (A rating),Skilled Worker
 ISHAAS INDIAN EATERY LIMITED,AMBLESIDE,UK,Worker (A rating),Skilled Worker
 Ishak Practices Ltd,Nottingham,Nottinghamshire,Worker (A rating),Skilled Worker
 Ishan Ltd T/A Essential Express Food & Wine,London,,Worker (A rating),Skilled Worker
@@ -63844,7 +63842,7 @@ J&C Soul CIC,London,Tower Hamlett,Temporary Worker (A rating),Charity Worker
 J&D Pierce Contracts Limited,Glengarnock,Ayrshire,Worker (A rating),Skilled Worker
 J&D UK immigration Services LTD.,OLDBURY,West Midlands,Worker (A rating),Skilled Worker
 J&D Wilkie Ltd,Kirriemuir,Angus,Worker (A rating),Skilled Worker
-J&E Group Ltd,Stirlingshire,,Worker (A rating),Skilled Worker
+J&E Group Ltd,GLASGOW,,Worker (A rating),Skilled Worker
 J&E Shepherd,Edinburgh,Midlothian,Worker (A rating),Skilled Worker
 J&F FOODS LTD,Lowestoft,,Worker (A rating),Skilled Worker
 J&G Meakin Cricket Club,Stoke-on-Trent,Staffs,Worker (A rating),International Sportsperson
@@ -65161,8 +65159,9 @@ JFC Tech Services Limited,LONDON,,Worker (A rating),Skilled Worker
 JFH Law LLP,London,,Worker (A rating),Skilled Worker
 JFI NGO,Oxford,Oxfordshire,Worker (A rating),Skilled Worker
 JFL Seymours Lettings & Management Services (Woking) Limited ,Woking,Surrey,Worker (A rating),Skilled Worker
-JFrog UK Limited,London,,Worker (A rating),Skilled Worker
+JFormento Ltd,London,,Worker (A rating),Skilled Worker
 JFrog UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+JFrog UK Limited,London,,Worker (A rating),Skilled Worker
 JFS School,Harrow,Middlesex,Worker (A rating),Skilled Worker
 JFZ CONSULTANCY LTD,MANCHESTER,,Worker (A rating),Skilled Worker
 JG Cardiff Ltd t/a Kebab King ,NEWPORT ,GWENT ,Worker (A rating),Skilled Worker
@@ -65288,6 +65287,7 @@ JIOSTAR UK LIMITED,Brentford,,Worker (A rating),Skilled Worker
 JIOXFORD LIMITED T/A Ji the Chicken Shop,Oxford,,Worker (A rating),Skilled Worker
 Jireh care and support ltd,southend on sea,essex,Worker (A rating),Skilled Worker
 JIREH HOMECARE LIMITED (Co Reg: 10843126),BIRMINGHAM,WEST MIDLANDS,Worker (A rating),Skilled Worker
+Jirehs Grace LTD,Bournemouth,,Worker (A rating),Skilled Worker
 Jisc,Bristol,,Worker (A rating),Skilled Worker
 JISH AND ROY FOODS LTD,Southport,,Worker (A rating),Skilled Worker
 Jisprita Ltd T/A Chocolate Box,Ashford,Kent,Worker (A rating),Skilled Worker
@@ -65500,6 +65500,7 @@ JMS Recordz Worldwide Productions House Ltd,BURNHAM,BUCKS,Temporary Worker (A ra
 JMS Recordz Worldwide Productions House Ltd,BURNHAM,BUCKS,Worker (A rating),Skilled Worker
 JMS Trading Limited,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 JMT ENGINEERING (LADBROKE) LTD,SOUTHAM,WARWICKSHIRE,Worker (A rating),Skilled Worker
+JMTechnical Manufacturing LTD,Thetford,Norfolk,Worker (A rating),Skilled Worker
 JMW Farms Ltd,Killylea,Armagh,Worker (A rating),Skilled Worker
 JMW Solicitors LLP,Manchester,,Worker (A rating),Skilled Worker
 JMW Vicary Limited,Teddington,,Worker (A rating),Skilled Worker
@@ -65766,7 +65767,6 @@ JOJO'S RETAIL LTD,Bristol,,Worker (A rating),Skilled Worker
 JOJU LIMITED,LONDON,,Worker (A rating),Skilled Worker
 Joker Charlie Club 1636 Limited,London,,Worker (A rating),Skilled Worker
 Jokey UK Limited.,Corby,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Jolene Farmer Studio Ltd,London,London,Worker (A rating),Skilled Worker
 Jolens Ltd,London,,Worker (A rating),Skilled Worker
 JOLIE NAILS & SPA LIMITED,London,,Worker (A rating),Skilled Worker
 JOLIE SKIN CO. UK LTD,LONDON,,Worker (A rating),Global Business Mobility: UK Expansion Worker
@@ -66267,6 +66267,7 @@ JUMA CATERING BRISTOL LTD,Bristol,,Worker (A rating),Skilled Worker
 Juma Jubilee Limited ,Chichester,,Worker (A rating),Skilled Worker
 Jumar Solutions Limited,Birmingham,West Midlands,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Jumar Solutions Limited,Birmingham,West Midlands,Worker (A rating),Skilled Worker
+Jumbley Ltd t/a Energie Fitness,London,,Worker (A rating),Skilled Worker
 Jumbostore Limited,London,,Worker (A rating),Skilled Worker
 Jumeriah Spice Ltd,Sheffield,,Worker (A rating),Skilled Worker
 Jumi Cheese ltd,London,,Worker (A rating),Skilled Worker
@@ -66405,7 +66406,7 @@ Just Miles Limited,Chigwell,Essex,Worker (A rating),Skilled Worker
 Just Move Nw Ltd,Manchester,,Worker (A rating),Skilled Worker
 Just Muffin Limited T/A Muffin Break Blackpool,Blackpool,,Worker (A rating),Skilled Worker
 JUST ONE HEALTH & SOCIAL CARE LIMITED,LIVERPOOL,,Worker (A rating),Skilled Worker
-JUST ORDER ONLINE LIMITED,LONDON,,Worker (A rating),Skilled Worker
+JUST ORDER ONLINE LIMITED,CORBY,,Worker (A rating),Skilled Worker
 Just Orthodontics Ltd,London,,Worker (A rating),Skilled Worker
 JUST PROTECT IT LIMITED,Chigwell,England,Worker (A rating),Skilled Worker
 Just R Ltd,Carlisle,Cumbria,Worker (A rating),Skilled Worker
@@ -66482,6 +66483,7 @@ JXL GLOBAL LIMITED,London,,Worker (A rating),Skilled Worker
 JXT Global (UK) Ltd,London,,Worker (A rating),Skilled Worker
 JY Autocentres Limited,Orpington,,Worker (A rating),Skilled Worker
 JY Property Cheltenham Limited,Cheltenham,GLOUCESTSERSHIRE,Worker (A rating),Skilled Worker
+JYLIVING Limited,LONDON,,Worker (A rating),Skilled Worker
 Jyochan Ltd,London,,Worker (A rating),Skilled Worker
 Jyot Construction Limited,Hounslow,,Worker (A rating),Skilled Worker
 "Jyoti Patel, Nimesh Patel and Pushpa Patel T/A M&P Newsagents",Preston,,Worker (A rating),Skilled Worker
@@ -66677,7 +66679,6 @@ K.A.D. LIMITED,London,Middlesex,Worker (A rating),Skilled Worker
 K.A.S.H RETAILING LIMITED,Thornton Heath,,Worker (A rating),Skilled Worker
 K.Bala Ltd,Stevenage,,Worker (A rating),Skilled Worker
 K.G GLASGOW LTD T/A Kelvingrove Store Londis,Glasgow,,Worker (A rating),Skilled Worker
-K.H. Potatoes Ltd,Walsall,,Worker (A rating),Skilled Worker
 K.K. MINI MART LTD,Reading,BERKSHIRE,Worker (A rating),Skilled Worker
 K.K.L MOTORS AND NG8 AUTO SERVICE LTD,Nottingham,,Worker (A rating),Skilled Worker
 K.K.Rani Limited,London,,Worker (A rating),Skilled Worker
@@ -67980,9 +67981,9 @@ Kent Residential Services Limited,Ashford,United Kingdom,Worker (A rating),Skill
 Kent Retail Ltd ,Sidcup, London,Worker (A rating),Skilled Worker
 KENT SECURITY SERVICES LTD,Southend-On-Sea,,Worker (A rating),Skilled Worker
 "Kent Senior Care Ltd t/a Home Instead Folkestone,Hythe and Ashford",Folkestone,Kent,Worker (A rating),Skilled Worker
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sevenoaks,Kent,Temporary Worker (A rating),Religious Worker
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sevenoaks,Kent,Temporary Worker (A rating),Charity Worker 
-KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sevenoaks,Kent,Worker (A rating),Tier 2 Ministers of Religion
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sidcup ,Kent,Temporary Worker (A rating),Charity Worker 
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sidcup ,Kent,Worker (A rating),Tier 2 Ministers of Religion
+KENT SRI LANKAN BUDDHIST CULTURAL CENTRE,Sidcup ,Kent,Temporary Worker (A rating),Religious Worker
 KENT ST WINES UK LTD,Hayes,,Worker (A rating),Skilled Worker
 Kent Trader Limited,Dartford,,Worker (A rating),Skilled Worker
 Kent Ultrasound Studio Ltd T/A Window to the Womb Maidstone Ltd,Maidstone,Kent,Worker (A rating),Skilled Worker
@@ -68751,7 +68752,6 @@ King's School Bruton,Bruton,Somerset,Temporary Worker (A rating),Charity Worker
 "King's School, Rochester",Rochester,Kent,Temporary Worker (A rating),Charity Worker 
 "King's School, Rochester",Rochester,Kent,Worker (A rating),Skilled Worker
 Kingdom Advance Network,Burton on Trent,Staffordshire,Temporary Worker (A rating),Charity Worker 
-KINGDOM BROKERAGE RE (UK) LTD,London,,Worker (A rating),Skilled Worker
 KINGDOM CARE CHILDREN HOME LTD,Woodford Green,England,Worker (A rating),Skilled Worker
 Kingdom Citizens International Church and Ministries,Manchester,,Worker (A rating),Tier 2 Ministers of Religion
 Kingdom College Limited,London,Middlesex,Worker (A rating),Skilled Worker
@@ -69107,7 +69107,6 @@ Kita Earth Limited,London,,Worker (A rating),Skilled Worker
 Kita Fast Food Ltd T/A Morley's Holloway Road,London ,,Worker (A rating),Skilled Worker
 Kitagawa Europe Limited,Salisbury,,Worker (A rating),Skilled Worker
 Kitagawa Europe Limited,Salisbury,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-KITALL LTD,LONDON,Greater London,Worker (A rating),Skilled Worker
 Kitch & Honey Limited ,London,,Worker (A rating),Skilled Worker
 KITCHEN & COMPANY LONDON LIMITED,London,,Worker (A rating),Skilled Worker
 Kitchen & Tap Co Ltd,Bowdon,Cheshire,Worker (A rating),Skilled Worker
@@ -70915,6 +70914,7 @@ Laing O'Rourke PLC,Dartford,Kent,Worker (A rating),Global Business Mobility: Sen
 Laing O'Rourke PLC,Dartford,Kent,Worker (A rating),Skilled Worker
 Laing the Jeweller (Glasgow) Ltd,Glasgow,,Worker (A rating),Skilled Worker
 Laird Superstore Ltd,Birkenhead,Merseyside,Worker (A rating),Skilled Worker
+LAISTUNG UK LTD,Stockport,Cheshire,Worker (A rating),Skilled Worker
 LAIYA LTD,St. Leonards-on-Sea,East Sussex,Worker (A rating),Skilled Worker
 LAJ ECOM LOGISTICS LTD,Hayes,Middlesex,Worker (A rating),Skilled Worker
 LAJ Investments Limited,London,,Worker (A rating),Skilled Worker
@@ -71533,6 +71533,7 @@ Lava Wash Ltd,London,,Worker (A rating),Skilled Worker
 Lavanda Ventures Ltd.,London,,Worker (A rating),Skilled Worker
 Lavare Lux Cleaning Specalist,Burton-upon-Trent,Staffordshire,Worker (A rating),Skilled Worker
 Lavash 60 LTD,Brighton ,,Worker (A rating),Skilled Worker
+Lavazza Coffee (UK) Limited,Uxbridge,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Lavazza Coffee (UK) Limited,Uxbridge,,Worker (A rating),Skilled Worker
 Lavazza Professional UK Limited,BASINGSTOKE,,Worker (A rating),Skilled Worker
 Lavazza Professional UK Limited,BASINGSTOKE,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -72184,7 +72185,6 @@ LeisureLabs Limited,London,,Worker (A rating),Skilled Worker
 Leith Baptist Church,Edinburgh,,Temporary Worker (A rating),Charity Worker 
 Leith Baptist Church,Edinburgh,,Worker (A rating),Tier 2 Ministers of Religion
 Leith Baptist Church,Edinburgh,,Temporary Worker (A rating),Religious Worker
-Leith Hill Plant Ltd,Ockley,Surrey,Worker (A rating),Skilled Worker
 Leith Mount Surgery,Edinburgh,,Worker (A rating),Skilled Worker
 Leith Planning Limited,London,,Worker (A rating),Skilled Worker
 Leith Surgery,Edinburgh,Lothian,Worker (A rating),Skilled Worker
@@ -72903,6 +72903,7 @@ Lightning Media Limited,Perivale,,Worker (A rating),Skilled Worker
 Lightning Sharks Ltd,London,,Worker (A rating),Skilled Worker
 LIGHTNING WAREHOUSE & ELECTRICAL LTD,Glasgow,,Worker (A rating),Skilled Worker
 LIGHTON LIGHTING LTD,London,,Worker (A rating),Skilled Worker
+Lightr Lighting Design Limited,London,Greater London,Worker (A rating),Skilled Worker
 Lightricity Ltd,Oxford,Oxfordshire,Worker (A rating),Skilled Worker
 Lightricks UK Limited,London,,Worker (A rating),Skilled Worker
 Lightricks UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -73251,6 +73252,7 @@ LINOX METAL LTD,BURNLEY,,Worker (A rating),Skilled Worker
 Linpac Group Holdings Limited,Featherstone,,Worker (A rating),Skilled Worker
 Linpetra Ltd ,Castle Douglas,,Worker (A rating),Skilled Worker
 LINRA (CHEMISTS) LTD T/A NEW NORTH PHARMACY,LONDON,,Worker (A rating),Skilled Worker
+Linray Ltd,London,Greater London,Worker (A rating),Skilled Worker
 LINSEED PROJECTS LTD,London,United Kingdom,Worker (A rating),Skilled Worker
 LINSKI LTD,WALSALL,,Worker (A rating),Skilled Worker
 Linsol LTD,Slough,,Worker (A rating),Skilled Worker
@@ -73673,8 +73675,9 @@ Living Right Housing Limited,Birmingham,West Midlands,Worker (A rating),Skilled 
 Living Spring Nursery Ltd,London,Brent,Worker (A rating),Skilled Worker
 Living Support 4 U Ltd,Rochdale,,Worker (A rating),Skilled Worker
 LIVING WATER ARABIC CHURCH,LONDON,,Worker (A rating),Skilled Worker
-Living Water Baptist Mission London,London,,Worker (A rating),Tier 2 Ministers of Religion
+LIVING WATER ARABIC CHURCH,LONDON,,Worker (A rating),Tier 2 Ministers of Religion
 Living Water Baptist Mission London,London,,Worker (A rating),Skilled Worker
+Living Water Baptist Mission London,London,,Worker (A rating),Tier 2 Ministers of Religion
 LIVING WATERS HEALTHCARE SERVICES LIMITED,BIRMINGHAM,West Midlands,Worker (A rating),Skilled Worker
 Living Well Homecare Ltd,Stevenage,Hertfordshire,Worker (A rating),Skilled Worker
 Living Well Partnership,Southampton,Hampshire,Worker (A rating),Skilled Worker
@@ -74408,6 +74411,7 @@ London Jesus Vision Church,London,-Select-,Temporary Worker (A rating),Religious
 London Jesus Vision Church,London,-Select-,Worker (A rating),Tier 2 Ministers of Religion
 "London Kensington Hotel Limited T/A 100 Queen's Gate Hotel London, Curio Collection by Hilton",London,,Worker (A rating),Skilled Worker
 London Key Real Estate Limited T/A ISTHomes ,London,,Worker (A rating),Skilled Worker
+London Kitchens Design LTD,London,,Worker (A rating),Skilled Worker
 LONDON KNIGHTSBRIDGE COSMETIC CLINIC LIMITED,"Barnsley,",England,Worker (A rating),Skilled Worker
 London Lady Ltd,London,,Worker (A rating),Skilled Worker
 London Land Group Holding Limited,London,,Worker (A rating),Skilled Worker
@@ -74988,7 +74992,6 @@ Love To Dream Limited,London,,Worker (A rating),Skilled Worker
 Love to Serve LTD T/A Herbies Pizza,Woking,,Worker (A rating),Skilled Worker
 Love Utility Services Limited,Omagh,,Worker (A rating),Skilled Worker
 LOVE VAPING LTD,BOLTON,,Worker (A rating),Skilled Worker
-LOVE VIEW LTD,Kilmarnock,,Worker (A rating),Skilled Worker
 Love Welcomes,Eastbourne,West Sussex,Worker (A rating),Skilled Worker
 LOVE YOUR POSTCODE LIMITED,Oldbury,West Midlands,Worker (A rating),Skilled Worker
 Love2laundry Ltd t/a Love2laundry,London,,Worker (A rating),Skilled Worker
@@ -75226,6 +75229,7 @@ Lubkowski Saunders and Associates Limited,Sunbury on Thames,Middlesex,Worker (A 
 LUBNA & ALI COMPANY LIMITED,London,,Worker (A rating),Skilled Worker
 Lubna Awan Properties Limited,Manchester,,Worker (A rating),Skilled Worker
 LUBNA FOODS LIMITED,Bradford,,Worker (A rating),Skilled Worker
+Lubricants UK Limited,Reading,Pangbourne,Worker (A rating),Skilled Worker
 Lubrikem Limited,London,,Worker (A rating),Skilled Worker
 Lubrizol Limited,Derby,Derbyshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Lubrizol Limited,Derby,Derbyshire,Worker (A rating),Skilled Worker
@@ -75493,7 +75497,6 @@ LUSHI CONSTRUCTION LTD,London,,Worker (A rating),Skilled Worker
 LUSHLA SUPERMARKETS LTD T/A Dixons Newsagents,Ilford,,Worker (A rating),Skilled Worker
 Lusion Ltd,Bristol,Avon,Worker (A rating),Skilled Worker
 Lusion Ltd,Bristol,Avon,Temporary Worker (A rating),Creative Worker
-Luson Surgery,Wellington,Somerset,Worker (A rating),Skilled Worker
 LUSOPHONIA LIMITED,London,,Worker (A rating),Skilled Worker
 Lustro Ltd,Leicester,Leicestershire,Worker (A rating),Skilled Worker
 Lutchmy Care Services Limited,Southsea,Hampshire,Worker (A rating),Skilled Worker
@@ -75540,6 +75543,7 @@ LUV Financial Solutions LTD,Warrington,Cheshire,Worker (A rating),Skilled Worker
 LUV TO CARE HOME CARE LTD,Southampton,,Worker (A rating),Skilled Worker
 Luv To Care Ltd,Guildford ,Surrey,Worker (A rating),Skilled Worker
 LUV2SLEEP LIMITED,Manchester,,Worker (A rating),Skilled Worker
+Luvata Welwyn Garden Limited,Hertfordshire,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Luvata Welwyn Garden Limited,Hertfordshire,,Worker (A rating),Skilled Worker
 Luve Coffee Company Ltd,Wimborne,Dorset,Worker (A rating),Skilled Worker
 Luvia Digital Ltd,Milton Keynes,,Worker (A rating),Skilled Worker
@@ -75820,6 +75824,7 @@ M A Living Limited ,Gilderstone ,Leeds,Worker (A rating),Skilled Worker
 M A Qureshi Limited,Slough,Berkshire,Worker (A rating),Skilled Worker
 M A Spice Limited ,Alton,Hampshire,Worker (A rating),Skilled Worker
 M A Stores,Motherwell ,,Worker (A rating),Skilled Worker
+M A Trading International UK Ltd,Basildon,Essex,Worker (UK Expansion Worker: Provisional ),Global Business Mobility: UK Expansion Worker
 M A UK Constructions Ltd,Rochdale,,Worker (A rating),Skilled Worker
 M Akhtar Enterprises Ltd t/a Bravo ,Broxburn,,Worker (A rating),Skilled Worker
 M AKRAM & CO CHARTERED ACCOUNTANTS,LONDON,,Worker (A rating),Skilled Worker
@@ -76081,7 +76086,7 @@ M-R Solicitors LLP,London,,Worker (A rating),Skilled Worker
 M-Solv Ltd,Witney,Oxfordshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 M-Solv Ltd,Witney,Oxfordshire,Worker (A rating),Skilled Worker
 M-Sport Limited,Cockermouth,Cumbria,Worker (A rating),Skilled Worker
-M-Tec Engineering Projects Ltd,Coventry,,Worker (A rating),Skilled Worker
+M-Tec Engineering Projects Ltd,Birmingham,,Worker (A rating),Skilled Worker
 M-Verth Limited ,Paisley,,Worker (A rating),Skilled Worker
 M-XR Limited,London,,Worker (A rating),Skilled Worker
 M. A. ORIENTAL FOODS LIMITED,Watford ,,Worker (A rating),Skilled Worker
@@ -76174,7 +76179,6 @@ M4 Motors Ltd,Hayes,MIDDLESEX,Worker (A rating),Skilled Worker
 M4 Recruitment,Thatcham,Berkshire,Worker (A rating),Skilled Worker
 M4 SECURITY GROUP LTD,LONDON,,Worker (A rating),Skilled Worker
 M4 Trading Limited,London,England,Worker (A rating),Skilled Worker
-M4S Secure Limited T/A M4S Secure  ,Ilford,,Worker (A rating),Skilled Worker
 M4siz Limited,Billericay,Essex,Worker (A rating),Skilled Worker
 M5 CABS LIMITED,Worcester,,Worker (A rating),Skilled Worker
 M5K Ventures Limited,London,,Worker (A rating),Skilled Worker
@@ -76937,7 +76941,6 @@ Majestic Skin Care Ltd,Walsall,,Worker (A rating),Skilled Worker
 Majestic Taste LTD T/A Al Faisals,Birmingham,,Worker (A rating),Skilled Worker
 Majestic Weddings Limited ,Manchester ,,Worker (A rating),Skilled Worker
 Majestic Wine Warehouses Limited,Watford,,Worker (A rating),Skilled Worker
-Majestic-12 Ltd,Birmingham,,Worker (A rating),Skilled Worker
 MAJESTIK AESTHETICS LIMITED,Staines-Upon-Thames,,Worker (A rating),Skilled Worker
 MAJHA'S TRANSPORT LIMITED,London,,Worker (A rating),Skilled Worker
 MAJHAIL & SONS LIMITED T/A LONDIS,WEST SUSSEX,,Worker (A rating),Skilled Worker
@@ -77577,6 +77580,7 @@ Manthan,London,,Worker (A rating),Skilled Worker
 Mantic Entertainment Ltd,NOTTINGHAM,Nottinghamshire,Worker (A rating),Skilled Worker
 Mantic Technologies Limited,London,,Worker (A rating),Skilled Worker
 Mantichore Ltd t/a Hampshire Terrace Dental Care,Portsmouth,,Worker (A rating),Skilled Worker
+MANTILLA NETWORK LTD,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
 Mantis Cranes Limited,Rushden,Northamptonshire,Worker (A rating),Skilled Worker
 Mantl Limited,London,,Worker (A rating),Skilled Worker
 MANTLE CARE LTD,AYLESBURY,,Worker (A rating),Skilled Worker
@@ -77692,7 +77696,6 @@ MARAFIE CONSULTANCY UK LTD.,Stockport,,Worker (A rating),Global Business Mobilit
 MARAFIE CONSULTANCY UK LTD.,Stockport,,Worker (A rating),Skilled Worker
 Marah Ltd T/A Maple Dental Clinic,Luton,,Worker (A rating),Skilled Worker
 Marais associates Ltd,Hornchurch,,Worker (A rating),Skilled Worker
-Maral Enterprises Limited,London,,Worker (A rating),Skilled Worker
 MARALB CONSTRUCTION LTD,"Maidenhead, ",,Worker (A rating),Skilled Worker
 Marama Care PVT Ltd,Plymouth,Devon,Worker (A rating),Skilled Worker
 Maran UK Limited,London,London,Worker (A rating),Skilled Worker
@@ -78131,6 +78134,7 @@ Marquee Contracting,Waltham Abbey ,Essex,Worker (A rating),Skilled Worker
 MARQUESS DESIGN LTD,London,,Worker (A rating),Skilled Worker
 Marquis Technologies Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Marquis Technologies Limited,London,,Worker (A rating),Skilled Worker
+Marquiviity Media Limited,Gosport,HAMPSHIRE,Worker (A rating),Skilled Worker
 Marquiviity Media Limited,Gosport,England,Worker (A rating),Skilled Worker
 Marr Contracting International Limited,London,,Worker (A rating),Skilled Worker
 Marr Contracting International Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -79102,7 +79106,7 @@ MBA Health Ltd,Salford,England,Worker (A rating),Skilled Worker
 MBA Pharma Limited,birmingham,,Worker (A rating),Skilled Worker
 MBA SALES LTD T/A MBA PHONES,Bolton,,Worker (A rating),Skilled Worker
 MBA TRAVELS LIMITED,Birmingham,,Worker (A rating),Skilled Worker
-MBANDS LIMITED,London,"England,",Worker (A rating),Skilled Worker
+MBANDS LIMITED,London,"England,",Worker (B rating),Skilled Worker
 MBB TRADING LIMITED,Harlow,,Worker (A rating),Skilled Worker
 MBC Timber Frame UK Ltd,Gloucester,Gloucestershire,Worker (A rating),Skilled Worker
 MBDA UK Limited ,Stevenage,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -79219,6 +79223,7 @@ MCCrory Engineering Limited,Aughnacloy ,,Worker (A rating),Skilled Worker
 McCulla (Ireland) Limited,Lisburn,,Worker (A rating),Skilled Worker
 McCulloughs Ltd,Newmarket,Suffolk ,Worker (A rating),Skilled Worker
 McCune Management Services Ltd,Belfast,County Antrim,Worker (A rating),Skilled Worker
+MCD CARE LIMITED,Romsey,Hampshire,Worker (A rating),Skilled Worker
 MCD Consultancy Ltd,London,Greater London,Worker (A rating),Skilled Worker
 MCD engineering ltd,dungannon ,tyrone,Worker (A rating),Skilled Worker
 MCD Global Franchising Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -79563,7 +79568,6 @@ Medfac UK Ltd,Wellingborough,Northants,Worker (A rating),Skilled Worker
 Medfac UK Ltd,Wellingborough,Northants,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Medfoods International UK Limited,Harrow,,Worker (A rating),Skilled Worker
 MEDFORD PHARMACEUTICALS UK LIMITED,Slough,,Worker (A rating),Skilled Worker
-MEDHEALTH CARE AND SUPPORT LTD,Newcastle-Under-Lyme,Staffordshire,Worker (A rating),Skilled Worker
 Medherant Ltd,Coventry,,Worker (A rating),Skilled Worker
 Medhurst Ministries,Loftus,,Temporary Worker (A rating),Religious Worker
 Medhurst Ministries,Loftus,,Temporary Worker (A rating),Charity Worker 
@@ -79958,8 +79962,6 @@ Meiji Yasuda Europe Ltd,London,,Temporary Worker (A rating),Global Business Mobi
 Meijiya Ltd Trading as China Village Restaurant,Faversham,Kent,Worker (A rating),Skilled Worker
 Meiklejohn Pharmacy Ltd t/a The Village Pharmacy,Bedford,Bedfordshire,Worker (A rating),Skilled Worker
 Meinfarming Ltd,lockerbie,dumfriesshire,Worker (A rating),Skilled Worker
-Meinhardt (UK) Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Meinhardt (UK) Limited,London,,Worker (A rating),Skilled Worker
 Meinhardt (UK) Limited,London,,Worker (A rating),Skilled Worker
 MEIR HEATH CONVENIENCE STORES LTD,Stoke-on-Trent,Staffordshire,Worker (A rating),Skilled Worker
 Meir Pizza Limited T/A Caprinos Pizza,Stoke-On-Trent,,Worker (A rating),Skilled Worker
@@ -80074,7 +80076,6 @@ Menakan Transport Ltd,Ilford,,Worker (A rating),Skilled Worker
 MENAM FINANCIAL CONSULTING LTD,"Blackburn, ",,Worker (A rating),Skilled Worker
 Menar Holdings Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Menar Holdings Limited,London,,Worker (A rating),Skilled Worker
-Menck UK Limited,Norwich,Norfolk,Worker (A rating),Skilled Worker
 Menck UK Limited,Norwich,Norfolk,Worker (A rating),Skilled Worker
 Mend Care Ltd,Wisbech,Cambridgeshire,Worker (A rating),Skilled Worker
 Mendi Properties ltd,Prestwick,,Worker (A rating),Skilled Worker
@@ -81033,8 +81034,8 @@ Midasplayer.com Limited,LONDON,,Worker (A rating),Skilled Worker
 Midcare Services Ltd,Brierley Hill,West Midlands,Worker (A rating),Skilled Worker
 MidCo Care Limited,Hatfield,Hertfordshire,Worker (A rating),Skilled Worker
 Middle Chare Medical Group,Chester Le Street,Durham,Worker (A rating),Skilled Worker
-Middle East Airlines - Air Liban,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Middle East Airlines - Air Liban,London,,Worker (A rating),Skilled Worker
+Middle East Airlines - Air Liban,London,London,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Middle East Airlines - Air Liban,London,London,Worker (A rating),Skilled Worker
 Middle East News UK Limited,London,,Worker (A rating),Skilled Worker
 Middle East News UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Middle East Petroleum & Economic Publications (UK) Limited,London,,Worker (A rating),Skilled Worker
@@ -82833,6 +82834,7 @@ MONEY BOX PROPERTY CONSULTANTS LTD,Stoke-On-Trent,,Worker (A rating),Skilled Wor
 Money Links International Ltd,Ilford,,Worker (A rating),Skilled Worker
 Money Means Limited,Hitchin,Hertfordshire,Worker (A rating),Skilled Worker
 Money Ready,London,,Worker (A rating),Skilled Worker
+Money Ready,London,,Worker (A rating),Skilled Worker
 MONEYFEX LTD,Harlow,,Worker (A rating),Skilled Worker
 MoneyGram International SA UK Branch ,London,,Worker (A rating),Skilled Worker
 Moneyhub Financial Technology Ltd,Bristol,,Worker (A rating),Skilled Worker
@@ -83330,7 +83332,6 @@ MortgageSourcetec Limited,Bournemouth,,Worker (A rating),Skilled Worker
 MortgageTek Ltd,Watford,Herts,Worker (A rating),Skilled Worker
 Morthan Limited,London,,Worker (A rating),Skilled Worker
 Mortifz Birmingham Ltd T/A Mortif ,Birmingham,,Worker (A rating),Skilled Worker
-Mortimer West End Chapel CIO,Reading ,Berkshire,Worker (A rating),Tier 2 Ministers of Religion
 Morton Colliery Cricket Club,Alfreton,Derbyshire,Worker (A rating),International Sportsperson
 Morton Fraser MacRoberts LLP,Edinburgh,,Worker (A rating),Skilled Worker
 Morton Grange Ltd,Northallerton,North Yorkshire,Worker (A rating),Skilled Worker
@@ -83688,6 +83689,8 @@ Mozaic-Services Limited,London,,Worker (A rating),Skilled Worker
 Mozrest,Wembley,Brent,Worker (A rating),Skilled Worker
 Mozzar Catering Ltd,London,,Worker (A rating),Skilled Worker
 MP Angel LLP,London,,Worker (A rating),Skilled Worker
+MP Corporate Finance Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+MP Corporate Finance Ltd,London,,Worker (A rating),Skilled Worker
 Mp German Ltd,Aldershot,,Worker (A rating),Skilled Worker
 MP Isshani Limited T/A MP Food and Wine,Liverpool,,Worker (A rating),Skilled Worker
 MP MOTORSPORTZ LTD CAR SALES,AYLESBURY,bucks,Worker (A rating),Skilled Worker
@@ -84413,6 +84416,7 @@ MTC Media Ltd,Dundee,Angus,Worker (A rating),Skilled Worker
 MTC Northwest Ltd,Kirkby,Merseyside,Worker (A rating),Skilled Worker
 MTC Solicitors Ltd,London,,Worker (A rating),Skilled Worker
 MTD SHEETS LTD,Croydon,England,Worker (A rating),Skilled Worker
+MTD Technology Limited,Brockenhurst,Hampshire,Worker (A rating),Skilled Worker
 MTD UK & Ireland Ltd ,Swindon,,Worker (A rating),Skilled Worker
 MTech Engineering & Design Solutions Ltd.,AUGHNACLOY,Co. Tyrone,Worker (A rating),Skilled Worker
 MTEST LABS LIMITED,London,,Worker (A rating),Skilled Worker
@@ -84622,7 +84626,7 @@ Multi Technologies Limited,Manchester,,Worker (A rating),Skilled Worker
 Multi Trade links UK ltd,harrow,Middlesex,Worker (A rating),Skilled Worker
 Multi Trades Recruitment Ltd,Bolton,Greater Manchester,Worker (A rating),Skilled Worker
 Multi-Care Community Services Burton On Trent Ltd,Burton-On-Trent,Staffordshire,Worker (A rating),Skilled Worker
-Multi-Care Community Services Ltd,Huntingdon,,Worker (A rating),Skilled Worker
+Multi-Care Community Services Ltd,St Ives,CAMBRIDGESHIRE,Worker (A rating),Skilled Worker
 Multi-Care Community Services Ltd,Cambridgeshire,Cambridgeshire,Worker (A rating),Skilled Worker
 MULTI-CARE COMMUNITY SERVICES SUFFOLK LTD,Bury St Edmunds,Suffolk,Worker (A rating),Skilled Worker
 Multi-Color Clydebank Scotland Limited ,Glasgow,Glasgow,Worker (A rating),Skilled Worker
@@ -84788,8 +84792,8 @@ Musa Takeaway Ltd T/A Baba's Indian Takeaway ,Plymouth,,Worker (A rating),Skille
 MUSAABUILDERS LIMITED,London,,Worker (A rating),Skilled Worker
 Musafari Ltd,Sunderland,Tyne and Wear,Worker (A rating),Skilled Worker
 MUSAIP LTD,London,,Worker (A rating),Skilled Worker
-MUSARUBRA UK SUBSIDIARY 3 LTD,Slough,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-MUSARUBRA UK SUBSIDIARY 3 LTD,Slough,,Worker (A rating),Skilled Worker
+MUSARUBRA UK SUBSIDIARY 3 LTD,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+MUSARUBRA UK SUBSIDIARY 3 LTD,London,,Worker (A rating),Skilled Worker
 MUSAS COLLECTION LIMITED,TIPTON,,Worker (A rating),Skilled Worker
 Muscatt Black Graf LLP,London,,Worker (A rating),Skilled Worker
 Muscleworks Ltd,LONDON,BETHNAL GREEN,Worker (A rating),Skilled Worker
@@ -84979,7 +84983,6 @@ My Booking Rewards Limited,London,,Worker (A rating),Skilled Worker
 My Build Estimate Ltd,Northampton,,Worker (A rating),Skilled Worker
 MY BUSINESS FLIGHT LTD,ILFORD,ESSEX,Worker (A rating),Skilled Worker
 MY CAB LTD,Crewe ,,Worker (A rating),Skilled Worker
-My Care (Grampian) Limited,Aberdeen,Aberdeenshire,Worker (A rating),Skilled Worker
 My Care My Home Limited,Pontypool,Torfaen,Worker (A rating),Skilled Worker
 My cave Ltd,eltham,,Worker (A rating),Skilled Worker
 My Choice Courier Services Ltd,Coventry,,Worker (A rating),Skilled Worker
@@ -86514,7 +86517,7 @@ Nera Solutions Ltd,Bromley,,Worker (A rating),Skilled Worker
 NERA UK LIMITED,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 NERA UK LIMITED,London,,Worker (A rating),Skilled Worker
 Nerams Ltd,Chilton,County Durham,Worker (A rating),Skilled Worker
-Nerdio UK Limited,London,,Worker (A rating),Skilled Worker
+Nerdio UK Limited,Reading,Berkshire,Worker (A rating),Skilled Worker
 Nerds With Words Ltd,Gateshead,Tyne and Wear,Worker (A rating),Skilled Worker
 NerdWallet Ltd.,Norwich,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 NerdWallet Ltd.,Norwich,,Worker (A rating),Skilled Worker
@@ -86992,7 +86995,7 @@ New Kadampa Tradition - International Kadampa Buddhist Union,Ulverston,Cumbria,W
 NEW KAKORI LTD,LONDON,,Worker (A rating),Skilled Worker
 New Karens Unicorn,Edinburgh ,,Worker (A rating),Skilled Worker
 NEW KASHMIR HALAL MEAT,birmingham ,,Worker (A rating),Skilled Worker
-NEW KENYA HALAL BUTCHERS LIMITED,LEYTONSTONE,,Worker (A rating),Skilled Worker
+NEW KENYA HALAL BUTCHERS LIMITED,Romford,,Worker (A rating),Skilled Worker
 NEW KERALAM LTD,Southend-On-Sea,,Worker (A rating),Skilled Worker
 NEW KEY MECHANICAL LTD,London,,Worker (A rating),Skilled Worker
 NEW LAHORE LTD,Newport,,Worker (A rating),Skilled Worker
@@ -87829,6 +87832,7 @@ Nicholas Hall & Company,Southend-on-Sea,Essex,Worker (A rating),Skilled Worker
 Nicholas Jacob Architects LLP,Ipswich,,Worker (A rating),Skilled Worker
 Nicholas James Care Homes Ltd,Orpington,Kent,Worker (A rating),Skilled Worker
 NICHOLAS KAREL LIMITED,PINNER,,Worker (A rating),Skilled Worker
+Nicholas Mee & Company Ltd,Hertfordshire,Essendon,Worker (A rating),Skilled Worker
 Nicholas Webb Architects  PLC,Hertfordshire,,Worker (A rating),Skilled Worker
 Nicholas Wylde Goldsmith ltd,Bath,Avon,Worker (A rating),Skilled Worker
 Nicholl Plaster Mouldings,Belfast,,Worker (A rating),Skilled Worker
@@ -88692,6 +88696,8 @@ Norm It Ltd,London,,Worker (A rating),Skilled Worker
 Norma Care Limited,Aylesbury,Buckinghamshire,Worker (A rating),Skilled Worker
 Norma UK Ltd,Newbury,,Worker (A rating),Skilled Worker
 Normah Cafe Ltd,London,,Worker (A rating),Skilled Worker
+Normal Computing UK Ltd,London,Greater London,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Normal Computing UK Ltd,London,Greater London,Worker (A rating),Skilled Worker
 Norman Broadbent Executive Search Limited,London,,Worker (A rating),Skilled Worker
 NORMAN FORSYTH & SON,NEWTON STEWART,DUMFRIES & GALLOWAY,Worker (A rating),Skilled Worker
 "Norman Foster, Margaret Foster, Barbara Foster T/A Greenvale House ",Castlewellan,Down,Worker (A rating),Skilled Worker
@@ -88772,6 +88778,7 @@ North End Baptist Church,Portsmouth,Hants,Worker (A rating),Skilled Worker
 North End Off Licence,King's Lynn,Norfolk,Worker (A rating),Skilled Worker
 North Ferriby Nursing Home,North Ferriby,,Worker (A rating),Skilled Worker
 North Finchley Specsavers Hearcare Limited,London,,Worker (A rating),Skilled Worker
+North Hants Golf Club Limited,Fleet,,Worker (A rating),Skilled Worker
 North Haven Infrastructure III Holdings Limited,London,,Worker (A rating),Skilled Worker
 North Heath Care Home Ltd t/a Heathfield Court Care Home,Erith,Kent ,Worker (A rating),Skilled Worker
 North Highland (UK) Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -89558,7 +89565,7 @@ NTRS LTD,London,,Worker (A rating),Skilled Worker
 NTS Cambridge Holding Ltd  ,Cambridge ,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 NTS LIVE LTD,London,London,Worker (A rating),Skilled Worker
 NTS Motor Fuel Ltd,Worcester Park,,Worker (A rating),Skilled Worker
-NTS Retail Limited,New Malden,,Worker (A rating),Skilled Worker
+NTS Retail Limited,Worcester Park,,Worker (A rating),Skilled Worker
 NTT Cloud Communications UK Ltd,London,,Worker (A rating),Skilled Worker
 NTT Cloud Communications UK Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 NTT Data Business Solutions Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -90730,6 +90737,7 @@ Oldham Food Store Limited ,Oldham,,Worker (A rating),Skilled Worker
 Oldham GHCSRC ,OLDHAM,,Worker (A rating),Skilled Worker
 Oldham Groceries UK Ltd t/a Oldham Superstore,Oldham,,Worker (A rating),Skilled Worker
 "OLDHAM KEBAB, PERI PERI LIMITED",oldham,LANCASHIRE,Worker (A rating),Skilled Worker
+Oldham Rugby League Football Club 1876 Limited,Lees,Oldham,Worker (A rating),International Sportsperson
 Oldham Rugby League Football Club 1876 Limited,Oldham,,Worker (A rating),International Sportsperson
 Oldham service centre ,Oldham,,Worker (A rating),Skilled Worker
 Oldhams of Westcliff Ltd,Westcliff ,Essex,Worker (A rating),Skilled Worker
@@ -90973,8 +90981,9 @@ Omkar Traders Ltd,Wembley,,Worker (A rating),Skilled Worker
 OML Belfast Limited,Belfast,,Worker (A rating),International Sportsperson
 Omlet Ltd,Banbury,Oxfordshire,Worker (A rating),Skilled Worker
 OMM & KHUSHI HOSPITALITY LTD,BATH,,Worker (A rating),Skilled Worker
-OMMAX GMBH,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Omma Ltd,London,,Worker (A rating),Skilled Worker
 OMMAX GMBH,London,,Worker (A rating),Skilled Worker
+OMMAX GMBH,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Omnam Investment Group UK LTD,London ,,Worker (A rating),Skilled Worker
 Omnam UK Limited,London,,Worker (A rating),Skilled Worker
 Omnav Limited T/A Chris's Motel,High Wycombe,,Worker (A rating),Skilled Worker
@@ -93041,6 +93050,7 @@ Pacific Basin Shipping (UK) Limited,London,,Worker (A rating),Skilled Worker
 Pacific Biosciences UK Limited,West Wickham,Kent,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Pacific Biosciences UK Limited,West Wickham,Kent,Worker (A rating),Skilled Worker
 Pacific Brands Limited,Preston,,Worker (A rating),Skilled Worker
+Pacific Care Limited,Glasgow,,Worker (A rating),Skilled Worker
 Pacific Care Services Ltd,Sheffield,,Worker (A rating),Skilled Worker
 Pacific Care Solutions Limited,Ilford,Essex,Worker (A rating),Skilled Worker
 PACIFIC CONSTRUCTION LIMITED,London,London,Worker (A rating),Skilled Worker
@@ -94104,7 +94114,7 @@ PATELS GROUP LTD T/A THE SWAN HOTEL,HYTHE,KENT,Worker (A rating),Skilled Worker
 Patera Engineering Ltd,Stoke on Trent,Staffordshire,Worker (A rating),Skilled Worker
 Paterson & Cooke (UK) Ltd.,Cornwall,,Worker (A rating),Skilled Worker
 Paterson & Cooke (UK) Ltd.,Cornwall,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Paterson Dental Care Limited,Falmouth,Cornwall,Worker (A rating),Skilled Worker
+Paterson Dental Care Limited,Eastbourne,,Worker (A rating),Skilled Worker
 Paterson Wood Limited,London,,Worker (A rating),Skilled Worker
 Patersons Quarries Limited,Coatbridge,North Lanarkshire,Worker (A rating),Skilled Worker
 Patersonsimons & Co (Africa) Ltd,Brighton,East Sussex,Worker (A rating),Skilled Worker
@@ -95206,8 +95216,8 @@ Personal Homecare Pharmacy,LEICESTER,,Worker (A rating),Skilled Worker
 Personal licence courses LTD,West Drayton,England,Worker (A rating),Skilled Worker
 Personal Security Service Limited t/a PSS Secure Transport,Rochester,Kent,Worker (A rating),Skilled Worker
 Personal Touch Care Services Ltd,Crawley,West Sussex,Worker (A rating),Skilled Worker
-PERSONALISED COMMUNITY CARE LTD,Enfield,,Worker (A rating),Skilled Worker
-PERSONALISED COMMUNITY CARE LTD,Enfield,,Worker (A rating),Scale-up
+PERSONALISED COMMUNITY CARE LTD,London,,Worker (A rating),Skilled Worker
+PERSONALISED COMMUNITY CARE LTD,London,,Worker (A rating),Scale-up
 PERSONALISED FAVOURS LIMITED,Bradford,,Worker (A rating),Skilled Worker
 Personalized Care Ltd,Hinckley,,Worker (A rating),Skilled Worker
 Personalized Care Plus Ltd,Derby,Derbyshire,Worker (A rating),Skilled Worker
@@ -95385,6 +95395,7 @@ PetSafe Limited,Halesowen,West Midlands,Worker (A rating),Skilled Worker
 PetsApp Ltd,London,County (optional),Worker (A rating),Skilled Worker
 Pettifor Group Limited,Nottingham,,Worker (A rating),Skilled Worker
 Petts Wood Mandarin-English Preschool,Bromley,Kent,Worker (A rating),Skilled Worker
+"PETTY, WOOD & CO. LIMITED",Andover,Hampshire,Worker (A rating),Skilled Worker
 Petunia Holdco Ltd,Radlett,,Worker (A rating),Skilled Worker
 PETWORTH NEWS LIMITED,Petworth,West Sussex,Worker (A rating),Skilled Worker
 PEU (TRE) LIMITED,London,,Worker (A rating),Skilled Worker
@@ -95819,6 +95830,7 @@ PHONES XPERT LIMITED,LONDON,,Worker (A rating),Skilled Worker
 PHONESUPPLIES LIMITED,Luton,,Worker (A rating),Skilled Worker
 PHONETASTIC UK LTD,South Croydon,,Worker (A rating),Skilled Worker
 PHONEX381 LTD,London,,Worker (A rating),Skilled Worker
+"Phonexa, Ltd",Bournemouth,Dorset,Worker (A rating),Skilled Worker
 Phonez 4 You LTD,Darlington,,Worker (A rating),Skilled Worker
 PHONEZXPERT LIMITED t/a Phone Expert.,Ipswich,,Worker (A rating),Skilled Worker
 Phonnix Ltd,London,,Worker (A rating),Skilled Worker
@@ -96058,6 +96070,7 @@ PILLAR OF ZION ,LONDON,,Temporary Worker (A rating),Religious Worker
 PILLAR OF ZION ,LONDON,,Worker (A rating),Tier 2 Ministers of Religion
 Pillar Project Worldwide Limited,London,,Worker (A rating),Skilled Worker
 PillarFour Securities LLP,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Pillarhouse International Limited,Chelmsford,Essex,Worker (A rating),Skilled Worker
 PILLARS OF TRUTH MINISTRIES,LONDON,,Temporary Worker (A rating),Religious Worker
 PILLARS OF TRUTH MINISTRIES,LONDON,,Temporary Worker (A rating),Charity Worker 
 PillBox Chemists Ltd,Slough,,Worker (A rating),Skilled Worker
@@ -96765,9 +96778,9 @@ Playmint Ltd.,Brighton,England,Worker (A rating),Skilled Worker
 Playroll Limited,London,,Worker (A rating),Skilled Worker
 PlayStack Ltd,London,,Worker (A rating),Skilled Worker
 Playstart  Restaurants Ltd,"Inverness,",,Worker (A rating),Skilled Worker
-Playtech Software Limited ,London ,,Worker (A rating),Skilled Worker
-Playtika UK - House of Fun Limited,London,,Worker (A rating),Skilled Worker
+Playtech Software Limited,London,,Worker (A rating),Skilled Worker
 Playtika UK - House of Fun Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Playtika UK - House of Fun Limited,London,,Worker (A rating),Skilled Worker
 Playtonic Ltd,Burton upon Trent,Staffordshire,Worker (A rating),Skilled Worker
 Playwind Ltd,London,,Worker (A rating),Skilled Worker
 Plaza Collection Limited ,Manchester ,,Worker (A rating),Skilled Worker
@@ -96807,6 +96820,7 @@ Plexaa Limited,London,,Worker (A rating),Skilled Worker
 Plexicate Ltd,London,,Worker (A rating),Skilled Worker
 Plexus Corp (UK) Ltd,Kelso,Roxburghshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Plexus Corp (UK) Ltd,Kelso,Roxburghshire,Worker (A rating),Skilled Worker
+PLG Consultants LTD,Devon,,Worker (A rating),Skilled Worker
 PLGA LTD,London,,Worker (A rating),Skilled Worker
 PLI Cleaning Services Ltd,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
 PLI CLEARANCE LIMITED,Smethwick,West Midlands,Worker (A rating),Skilled Worker
@@ -97033,6 +97047,7 @@ Poeticgem Limited,Watford,Hertfordshire,Worker (A rating),Skilled Worker
 Poeticgem Limited,Watford,Hertfordshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 POFI Limited UK,Stirling,Stirlingshire,Worker (A rating),Skilled Worker
 Poilane Limited,London,,Worker (A rating),Skilled Worker
+Poindexter Labs Ltd,Ascot,,Worker (A rating),Skilled Worker
 Poineer Ltd,Brentford,,Worker (A rating),Skilled Worker
 POINT BLANK FRUIT LIMITED,LAMBERHURST,KENT,Worker (A rating),Skilled Worker
 Point Blank Limited,London,,Worker (A rating),Skilled Worker
@@ -97229,7 +97244,6 @@ POOJA SWEETS & SAVOURIES LTD,London ,,Worker (A rating),Skilled Worker
 Pooja Sweets (Leicester) LTD,Leicester,,Worker (A rating),Skilled Worker
 POOJA SWEETS KINGSBURY LTD.,LONDON,,Worker (A rating),Skilled Worker
 POOJA'S CAKE FACTORY LIMITED,London,,Worker (A rating),Skilled Worker
-Pookie Richmond Ltd,Richmond,Surrey,Worker (A rating),Skilled Worker
 Pool Cottages (Kenilworth) Limited T/A Holiday Inn,Aberdeen,Aberdeenshire,Worker (A rating),Skilled Worker
 Poole High School,Poole,Dorset,Worker (A rating),Skilled Worker
 Poole Home Care,Poole,Dorset,Worker (A rating),Skilled Worker
@@ -99320,6 +99334,7 @@ Protagoras Group,London,London,Worker (A rating),Skilled Worker
 PROTAX CONSULTANTS LTD,London,,Worker (A rating),Skilled Worker
 PROTAX WM LTD,Burton-On-Trent,Staffordshire,Worker (A rating),Skilled Worker
 Protea Associates Ltd,Swindon,,Worker (A rating),Skilled Worker
+Protea Care Homes (Kent) Ltd,Watford,,Worker (A rating),Skilled Worker
 Protea Wal Limited,Shepperton,,Worker (A rating),Skilled Worker
 Protean Electric Limited,Farnham,Surrey,Worker (A rating),Skilled Worker
 Protec Fire Detection plc,Nelson,Lancashire,Worker (A rating),Skilled Worker
@@ -99906,6 +99921,7 @@ PURPOSE SECURITY AND FACILITIES SUPPORT LTD,Coventry,,Worker (A rating),Skilled 
 Purpose Social Homes Limited,POOLE,Dorset,Worker (A rating),Skilled Worker
 Purposeful Ventures,London,,Worker (A rating),Skilled Worker
 PURRRFECT CATTITUDE LTD,Sheffield,,Worker (A rating),Skilled Worker
+PURSER INDUSTRIES LIMITED,Camberley,Surrey,Worker (A rating),Skilled Worker
 Purton Cricket Club,Swindon,Wiltshire,Worker (A rating),International Sportsperson
 Purus Marine Services Ltd,London,,Worker (A rating),Skilled Worker
 Purvi Limited T/A The Cafe,Canning Town,,Worker (A rating),Skilled Worker
@@ -100309,7 +100325,7 @@ Quadrant Strategies Ltd,London,,Worker (A rating),Skilled Worker
 Quadranz Ltd,Luton,,Worker (A rating),Skilled Worker
 Quadrata Limited,Stevenage,,Worker (A rating),Skilled Worker
 Quadrature Capital Limited,London,,Worker (A rating),Skilled Worker
-Quadrature Climate Foundation,London,,Worker (A rating),Skilled Worker
+Quadrature Charitable Foundation,London,,Worker (A rating),Skilled Worker
 QuadReal Residential Properties UK Limited,London,,Worker (A rating),Skilled Worker
 Quadreal UK Services Limited,London,,Worker (A rating),Skilled Worker
 Quadreal UK Services Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -100400,7 +100416,6 @@ Quality Health &Homecare Services Ltd,Evesham,,Worker (A rating),Skilled Worker
 Quality Healthcare Agency Limited,East Sussex,,Worker (A rating),Skilled Worker
 Quality Healthcare Professionals LTD,Bournemouth,DORSET,Worker (A rating),Skilled Worker
 Quality Houseware Ltd,London,,Worker (A rating),Skilled Worker
-QUALITY HOUSING & SOCIAL CARE LIMITED,London,,Worker (A rating),Skilled Worker
 QUALITY INDIAN FOODS LTD T/A KOH-I-NOOR ,Sheerness ,Kent ,Worker (A rating),Skilled Worker
 QUALITY INSPECTION SERVICES INC JAP,WALTHAM ABBEY,,Worker (A rating),Skilled Worker
 Quality Life Matters Care Services Ltd,Milton Keynes,,Worker (A rating),Skilled Worker
@@ -100686,7 +100701,7 @@ Quex Consultancy Limited,London,,Worker (A rating),Skilled Worker
 Quex road dental Surgery ltd ,London,,Worker (A rating),Skilled Worker
 Qufora LTD,Macmerry,East Lothian,Worker (A rating),Skilled Worker
 Quianto Capital Limited,London,,Worker (A rating),International Sportsperson
-Quianto Polo Limited,Oxfordshire,Henley-on-Thames,Worker (A rating),International Sportsperson
+Quianto Polo Limited,Taplow,Berkshire,Worker (A rating),International Sportsperson
 Quick & Easy Developments Ltd,Slough ,,Worker (A rating),Skilled Worker
 Quick Accountancy Solutions Limited,Ilford,,Worker (A rating),Skilled Worker
 QUICK ACCOUNTAX LIMITED, Keighley,,Worker (A rating),Skilled Worker
@@ -101034,7 +101049,6 @@ R V NEWS (LUTON) LIMITED,Luton,Bedfordshire,Worker (A rating),Skilled Worker
 R Verma Retail LTD t/a One Stop,Newport,,Worker (A rating),Skilled Worker
 R VILLAGE RESTAURANTS SOLUTIONS LIMITED,London,,Worker (A rating),Skilled Worker
 R W Bellamy & Son,Ross-on-wye,Herefordshire,Worker (A rating),Skilled Worker
-R W Bellamy & Son,Ross-on-Wye,Herefordshire,Worker (A rating),Skilled Worker
 R W Hill Piling Ltd,Burnham On Crouch,Essex,Worker (A rating),Skilled Worker
 R W HOUSING LTD,Romford,,Worker (A rating),Skilled Worker
 R Walters & Co,London,,Worker (A rating),Skilled Worker
@@ -101149,6 +101163,7 @@ RA (CHALFONT) LTD,GERRARDS CROSS,,Worker (A rating),Skilled Worker
 RA Accountants & Tax Advisors Limited,Harrow,Middlesex,Worker (A rating),Skilled Worker
 RA AUTOWORKSHOP LIMITED,London,,Worker (A rating),Skilled Worker
 RA BREAKDOWN RECOVERY LTD,Manchester,,Worker (A rating),Skilled Worker
+RA Care Services Limited,London,,Worker (A rating),Skilled Worker
 RA CUISINE LTD,OSWESTRY,SHROPSHIRE,Worker (A rating),Skilled Worker
 RA DESIGNS AND BUILD LTD,Hounslow,,Worker (A rating),Skilled Worker
 Ra electrical ltd,ILFORD,Greater London,Worker (A rating),Skilled Worker
@@ -103831,6 +103846,7 @@ RESTORATION CHAPEL INTERNATIONAL,LONDON,SOUTHWARK,Temporary Worker (A rating),Ch
 RESTORATION CHAPEL INTERNATIONAL,LONDON,SOUTHWARK,Worker (A rating),Tier 2 Ministers of Religion
 Restoration Ministries UK,London,,Temporary Worker (A rating),Charity Worker 
 Restoration Ministries UK,London,,Worker (A rating),Tier 2 Ministers of Religion
+Restoration Revival Fellowship Luton,Luton,Bedfordshire,Worker (A rating),Tier 2 Ministers of Religion
 Restoration Revival Fellowship Luton,Luton,Bedfordshire,Temporary Worker (A rating),Religious Worker
 RESTORATION WORLD REVIVAL CHURCH,"CROYDON,","SURREY,",Temporary Worker (A rating),Charity Worker 
 RESTORATION WORLD REVIVAL CHURCH,"CROYDON,","SURREY,",Temporary Worker (A rating),Religious Worker
@@ -105866,6 +105882,7 @@ Rosechime Ltd ,London,,Worker (A rating),Skilled Worker
 Rosedale Care Home Limited,Coalville,Leicestershire,Worker (A rating),Skilled Worker
 Rosedale House ,Bristol,,Worker (A rating),Skilled Worker
 Rosedale Surgery ,Lowestoft,Suffolk,Worker (A rating),Skilled Worker
+ROSEDAN LOMO LIMITED,Harlow,,Worker (A rating),Skilled Worker
 ROSEDAN LOMO LIMITED,Harlow,Essex,Worker (A rating),Skilled Worker
 ROSEDENE NURSING HOME,LONDON,,Worker (A rating),Skilled Worker
 Rosegrove Surgery,Burnley,,Worker (A rating),Skilled Worker
@@ -106629,6 +106646,7 @@ RUDRA EXIM LTD,Essex,,Worker (A rating),Skilled Worker
 RUDRA EXPO LTD,LEICESTER,,Worker (A rating),Skilled Worker
 Rudra Innovations Limited,Aldershot,Hampshire,Worker (A rating),Skilled Worker
 Rudra Plumbings Ltd,London,,Worker (A rating),Skilled Worker
+Rudra Retails Ltd,Portsmouth,,Worker (A rating),Skilled Worker
 Rudra Tech-UK Ltd,Stevenage,Hertfordshire,Worker (A rating),Skilled Worker
 Rudram Cakes LTD,Uxbridge,,Worker (A rating),Skilled Worker
 Rudrasai Ltd T/A T & L Stores,Devon,,Worker (A rating),Skilled Worker
@@ -106999,11 +107017,9 @@ S & Q FRESH FISH & SEAFOOD LIMITED,LONDON,,Worker (A rating),Skilled Worker
 S & R Heating and Plumbing Limited,Leicester,,Worker (A rating),Skilled Worker
 S & R Razzaq Property,Blantyre,,Worker (A rating),Skilled Worker
 S & S BLISS LTD,London,,Worker (A rating),Skilled Worker
-S & S CARE (UK) LTD,"Flintshire, ",Wrexham,Worker (A rating),Skilled Worker
 S & S COMMERCIAL TRADING LTD,Huddersfield,,Worker (A rating),Skilled Worker
 S & S Globetrotter Limited,Royal Wootton Bassett,,Worker (A rating),Skilled Worker
 S & S Green Grocers Limited T/A Holloway Meat and Grocery,OXFORD,,Worker (A rating),Skilled Worker
-S & S Group Ltd TA Pepes Piri Piri,Reading,Berkshire,Worker (A rating),Skilled Worker
 S & S HALAL BUTCHER MEAT LIMITED,London,,Worker (A rating),Skilled Worker
 S & S Healthcare Limited,Sheffield,South Yorkshire,Worker (A rating),Skilled Worker
 S & S INNOVATIVE LTD T/A Payslip Accountants,Swindon,,Worker (A rating),Skilled Worker
@@ -107580,8 +107596,8 @@ SAFARI BODYWORKS LTD,England,,Worker (A rating),Skilled Worker
 SAFARI GENERAL TRADING LIMITED,LONDON,,Worker (A rating),Skilled Worker
 Safari International Trade & Consultancy Ltd,Wembley,,Worker (A rating),Skilled Worker
 Safari Sunrise Limited,Basingstoke,,Worker (A rating),Skilled Worker
-Safari UK Bidco Limited ,Salford,,Worker (A rating),Skilled Worker
-Safari UK Bidco Limited ,Salford,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Safari UK Bidco Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Safari UK Bidco Limited,London,,Worker (A rating),Skilled Worker
 Safariland UK Limited,Liverpool,,Worker (A rating),Skilled Worker
 SAFCOM LTD,Stoke on trent,Staffordshire,Worker (A rating),Skilled Worker
 Safdar & Sons Transport Ltd,Manchester,,Worker (A rating),Skilled Worker
@@ -107591,6 +107607,7 @@ Safe and Sound Homecare Limited,Ipswich,Suffolk,Worker (A rating),Skilled Worker
 Safe and Sound Wiltshire LLP,Bradford on Avon,,Worker (A rating),Skilled Worker
 Safe At Home Care & Support,Grangemouth,,Worker (A rating),Skilled Worker
 safe building Ltd,highwycombe,,Worker (A rating),Skilled Worker
+Safe Care Services Ltd,Enfield ,,Worker (A rating),Skilled Worker
 Safe Child Thailand,London,London,Worker (A rating),Skilled Worker
 Safe Cold Ltd,Harlow,Essex,Worker (A rating),Skilled Worker
 Safe construction (Midlands) ltd,Wednesbury,,Worker (A rating),Skilled Worker
@@ -108086,7 +108103,6 @@ Sakurado London Patisserie Limited,London,England,Worker (A rating),Skilled Work
 SAKURAI GRAPHIC SYSTEMS CORPORATIONS,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 SAKURAYA LTD,EDINBURGH,SCOTLAND,Worker (A rating),Skilled Worker
 Sakushi Limited,Chesterfield,Derbyshire,Worker (A rating),Skilled Worker
-Sakushi Restaurant Ltd,Sheffield,,Worker (A rating),Skilled Worker
 Sal Cafe Limited,London,,Worker (A rating),Skilled Worker
 Sal Corp Limited,London,,Worker (A rating),Skilled Worker
 SAL HOTELS LIMITED T/A Mercure London Heathrow Hotel ,Hayes,Middlesex,Worker (A rating),Skilled Worker
@@ -108662,6 +108678,7 @@ Sandwich and Snacks LTD,Bradford,,Worker (A rating),Skilled Worker
 Sandwich Service Ltd ,Southall,Middlesex,Worker (A rating),Skilled Worker
 Sandwich Technology School,Sandwich,Kent,Worker (A rating),Skilled Worker
 Sandwich Town Cricket Club,Sandwich,Kent,Worker (A rating),International Sportsperson
+SANDY ARTHUR COACH HIRE LIMITED,Limavady,Derry,Worker (A rating),Skilled Worker
 Sandy Baird Ltd,Kinross,Perth & Kinross,Worker (A rating),Skilled Worker
 Sandy Brown Ltd,London,Greater London,Worker (A rating),Skilled Worker
 Sandy Cod Fry Limited,SUNDERLAND,,Worker (A rating),Skilled Worker
@@ -108917,7 +108934,6 @@ SARA'S GROUP LTD,Darwen,UK,Worker (A rating),Skilled Worker
 Sara's Kebab House,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 Sarab Enterprises Private Limited T/A Prince of Wales,Southall,,Worker (A rating),Skilled Worker
 Sarabjeet Brother UK Ltd,London,UK,Worker (A rating),Skilled Worker
-Saracen Care Services Ltd,Cheltenham,County,Worker (A rating),Skilled Worker
 Saracens Cafe Ltd,Nottingham,,Worker (A rating),Skilled Worker
 SARACENS LIMITED,London,,Worker (A rating),International Sportsperson
 SARACENS LIMITED,London,,Worker (A rating),Skilled Worker
@@ -109692,7 +109708,7 @@ SCL Education & Training Limited,Sandhurst,Berkshire,Worker (A rating),Skilled W
 SCL FI-SERVICES LTD,Newcastle under Lyme,Staffordshire,Worker (A rating),Skilled Worker
 SCM Group (UK) Limited,Bulwell,Nottinghamshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 SCM Group (UK) Limited,Bulwell,Nottinghamshire,Worker (A rating),Skilled Worker
-SCN Trading Ltd,Ilford,,Worker (A rating),Skilled Worker
+SCN Trading Ltd,Basildon,,Worker (A rating),Skilled Worker
 Scntrum Services Limited ,"Stanmore, ",Middlesex,Worker (A rating),Skilled Worker
 Scobic Ltd,London,,Worker (A rating),Skilled Worker
 Scobie Llarn LTD T/A Boxer,Leeds,West Yorkshire,Worker (A rating),Skilled Worker
@@ -109781,9 +109797,9 @@ Scottish Action for Mental Health,Glasgow,,Worker (A rating),Skilled Worker
 Scottish Association for Marine Science,Oban,Argyll,Temporary Worker (A rating),Government Authorised Exchange 
 Scottish Association for Marine Science,Oban,Argyll,Worker (A rating),Skilled Worker
 Scottish Association of Citizens Advice Bureaux,Edinburgh,,Worker (A rating),Skilled Worker
-Scottish Autism  ,Alloa ,,Worker (A rating),Skilled Worker
-Scottish Ballet,Glasgow,,Temporary Worker (A rating),Creative Worker
+Scottish Autism,Alloa,,Worker (A rating),Skilled Worker
 Scottish Ballet,Glasgow,,Worker (A rating),Skilled Worker
+Scottish Ballet,Glasgow,,Temporary Worker (A rating),Creative Worker
 Scottish Borders Council,Melrose,,Worker (A rating),Skilled Worker
 Scottish Canoe Association,Pitlochry,Perthshire,Worker (A rating),International Sportsperson
 Scottish Chamber Orchestra,EDINBURGH,,Temporary Worker (A rating),Creative Worker
@@ -109963,7 +109979,6 @@ SE18 London Ltd,London,,Worker (A rating),Skilled Worker
 SE20 Dry Cleaners Ltd,Croydon,,Worker (A rating),Skilled Worker
 SE25 DIY LTD,LONDON,London,Worker (A rating),Skilled Worker
 SEA AIR AND LAND FORWARDING LTD,GREENFORD,MIDDLESEX,Worker (A rating),Skilled Worker
-SEA BIRDS WOMBWELL LIMITED T/A SEA BIRDS FISH AND CHIPS ,Barnsley,,Worker (A rating),Skilled Worker
 Sea Containers Hotel Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Sea Containers Hotel Limited,London,,Worker (A rating),Skilled Worker
 SEA Design Limited,London,,Worker (A rating),Skilled Worker
@@ -110113,7 +110128,7 @@ SEATING MASTER LIMITED,London,,Worker (A rating),Skilled Worker
 Seattle Software t/a Orbus Software,London,,Worker (A rating),Skilled Worker
 Seaview Dental Practice,Poole,,Worker (A rating),Skilled Worker
 Seaview House Care Limited,Clacton on sea,,Worker (A rating),Skilled Worker
-SEAVIEW HOUSE PRIVATE NURSING HOME ,Bangor,,Worker (A rating),Skilled Worker
+SEAVIEW HOUSE PRIVATE NURSING HOME ,Bangor,,Worker (B rating),Skilled Worker
 SEAVIEW RESIDENTIAL HOME LIMITED,Sothsea,,Worker (A rating),Skilled Worker
 Seaview Restaurant Ltd,Tenby,,Worker (A rating),Skilled Worker
 SEB,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -110185,7 +110200,7 @@ Secure Innovation Ltd,Saltash,Cornwall,Worker (A rating),Skilled Worker
 Secure Line Electrical Limited,Dudley ,,Worker (A rating),Skilled Worker
 Secure Living Limited t/a USB2U,Northampton,,Worker (A rating),Skilled Worker
 Secure Logiq Ltd,Crawley,,Worker (A rating),Skilled Worker
-SECURE MANAGEMENT SECURITY GROUP LIMITED,Leicester,leicestershire,Worker (A rating),Skilled Worker
+SECURE MANAGEMENT SECURITY GROUP LIMITED,Leicester,Licestershire,Worker (A rating),Skilled Worker
 Secure Meters (UK) Ltd,Chandlers Ford,Hampshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Secure Meters (UK) Ltd,Chandlers Ford,Hampshire,Worker (A rating),Skilled Worker
 SECURE MISSION SECURITY LTD,Glasgow,,Worker (A rating),Skilled Worker
@@ -112345,7 +112360,6 @@ Shreeji Associates Limited T/A Best One,Greenford,,Worker (A rating),Skilled Wor
 SHREEJI BEAUTY LTD,LONDON,,Worker (A rating),Skilled Worker
 Shreeji Bolton Ltd,Coventry,,Worker (A rating),Skilled Worker
 SHREEJI CLEANING AND COOKING SERVICES LIMITED,Harrow,,Worker (A rating),Skilled Worker
-Shreeji Consultancy Ltd,Stockport,Cheshire,Worker (A rating),Skilled Worker
 Shreeji Convenience Store,N13 4SB,,Worker (A rating),Skilled Worker
 Shreeji Enterprises (UK) Limited,Burnham on Sea,,Worker (A rating),Skilled Worker
 SHREEJI FAST FOOD LIMITED ,LONDON,,Worker (A rating),Skilled Worker
@@ -112669,6 +112683,7 @@ Siemens Mobility Limited,London,,Worker (A rating),Global Business Mobility: Sen
 Siennico ventures,Stone,,Worker (A rating),Skilled Worker
 SIENT MAYA DRYLINING LTD,Nuneaton,,Worker (A rating),Skilled Worker
 SIERA CONSULTANCY LIMITED,ILFORD,essex,Worker (A rating),Skilled Worker
+Sierra CP Engineering Ltd,Worcester,,Worker (A rating),Skilled Worker
 Sierra Highlands Limited,Edinburgh,,Worker (A rating),Skilled Worker
 SIERRA LEONE HIGH COMMISSION,LONDON,,Temporary Worker (A rating),International Agreement
 Sierra Nevada Corporation Mission Systems UK Ltd,St Athan,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -113116,7 +113131,7 @@ SimpleX Chat Ltd,London,,Worker (A rating),Skilled Worker
 Simplex Electrical Limited,London,,Worker (A rating),Skilled Worker
 Simplex Services (UK) Ltd,Brighton,East Sussex,Worker (A rating),Skilled Worker
 Simpli Green Ltd,Oldham,,Worker (A rating),Skilled Worker
-Simpli Green Ltd,Oldham,,Worker (A rating),Skilled Worker
+SIMPLI GREEN LTD,Oldham,,Worker (A rating),Skilled Worker
 Simplicity Cloud Ltd.,London,,Worker (A rating),Skilled Worker
 Simplicity Marketing Scotland Ltd,Dunfermline,Fife,Worker (A rating),Skilled Worker
 Simplified Loader Ltd,London,,Worker (A rating),Skilled Worker
@@ -113727,7 +113742,6 @@ Skanda Kutty Ltd TA Glebe Food And Wine,Uxbridge,,Worker (A rating),Skilled Work
 Skanda News Limited,Leicester,,Worker (A rating),Skilled Worker
 Skanda Viva Limited,Northwich,,Worker (A rating),Skilled Worker
 Skandavel Webtech Private Limited,London,,Worker (A rating),Skilled Worker
-SkandiHus Ltd,London ,,Worker (A rating),Skilled Worker
 Skandl Co. Limited T/A Skandl,London,,Worker (A rating),Skilled Worker
 Skanska UK Plc,Watford,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Skanska UK Plc,Watford,,Worker (A rating),Skilled Worker
@@ -114277,6 +114291,8 @@ Smart Cherry Mobiles Ltd,Nuneaton,,Worker (A rating),Skilled Worker
 Smart Choice Autos Limited,Luton,,Worker (A rating),Skilled Worker
 Smart Choice Healthcare Services Ltd,Leighton Buzzard,Bedfordshire,Worker (A rating),Skilled Worker
 Smart Choices,Huyton,,Worker (A rating),Skilled Worker
+Smart Citizen Charitable Foundation ,Birmingham ,West Midlands,Temporary Worker (A rating),Charity Worker 
+Smart Citizen Charitable Foundation ,Birmingham ,West Midlands,Worker (A rating),Skilled Worker
 Smart City Consultancy Ltd,Newport Pagnell,Bucks,Worker (A rating),Skilled Worker
 SMART CITY MK CIC,Woburn Sands,,Worker (A rating),Skilled Worker
 SMART CLEANING GROUP LIMITED,York,,Worker (A rating),Skilled Worker
@@ -114589,7 +114605,7 @@ Smile Hub,London,London,Worker (A rating),Skilled Worker
 "Smile Identity UK, Limited",London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Smile Implant Centre Ltd,London,,Worker (A rating),Skilled Worker
 SMILE IN TURKEY LTD,TWICKENHAM,,Worker (A rating),Skilled Worker
-Smile IT Solutions Limited,London,,Worker (A rating),Skilled Worker
+Smile IT Solutions Limited,Borehamwood,,Worker (A rating),Skilled Worker
 Smile Link Dental Limited,Ellesmere Port,Cheshire,Worker (A rating),Skilled Worker
 smile manchester ltd,Manchester,Trafford,Worker (A rating),Skilled Worker
 Smile Matters,London,,Worker (A rating),Skilled Worker
@@ -115152,6 +115168,7 @@ Sojitz Global Finance plc,London,,Worker (A rating),Skilled Worker
 Sojo Services Ltd,London,,Worker (A rating),Skilled Worker
 SOJU KITCHEN LTD,WEMBLEY,,Worker (A rating),Skilled Worker
 SOK Group Ltd,Milton Keynes,,Worker (A rating),Skilled Worker
+SOK UK Limited,Okehampton,,Worker (A rating),Skilled Worker
 SOK: Shetland's Organisation for Knitters,Scousburgh,Shetland,Worker (A rating),Skilled Worker
 SOKA LONDON LIMITED,LONDON,,Worker (A rating),Skilled Worker
 Sokhi & Associates,Ilford,Essex,Worker (A rating),Skilled Worker
@@ -115577,7 +115594,7 @@ Sophisa Ltd T/A Wallace White Accountants,Glasgow,Lanarkshire,Worker (A rating),
 Sophoi Limited,Haywards Heath,,Worker (A rating),Skilled Worker
 SOPHOS LIMITED,Abingdon,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 SOPHOS LIMITED,Abingdon,,Worker (A rating),Skilled Worker
-Sophrena Limited,{Potters Bar,,Worker (A rating),Skilled Worker
+Sophrena Limited,London,,Worker (A rating),Skilled Worker
 Sopra Steria Limited,Newcastle Upon Tyne,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Sopra Steria Limited,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 SOPRANOS PIZZA NE LTD T/A Sopranos Pizza,MIDDLESBROUGH,,Worker (A rating),Skilled Worker
@@ -115657,6 +115674,7 @@ Sound Roots,Littleborough,Greater Manchester,Temporary Worker (A rating),Charity
 Sound Roots,Littleborough,Greater Manchester,Temporary Worker (A rating),Creative Worker
 Sound Roots,Littleborough,Greater Manchester,Worker (A rating),Skilled Worker
 Sound UK Arts,Bristol,,Temporary Worker (A rating),Creative Worker
+Sound Wave Imaging & Diagnostic Imaging ,South Littleton,,Worker (A rating),Skilled Worker
 Soundhush Limited,High Wycombe,Buckinghamshire,Worker (A rating),Skilled Worker
 SOUNDLY ELECTRICS (UK) CO. LTD,WOLVERHAMPTON,,Worker (A rating),Global Business Mobility: UK Expansion Worker
 SOUNDLY ELECTRICS (UK) CO. LTD,WOLVERHAMPTON,,Worker (A rating),Skilled Worker
@@ -115733,6 +115751,7 @@ South East Focus Care ltd,Southampton,Hampshire,Worker (A rating),Skilled Worker
 SOUTH EAST FOODS LTD,Bordon,England,Worker (A rating),Skilled Worker
 South East London Catholic Academy Trust,Croydon,,Worker (A rating),Skilled Worker
 South East London Mind,Orpington,Kent,Worker (A rating),Skilled Worker
+SOUTH EAST PHARMA LIMITED,ORPINGTON,,Worker (A rating),Skilled Worker
 South East Surrey Schools Education Trust,Dorking,Surrey,Worker (A rating),Skilled Worker
 South East Water Limited,Snodland,Kent,Worker (A rating),Skilled Worker
 South Eastern Health and Social Care Trust,Lisburn,Antrim,Worker (A rating),Skilled Worker
@@ -116249,6 +116268,7 @@ Special London Limited,London,,Worker (A rating),Skilled Worker
 Special Melted Products Limited,Sheffield,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Special Melted Products Limited,Sheffield,,Worker (A rating),Skilled Worker
 Special Needs Care Limited,Chester,Cheshire,Worker (A rating),Skilled Worker
+Special People Partnership Limited,London,,Worker (A rating),Skilled Worker
 Special People Partnership Ltd ,London,,Worker (A rating),Skilled Worker
 Special Project Resources Limited,Stockport,,Worker (A rating),Skilled Worker
 Special Projects and Services Limited,Hereford,,Worker (A rating),Skilled Worker
@@ -116271,6 +116291,7 @@ Specialist Ceramics Limited,London,,Worker (A rating),Skilled Worker
 SPECIALIST CORNER LTD,LEEDS,,Worker (A rating),Skilled Worker
 SPECIALIST DENTAL SERVICES LIMITED,London,,Worker (A rating),Skilled Worker
 Specialist Engineering Services Ltd,Doncaster,,Worker (A rating),Skilled Worker
+Specialist Guarding Services Ltd,Glasgow,,Worker (A rating),Skilled Worker
 Specialist Health Solutions Limited,Peterborough,,Worker (A rating),Skilled Worker
 SPECIALIST INSIGHT LIMITED,Surrey,,Worker (A rating),Skilled Worker
 Specialist Joinery Fittings,Maghera,Derry,Worker (A rating),Skilled Worker
@@ -116501,7 +116522,6 @@ Spice Business Ltd T/A Radhuni Indian Takeaway,Kent,,Worker (A rating),Skilled W
 Spice Canvas Ltd,Bristol,,Worker (A rating),Skilled Worker
 SPICE CATERING (DARWEN) LTD TA Akash Indian Brasserie,Darwen,,Worker (A rating),Skilled Worker
 Spice City Ltd,London,,Worker (A rating),Skilled Worker
-Spice Colliery Ltd,Boldon Colliery,,Worker (A rating),Skilled Worker
 Spice Cottage,Bathgate,,Worker (A rating),Skilled Worker
 Spice Cube Restaurant Limited,Loughborough,,Worker (A rating),Skilled Worker
 Spice Culture Ltd,Harrogate,North Yorkshire,Worker (A rating),Skilled Worker
@@ -116911,6 +116931,7 @@ Springfield Home Care Services Limited,Leeds,West Yorkshire,Worker (A rating),Sk
 Springfield Manor UK Limited T/A Springfield Manor Nursing Home,Guildford,Surrey,Worker (A rating),Skilled Worker
 Springfield Medical Practice,Glasgow,,Worker (A rating),Skilled Worker
 Springfield Properties (Scotland) LTD,Edinburgh,,Worker (A rating),Skilled Worker
+Springfield Properties Plc,Elgin,Moray,Worker (A rating),Skilled Worker
 Springfield Supplies & Projects Ltd,Bristol,,Worker (A rating),Skilled Worker
 Springfield Surbiton Limited t/a Ritechem Pharmacy,Surbiton,Surrey,Worker (A rating),Skilled Worker
 Springfield Surgery,Birmingham,West Midlands,Worker (A rating),Skilled Worker
@@ -117651,6 +117672,7 @@ St Ives Lodge Care LTD,Chingford,,Worker (A rating),Skilled Worker
 St Ives Specsavers Limited,St. Ives,,Worker (A rating),Skilled Worker
 St James and Emmanuel ,Manchester,,Temporary Worker (A rating),Charity Worker 
 St James Church Clerkenwell,London,,Worker (A rating),Tier 2 Ministers of Religion
+St James Church Clerkenwell,London,,Temporary Worker (A rating),Religious Worker
 St James Court Hotel Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 St James Court Hotel Ltd,London,,Worker (A rating),Skilled Worker
 St James Dental,Gloucester,Gloucestershire,Worker (A rating),Skilled Worker
@@ -117809,7 +117831,6 @@ St Olave's and St Saviour's Schools Foundation CIO,Orpington,Kent,Worker (A rati
 St Olave's Prep School,London,New Eltham,Worker (A rating),Skilled Worker
 ST OLAVES LIMITED,London,,Worker (A rating),Skilled Worker
 St Oswald's Hospice,Newcastle upon Tyne,Tyne and Wear,Worker (A rating),Skilled Worker
-St Oswalds Care Home,Warrington,,Worker (A rating),Skilled Worker
 St Pancras Clinical Research Ltd,London,,Worker (A rating),Skilled Worker
 St Pancras Hotel Grp Ltd,London,,Worker (A rating),Skilled Worker
 St Pancras Hotel Services Ltd,London,,Worker (A rating),Skilled Worker
@@ -117984,8 +118005,8 @@ StableLogic Ltd,London,,Worker (A rating),Skilled Worker
 Stablepharma Limited,Bath,,Worker (A rating),Skilled Worker
 Stace LLP,Epping,Essex,Worker (A rating),Skilled Worker
 Stack 'M High Limited,Weyhill,Hampshire,Worker (A rating),Skilled Worker
-STACK Infrastructure EMEA Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-STACK Infrastructure EMEA Limited,London,,Worker (A rating),Skilled Worker
+STACK Infrastructure Management EMEA Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+STACK Infrastructure Management EMEA Limited,London,,Worker (A rating),Skilled Worker
 Stack Overflow Ltd,London,,Worker (A rating),Skilled Worker
 Stack Overflow Ltd,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 STACK SPORTS UK LIMITED,Manchester,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -118620,6 +118641,7 @@ Stemcor Limited,London,,Worker (A rating),Global Business Mobility: Senior or Sp
 Stemette Futures,London,,Temporary Worker (A rating),Charity Worker 
 Stemette Futures,London,,Worker (A rating),Skilled Worker
 STEMLIFE INTERNATIONAL LTD,COVENTRY,West Midlands,Worker (A rating),Skilled Worker
+Stemnovate Limited,Cambridge,Cambridgeshire,Worker (A rating),Skilled Worker
 STEMRAN LIMITED,PAISLEY,Renfrewshire,Worker (A rating),Skilled Worker
 Stena Drilling LTD,Aberdeen,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Stena Drilling LTD,Aberdeen,,Worker (A rating),Skilled Worker
@@ -120500,7 +120522,7 @@ Supra Solutions Limited,Reading,Berkshire,Worker (A rating),Skilled Worker
 Suprav Hotels Ltd t/a Haughton Arms Hotel,"Alford Aberdeenshire,",,Worker (A rating),Skilled Worker
 Suprav Hotels Ltd t/as Haughton Arms Hotel, Aberdeenshire,,Worker (A rating),Skilled Worker
 Suprav LTD,Fochabers,Moray,Worker (A rating),Skilled Worker
-SUPRBIT LIMITED,WOKINGHAM,Berkshire,Worker (A rating),Skilled Worker
+SUPRBIT LIMITED,Wokingham,Berkshire,Worker (A rating),Skilled Worker
 Suprema Systems UK Ltd,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 SUPREME ACCOUNTANTS LIMITED,Bradford,West Yorkshire,Worker (A rating),Skilled Worker
 Supreme Auctions Limited,Dronfield,,Worker (A rating),Skilled Worker
@@ -120569,7 +120591,6 @@ SureCare Oxfordshire,Abingdon,Oxfordshire,Worker (A rating),Skilled Worker
 Surecare Rugby & North Warwickshire Ltd,RUGBY,,Worker (A rating),Skilled Worker
 SureCloud Limited,Reading,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 SureCloud Limited,Reading,,Worker (A rating),Skilled Worker
-Surefoot Communications Ltd,Burnham,Bucks,Worker (A rating),Skilled Worker
 SUREFREIGHT (SW) LIMITED,Cardiff Bay,,Worker (A rating),Skilled Worker
 Suregro Technology Ltd T/A Conqr AI,London,,Worker (A rating),Skilled Worker
 Surejogi GMS Limited t/a Courthouse Hotel,London,,Worker (A rating),Skilled Worker
@@ -121031,7 +121052,6 @@ SWEENEY TOM LTD,Cheltenham,Gloucestershire,Worker (A rating),Skilled Worker
 Sweep London Limited,London,,Temporary Worker (A rating),Global Business Mobility: Graduate Trainee
 Sweep London Limited,London,,Worker (A rating),Skilled Worker
 Sweepix Limited,Staffordshire,,Worker (A rating),Skilled Worker
-Sweepr Technologies UK Branch,Aberdeen  ,Scotland ,Worker (A rating),Skilled Worker
 SWEET & SPICE LTD ,STOKE-ON-TRENT,,Worker (A rating),Skilled Worker
 SWEET AFFAIRS SOUTHALL LTD T/A SHINWARI Restaurant,Middlesex,,Worker (A rating),Skilled Worker
 Sweet Analytics Ltd,Hemel Hempstead,,Worker (A rating),Skilled Worker
@@ -122144,7 +122164,6 @@ Tamang Tree Services Ltd,Widermere,Cumbria,Worker (A rating),Skilled Worker
 TAMANNAS HAIR & BEAUTY LTD,London,,Worker (A rating),Skilled Worker
 Tamar Capital Management UK Limited,London,,Worker (A rating),Skilled Worker
 Tamar Care (London) Limited,Harrow,Middlesex,Worker (A rating),Skilled Worker
-Tamar Care Services Southwest Ltd,Plymouth,Devon,Worker (A rating),Skilled Worker
 Tamar Healthcare Ltd,Cromer,,Worker (A rating),Skilled Worker
 Tamar Labour Agency Ltd,Landrake,Cornwall,Worker (A rating),Skilled Worker
 Tamar Support Services Limited,Sittingbourne,,Worker (A rating),Skilled Worker
@@ -123203,8 +123222,8 @@ TECOCRAFT LTD,ILFORD,,Worker (A rating),Skilled Worker
 Teconnex Limited ,Keighley,West Yorkshire,Worker (A rating),Skilled Worker
 TECOSIM Ltd,Basildon,Essex,Worker (A rating),Skilled Worker
 Tecosim Technical Simulation Ltd.,Basildon,Essex,Worker (A rating),Skilled Worker
-Tecozam United Kingdom Limited,Cardiff,,Worker (A rating),Skilled Worker
-Tecozam United Kingdom Limited,Cardiff,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Tecozam United Kingdom Limited,Edinburgh,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Tecozam United Kingdom Limited,Edinburgh,,Worker (A rating),Skilled Worker
 TecQuipment Ltd,NOTTINGHAM,UNITED KINGDOM,Worker (A rating),Skilled Worker
 Tecrea Ltd,London,Dr,Worker (A rating),Skilled Worker
 Tectum Roofing and Maintenance Ltd,Birmingham,,Worker (A rating),Skilled Worker
@@ -123390,8 +123409,8 @@ Television Communication Lmt,Soho,Greater London,Worker (A rating),Skilled Worke
 Television Services Europe Ltd,London,,Worker (A rating),Skilled Worker
 Telford Cakebox Limited,Telford,,Worker (A rating),Skilled Worker
 Telford Tigers limited,Stafford,Staffordshire,Worker (A rating),International Sportsperson
-Teligent Limited,Theale,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Teligent Limited,Theale,,Worker (A rating),Skilled Worker
+Teligent Limited,Theale,Berkshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
+Teligent Limited,Theale,Berkshire,Worker (A rating),Skilled Worker
 Telis Energy UK Limited,London,,Worker (A rating),Skilled Worker
 Telit Communications Limited,London,,Worker (A rating),Skilled Worker
 TeliyTech LTD,Newcastle Upon Tyne,Tyne and Wear,Worker (A rating),Skilled Worker
@@ -124621,7 +124640,7 @@ The Cake Dream Limited,Enfield,,Worker (A rating),Skilled Worker
 THE CAKE RITUAL LTD,Newcastle Upon Tyne,,Worker (A rating),Skilled Worker
 THE CAKEBOX NORTHAMPTON LIMITED,NORTHAMPTON,,Worker (A rating),Skilled Worker
 The Calcutta Club Limited TA Calcutta Club ,Nottingham,,Worker (A rating),Skilled Worker
-The CAM Academy Trust,Cambourne,Cambridgeshire,Worker (A rating),Skilled Worker
+The CAM Academy Trust,Comberton,Cambridgeshire,Worker (A rating),Skilled Worker
 The Cambridge Access Validating Agency,Cambridge,,Worker (A rating),Skilled Worker
 The Cambridge Practice,Aldershot,Hampshire,Worker (A rating),Skilled Worker
 The Cambridge Satchel Company Limited,Cambridge,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -125092,7 +125111,7 @@ The Diamond Learning Partnership Trust,St. Neots,Cambridgeshire,Worker (A rating
 THE DIAMOND OF SHOTTS LIMITED t/a Koh I Noor,Shotts,,Worker (A rating),Skilled Worker
 The Dicconson Group Practice ,Wigan,Greater Manchester ,Worker (A rating),Skilled Worker
 The Diffley Partnership Limited,Edinburgh,,Worker (A rating),Skilled Worker
-The Digital Accessibility Centre limited,Swansea,,Worker (A rating),Skilled Worker
+The Digital Accessibility Centre limited,Llandarcy,Neath port Talbot,Worker (A rating),Skilled Worker
 The Digital Age Ltd ,East Linton,,Worker (A rating),Skilled Worker
 The Digital Bench Ltd,Hove,,Worker (A rating),Skilled Worker
 The Digital Fairy Ltd,London,,Worker (A rating),Skilled Worker
@@ -125295,6 +125314,7 @@ THE FAT CRAB OF CLAPHAM LIMITED,Northolt,,Worker (A rating),Skilled Worker
 THE FAT RAJ LTD,FOLKESTONE,,Worker (A rating),Skilled Worker
 THE FATHER'S HOUSE CHURCH,Chessington,,Worker (A rating),Skilled Worker
 THE FATHER'S HOUSE CHURCH,Chessington,,Temporary Worker (A rating),Charity Worker 
+THE FATHER'S HOUSE CHURCH,Chessington,,Temporary Worker (A rating),Religious Worker
 The Feathers Hotel,Woodstock,Oxfordshire,Worker (A rating),Skilled Worker
 The Federation of European Biochemical Societies,Cambridge,,Worker (A rating),Skilled Worker
 THE FEDERATION OF JEWISH SERVICES,PRESTWICH,GREATER MANCHESTER,Worker (A rating),Skilled Worker
@@ -125646,7 +125666,6 @@ THE HACKETT GROUP LIMITED,London,,Worker (A rating),Global Business Mobility: Se
 THE HACKETT GROUP LIMITED,London,,Worker (A rating),Skilled Worker
 The Hadleigh Vets,Hadleigh,Suffolk,Worker (A rating),Skilled Worker
 The Haigh Engineering Co Ltd,Ross on Wye,Herefordshire,Worker (A rating),Skilled Worker
-THE HAIR DR - HAIR TRANSPLANT CLINICS LTD,Leeds,West Yorkshire,Worker (A rating),Skilled Worker
 THE HAJEE DESI KHANNA LTD,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 The Halfway House,Broughshane,Antrim,Worker (A rating),Skilled Worker
 The Halkin Partnership Ltd,London,London,Worker (A rating),Skilled Worker
@@ -126114,7 +126133,6 @@ THE LIBYAN EMBASSY,LONDON,,Temporary Worker (A rating),International Agreement
 The Life Centre Education Limited,London,,Temporary Worker (A rating),Creative Worker
 The Life Centre Education Limited,London,,Worker (A rating),International Sportsperson
 THE LIFE GODDESS INVESTMENTS LTD,London,,Worker (A rating),Skilled Worker
-The Life Goddess Store Street Limited,London,,Worker (A rating),Skilled Worker
 The Lifescape Project,Long Stratton,Norfolk,Temporary Worker (A rating),Charity Worker 
 The Lifescape Project,Long Stratton,Norfolk,Worker (A rating),Skilled Worker
 The Light of Asia LTD,Wales,,Worker (A rating),Skilled Worker
@@ -126495,7 +126513,6 @@ The National Exhibition Centre Limited,Birmingham,West Midlands,Temporary Worker
 The National Exhibition Centre Limited,Birmingham,West Midlands,Worker (A rating),Skilled Worker
 The National Gallery,London,,Worker (A rating),Skilled Worker
 The National Gallery,London,,Temporary Worker (A rating),Creative Worker
-The National Hotel Inn Ltd,Dingwall,,Worker (A rating),Skilled Worker
 The National Mathematics & Science College,Coventry,England,Worker (A rating),Skilled Worker
 The National Youth Orchestra of Great Britain,London,Greater London,Worker (A rating),Skilled Worker
 The National Youth Orchestra of Great Britain,London,Greater London,Temporary Worker (A rating),Creative Worker
@@ -126755,7 +126772,6 @@ The Pais Project,Burnley,Lancashire,Temporary Worker (A rating),Religious Worker
 The Pais Project,Burnley,Lancashire,Worker (A rating),Skilled Worker
 The Pais Project,Burnley,Lancashire,Worker (A rating),Tier 2 Ministers of Religion
 THE PALACE HOTEL PAIGNTON LIMITED,BATH,Somerset,Worker (A rating),Skilled Worker
-THE PALACE TAKEWAY LTD,Llanstffraid,,Worker (A rating),Skilled Worker
 The Palace Theatre Watford Limited,Watford,Hertfordshire,Temporary Worker (A rating),Creative Worker
 The Palm Builders & Developers Limited,London,,Worker (A rating),Skilled Worker
 The Palm Group Winchester Ltd,WInchester,Hampshire,Worker (A rating),Skilled Worker
@@ -126974,6 +126990,7 @@ The Private Clinic of Harley Street,London,,Worker (A rating),Skilled Worker
 The Private Infrastructure Development Group Ltd,London ,,Worker (A rating),Skilled Worker
 The Private Infrastructure Development Group Ltd,London ,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 The Process Play Ltd,Birmingham,West Midlands,Worker (A rating),Skilled Worker
+The Procurement Partnership Limited,Oakington,Cambridgeshire,Worker (A rating),Skilled Worker
 The Production Boutique,Taunton,,Temporary Worker (A rating),Creative Worker
 The Production Gurus UK Ltd,Harrow,,Worker (A rating),Skilled Worker
 The Production Headquarters Ltd,London,,Worker (A rating),Skilled Worker
@@ -127231,10 +127248,8 @@ The Renal Association,Bristol,,Worker (A rating),Skilled Worker
 The Renewable Exchange Limited,Bristol,,Worker (A rating),Skilled Worker
 The Renewal Trust,Nottingham,Nottingham,Temporary Worker (A rating),Charity Worker 
 The Renewal Trust,Nottingham,Nottingham,Worker (A rating),Skilled Worker
-The Representative Body of the Church in Wales,CARDIFF,,Worker (A rating),Tier 2 Ministers of Religion
-The Representative Body of the Church in Wales,CARDIFF,,Temporary Worker (A rating),Religious Worker
-The Representative Office of Shanghai Clearing House in London,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 The Representative Office of Shanghai Clearing House in London,London,,Worker (A rating),Skilled Worker
+The Representative Office of Shanghai Clearing House in London,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 The Representative Office of Turkmenistan Airlines OJSC in UK of Great Britain and Northern Ireland,Harlow,,Worker (A rating),Skilled Worker
 THE RESEARCH PARTNERSHIP LIMITED,London,,Worker (A rating),Skilled Worker
 The Reset Health Group,Birmingham,,Worker (A rating),Skilled Worker
@@ -127266,6 +127281,7 @@ The Risk Advisory Group Plc,London,,Worker (A rating),Skilled Worker
 The Risk Advisory Group Plc,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 The Risman Foundation,London,,Worker (A rating),Skilled Worker
 THE RIVER CAFE LIMITED,LONDON,,Worker (A rating),Skilled Worker
+The River Club Limited,Surrey,,Worker (A rating),Skilled Worker
 The River Dee Trust,Aboyne,Aberdeenshire,Worker (A rating),Skilled Worker
 The River Partnership Executive Search Ltd,London,,Worker (A rating),Skilled Worker
 THE RIVERSIDE GROUP LTD,LIVERPOOL,MERSEYSIDE,Worker (A rating),Skilled Worker
@@ -128503,8 +128519,8 @@ Threadneedle Software Ltd,London,,Worker (A rating),Skilled Worker
 Threads Global Ltd,London,,Worker (A rating),Skilled Worker
 ThreatAware Limited,London,,Worker (A rating),Skilled Worker
 ThreatSpike Labs Limited,London,,Worker (A rating),Skilled Worker
-Thredd (UK) Limited,London,Select...,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
-Thredd (UK) Limited,London,Select...,Worker (A rating),Skilled Worker
+Thredd (UK) Limited,London,,Worker (A rating),Skilled Worker
+Thredd (UK) Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Three A Lane Limited T/A The Viking Fish Bar,Watford,,Worker (A rating),Skilled Worker
 Three Bakers Limited,Liverpool ,,Worker (A rating),Skilled Worker
 Three Bills Ltd ,Eastleigh,,Worker (A rating),Skilled Worker
@@ -129603,6 +129619,7 @@ Topps Europe Limited,Milton Keynes,,Worker (A rating),Skilled Worker
 TOPRAK MAYA LTD TA DELUNA CAFE,Cambridge,,Worker (A rating),Skilled Worker
 TOPRAK RS LTD,London,,Worker (A rating),Skilled Worker
 Toprak UK,London,,Worker (A rating),Skilled Worker
+TOPRAK UK LIMITED,London,,Worker (A rating),Skilled Worker
 Tops Day Nursery Limited,Bournemouth,Dorset,Worker (A rating),Skilled Worker
 TOPS PIZZA ,Luton,,Worker (A rating),Skilled Worker
 Tops Pizza (Hemel Hempstead) Ltd,Hemel Hempstead,,Worker (A rating),Skilled Worker
@@ -129732,6 +129749,7 @@ Total Cards LTD,Newton Aycliffe Business Park,Durham,Worker (A rating),Skilled W
 Total Care and Compliance Services Ltd,Welwyn Garden City,Hertfordshire,Worker (A rating),Skilled Worker
 Total Care and Support,SIMONSTONE,Lancashire,Worker (A rating),Skilled Worker
 TOTAL CARE NORFOLK LIMITED,Norfolk,,Worker (A rating),Skilled Worker
+TOTAL CARE RESOURCES LTD,Peterborough,,Worker (A rating),Skilled Worker
 Total Commodities Ltd,Stanmore,Middlesex,Worker (A rating),Skilled Worker
 Total Computer Networks Ltd,Kettering,Northamptonshire,Worker (A rating),Skilled Worker
 Total Conflict Management Limited t/a The TCM Group,London,,Worker (A rating),Skilled Worker
@@ -129996,6 +130014,7 @@ TPM Landscape Limited,Manchester,,Worker (A rating),Skilled Worker
 TPM Studio,London,,Worker (A rating),Skilled Worker
 TPPC Ltd ,Crawley,,Worker (A rating),Skilled Worker
 TPS BUSINESS LTD,Gravesend,Kent,Worker (A rating),Skilled Worker
+TPS GLOBAL LOGISTICS LIMITED,"Larkfield,",KENT,Worker (A rating),Skilled Worker
 TPT Fire Maintenance Ltd,Basingstoke,Hampshire,Worker (A rating),Skilled Worker
 TPXimpact Limited,London,,Worker (A rating),Skilled Worker
 TPZ Group Ltd.,Witney ,,Worker (A rating),Skilled Worker
@@ -130004,6 +130023,7 @@ TQ TRADERS LTD,Manchester,Greater Manchester,Worker (A rating),Skilled Worker
 TQC Ltd,Nottingham,Nottinghamshire,Worker (A rating),Skilled Worker
 TQES Limited,London,,Worker (A rating),Skilled Worker
 Tquila Automation Ltd.,London,,Worker (A rating),Skilled Worker
+Tquila Fund of Founders Limited ,London,,Worker (A rating),Skilled Worker
 TR FORENSIC ACCOUNTANTS LTD,MANCHESTER,,Worker (A rating),Skilled Worker
 TR GRANTS LIMITED,Romford,,Worker (A rating),Skilled Worker
 TR NUTRITION AND FOOD SERVICES LTD,London,,Worker (A rating),Skilled Worker
@@ -130280,7 +130300,7 @@ Transition Bio Limited,Cambridge,,Worker (A rating),Global Business Mobility: Se
 Transition Care Services Ltd,Enfield,England,Worker (A rating),Skilled Worker
 Transition Global Management Limited ,London ,,Worker (A rating),Skilled Worker
 Transitional Care Ltd,Wimbledon,,Worker (A rating),Skilled Worker
-Transitions care (West Midlands) limited,Wolverhampton,,Worker (A rating),Skilled Worker
+Transitions care (West Midlands) limited,Rowley Regis,,Worker (A rating),Skilled Worker
 TransitionZero,London,,Worker (A rating),Skilled Worker
 Transladiem Ltd,Liverpool,Merseyside,Worker (A rating),Skilled Worker
 Transladiem Ltd,"London, England",,Worker (A rating),Skilled Worker
@@ -130506,6 +130526,7 @@ Treis Partners Advisory Limited,London,,Worker (A rating),Skilled Worker
 Treis Partners Advisory Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Trek Bicycle Corporation,Milton Keynes,Buckinghamshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Trek Bicycle Corporation,Milton Keynes,Buckinghamshire,Worker (A rating),Skilled Worker
+TREK COURIER LTD,Birmingham,,Worker (A rating),Skilled Worker
 Trek Logistics,Clacton on Sea,Essex,Worker (A rating),Skilled Worker
 Trekhops Limited,Cheltenham,,Worker (A rating),Skilled Worker
 Trelawny SPT Limited,Leamington Road,,Worker (A rating),Skilled Worker
@@ -131161,7 +131182,6 @@ TS Designs Ltd,High Wycombe,,Worker (A rating),Skilled Worker
 TS EATS LTD - T/A - Spice Village,London,,Worker (A rating),Skilled Worker
 TS Enterprises Group Limited T/As The Real Pizza Company Wigston,Wigston,,Worker (A rating),Skilled Worker
 TS Feast Limited,Dartmouth,,Worker (A rating),Skilled Worker
-TS FIVE STARS GROUP LTD ,London ,Greater London ,Worker (A rating),Skilled Worker
 TS Food & Wine Limited T/A TS Food & Wine ,London,,Worker (A rating),Skilled Worker
 TS Food and Wine,Leeds,West Yorkshire,Worker (A rating),Skilled Worker
 TS Group (PVT) Ltd TA Esquires Coffee,Guildford,Surrey,Worker (A rating),Skilled Worker
@@ -132710,7 +132730,6 @@ Unified Financial Limited,Edinburgh,,Worker (A rating),Skilled Worker
 Unified FX Limited,Glasgow,,Worker (A rating),Skilled Worker
 Unified Haulier Ltd,Feltham,,Worker (A rating),Skilled Worker
 Unified Home Care Limited,Cambridge,,Worker (A rating),Skilled Worker
-Unified Home Care Limited,Waterbeach,Cambridge,Worker (A rating),Skilled Worker
 Unified Marketing Agency LTD,Leicester,,Worker (A rating),Skilled Worker
 Unified Retail Services Ltd,Huntingdon,Cambs,Worker (A rating),Skilled Worker
 Uniform Communications Limited,Liverpool,,Worker (A rating),Skilled Worker
@@ -133560,7 +133579,7 @@ Upwind Security UK Ltd,Belfast,,Worker (A rating),Skilled Worker
 UR BUILDERS LIMITED,London,,Worker (A rating),Skilled Worker
 Ur Choice Care Limited,Norwich,Norfolk,Worker (A rating),Skilled Worker
 UR FAST FOOD LTD,Dagenham,,Worker (A rating),Skilled Worker
-Ur Hands Care Ltd,Luton,Bedfordshire,Worker (A rating),Skilled Worker
+Ur Hands Care Ltd,Luton,Bedfordshire,Worker (B rating),Skilled Worker
 ur star choice ltd,Manchester,,Worker (A rating),Skilled Worker
 UR Unified IT Solutions Limited,Reading,Berkshire,Worker (A rating),Skilled Worker
 UR-PLACE.COM LIMITED,Bolton,,Worker (A rating),Skilled Worker
@@ -134321,7 +134340,6 @@ Varian Medical Systems UK Limited,Crawley,Sussex,Worker (A rating),Skilled Worke
 Varian Stable Ltd,Newmarket,Suffolk,Worker (A rating),International Sportsperson
 Varian Stable Ltd,Newmarket,Suffolk,Worker (A rating),Skilled Worker
 Variant Perception ,London,,Worker (A rating),Skilled Worker
-Variant Perception Limited,London,,Worker (A rating),Skilled Worker
 Varicent UK OpCo Limited,Woking,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Varicent UK OpCo Limited,Woking,,Worker (A rating),Skilled Worker
 Varietea Limited,London,,Worker (A rating),Skilled Worker
@@ -134615,7 +134633,6 @@ Velcourt Ltd,Ross-on-Wye,Herefordshire,Worker (A rating),Skilled Worker
 Veld Capital Advisory LLP,London ,,Worker (A rating),Skilled Worker
 VELGUARD UK LTD ,Sutton,,Worker (A rating),Skilled Worker
 VELI UK Limited ,London,,Worker (A rating),Skilled Worker
-VELI UK Limited,London,,Worker (A rating),Skilled Worker
 Velindre NHS Trust,Cardiff,,Worker (A rating),Skilled Worker
 VELJI BHOVAN AND SONS (TRADING) LIMITED,WEMBLEY ,,Worker (A rating),Skilled Worker
 Vellando Ltd T/A KENSINGTON Finest Properties International,London,,Worker (A rating),Skilled Worker
@@ -135684,7 +135701,7 @@ Visiba UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or 
 VISIBILITY ASSET MANAGEMENT LIMITED,Rugby,,Worker (A rating),Skilled Worker
 Visible Alpha Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Visible Alpha Limited,London,,Worker (A rating),Skilled Worker
-Visible Analytics Limited,Witney,Oxfordshire,Worker (A rating),Skilled Worker
+Visible Analytics Limited,Oxford,Oxfordshire,Worker (A rating),Skilled Worker
 Visible Health UK Ltd,London,,Worker (A rating),Skilled Worker
 Visibly Tech Limited,Norwich,Norfolk,Worker (A rating),Skilled Worker
 VISICON LIMITED,Hereford,,Worker (A rating),Skilled Worker
@@ -135716,6 +135733,7 @@ VISION MARKETING AND DISPLAYS LTD,Glasgow,,Worker (A rating),Skilled Worker
 VISION MODULAR SYSTEMS UK LIMITED,Bedford,,Worker (A rating),Skilled Worker
 Vision Norfolk,Norwich,Norfolk,Worker (A rating),Skilled Worker
 Vision Old Field Equipment Limited,Morden ,,Worker (A rating),Skilled Worker
+Vision One Safety Solutions Ltd,Crewe,Cheshire,Worker (A rating),Skilled Worker
 VISION PACK LTD,Sheffield,,Worker (A rating),Skilled Worker
 Vision Photography Uk Ltd,oldham,Greater Manchester,Worker (A rating),Skilled Worker
 VISION PLUSREAL ESTATE & HOUSING LTD,Birmingham,,Worker (A rating),Skilled Worker
@@ -136335,6 +136353,7 @@ VRANKEN POMMERY UK LTD.,London,,Worker (A rating),Skilled Worker
 VRD Consultancy Ltd,Rickmansworth,Hertfordshire,Worker (A rating),Skilled Worker
 VRD Networkers Limited,Rickmansworth,Herts,Worker (A rating),Skilled Worker
 VRD Store Ltd,Newport,Wales,Worker (A rating),Skilled Worker
+VRDDHI RESTAURANTS Limited T/a The Souvlaki,Margate,,Worker (A rating),Skilled Worker
 VREMIT LTD,London,,Worker (A rating),Skilled Worker
 VRI Composites Uk Ltd,Bradford,West Yorkshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 VRI Composites Uk Ltd,Bradford,West Yorkshire,Worker (A rating),Skilled Worker
@@ -137174,6 +137193,7 @@ Watling Street Practice,Stony stratford,,Worker (A rating),Skilled Worker
 Watling View School,ST. ALBANS,Herts,Worker (A rating),Skilled Worker
 Watmos Community Homes,Walsall,West Midlands,Worker (A rating),Skilled Worker
 WATNEY COLLEGE LIMITED,London,,Worker (A rating),Skilled Worker
+WATNEY SUPERMARKET LIMITED t/a Priyo Bazzar,London,,Worker (A rating),Skilled Worker
 Watney Supermarket Ltd T/A Priyo Bazzar,London,,Worker (A rating),Skilled Worker
 WATNEY WIMPY LTD,LONDON,,Worker (A rating),Skilled Worker
 Watra Care Limited,Birmingham ,,Worker (A rating),Skilled Worker
@@ -139351,7 +139371,6 @@ Wisetax Accountants,SLOUGH,Berkshire,Worker (A rating),Skilled Worker
 WiseTech Global UK Limited,London,,Worker (A rating),Skilled Worker
 WiseTech Global UK Limited,London,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Wisfy Ltd,Danbury,Essex,Worker (A rating),Skilled Worker
-Wish Max Commodities Ltd,Harrow,,Worker (A rating),Skilled Worker
 Wish Oriental Cooperation Ltd,London,,Worker (A rating),Skilled Worker
 Wish Tours Ltd,Manchester,,Worker (A rating),Skilled Worker
 WISH4EVR1 Ltd,London,,Worker (A rating),Skilled Worker
@@ -140905,6 +140924,7 @@ Yawee Foods Ltd,Colchester ,,Worker (A rating),Skilled Worker
 YAWIN LTD,St. Leonards-On-Sea,East Sussex,Worker (A rating),Skilled Worker
 Yaxley Wines Ltd,Yaxley,Peterborough,Worker (A rating),Skilled Worker
 YAY!STARTER MARKETING LTD,London,England,Worker (A rating),Skilled Worker
+Yaya's Grill Ltd t/as Yaya's Restaurant,Manchester ,,Worker (A rating),Skilled Worker
 YAYCON LTD ,LONDON,,Worker (A rating),Skilled Worker
 YayYay Limited,Guildford,Surrey,Worker (A rating),Skilled Worker
 YAZ REAL ESTATE LTD,London,,Worker (A rating),Skilled Worker
@@ -142082,6 +142102,7 @@ Zepbrook Ltd,London,,Worker (A rating),Skilled Worker
 Zephir Ltd,Malvern,,Worker (A rating),Skilled Worker
 ZEPHYR ACCOUNTING LIMITED,London,,Worker (A rating),Skilled Worker
 Zephyr Digital Consultancy Limited,London,,Worker (A rating),Skilled Worker
+ZEPHYR SOLUTIONS AND SERVICES LTD t/A ZEPHYR SOLUTIONS,England,,Worker (A rating),Skilled Worker
 Zephyr Technology Consulting Limited,London,,Worker (A rating),Skilled Worker
 Zepp Health UK Limited,Reading,,Worker (A rating),Skilled Worker
 Zepp Health UK Limited,Reading,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
@@ -142104,7 +142125,7 @@ Zero Imprint Limited,London,,Worker (A rating),Skilled Worker
 ZERO London LTD,London,Greater London,Worker (A rating),Skilled Worker
 ZERO MILES LIMITED,Birmingham,,Worker (A rating),Skilled Worker
 Zero Petroleum Limited,London,,Worker (A rating),Skilled Worker
-Zero Point Motion Ltd,Bristol,,Worker (A rating),Skilled Worker
+Zero Point Motion Ltd,Bristol,Bristol,Worker (A rating),Skilled Worker
 Zero Proof International Limited,Rickmansworth,Hertfordshire,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Zero Proof International Limited,Rickmansworth,Hertfordshire,Worker (A rating),Skilled Worker
 Zero Three Care Homes LLP,Feering,,Worker (A rating),Skilled Worker
@@ -142273,7 +142294,6 @@ Zindiya Moseley Ltd,Birmingham,,Worker (A rating),Skilled Worker
 ZINE CONSULTANCY AND EDITORIAL SERVICES LTD,London,,Worker (A rating),Skilled Worker
 Zing Dev Limited,London,,Worker (A rating),Skilled Worker
 Zinga Financial Services Limited,Uxbridge,,Worker (A rating),Skilled Worker
-ZINNIA CARE LIMITED,Hemel Hempstead,HERTFORDSHIRE,Worker (A rating),Skilled Worker
 Zinnov UK Private Limited,LONDON,,Worker (A rating),Skilled Worker
 Zinnov UK Private Limited,LONDON,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Zinus EU Ltd,London,,Worker (A rating),Skilled Worker
@@ -142496,6 +142516,7 @@ Zuish Medical Services Ltd,Chigwell,Essex,Worker (A rating),Skilled Worker
 Zuken Group Limited,Bristol,,Worker (A rating),Global Business Mobility: Senior or Specialist Worker
 Zuken Group Limited,Bristol,,Worker (A rating),Skilled Worker
 ZUKER PROPERTY LTD,LONDON,,Worker (A rating),Skilled Worker
+Zula Burger Limited ,London,,Worker (A rating),Skilled Worker
 Zulfiquar Ali Murtaza t/a Capital Wholesalers,Edinburgh,,Worker (A rating),Skilled Worker
 Zulu Group Ltd,Borehamwood,,Worker (A rating),Skilled Worker
 ZULUS DUNDEE LTD,Dundee,,Worker (A rating),Skilled Worker
